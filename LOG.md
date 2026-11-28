@@ -318,3 +318,6 @@
 - 2026-11-25 16:18 EST HOME, wake session ANGIE-HOME-5c23ec95 (after the other instance's weekly limit), Read: closing checkpoint 2026-11-25 15-23 (md5 4437833a), TO DO.md, the cut-off session 0a256fa9's last hour; pulled, HEAD 0a31de9 unchanged, level with origin.
 - 2026-11-25 16:18 EST HOME, wake session ANGIE-HOME-5c23ec95, Open: question 44 (what the check prints for the All Locations row 37 class) cut off unanswered at 16:03:30; repair 3 (his 59-61) with LAWYER, program still a335e11a; rest as the checkpoint.
 - 2026-11-25 16:18 EST HOME, wake session ANGIE-HOME-5c23ec95, Will do: ask question 44 again, pass his answer to LAWYER, apply repair 3 on the second lawyer's PASS; put the 15:18 mail's planner edits to Sergio.
+- 2026-11-28 16:32 GOODNIGHT ANGIE-HOME-GN28 - Landed: 0 of 0 files; 0 decisions (0 LANDED, 0 NOT LANDED).
+- 2026-11-28 16:32 GOODNIGHT ANGIE-HOME-GN28 - Open: 26 open rows in AI_PRU\TO DO.md; 0 carried items still open; 0 decisions not landed; next: Wait for his word that the old saved plan on ONE VIEW is reset, then finish pru-planner-check steps 5 and 6.
+- 2026-11-28 16:32 GOODNIGHT ANGIE-HOME-GN28 - Checkpoint: AI_MISC\05 Checkpoints\Angie Checkpoint\2026-11-28 16-32 CLOSING Checkpoint Angie HOME ANGIE-HOME-GN28.md
