@@ -321,3 +321,6 @@
 - 2026-11-28 16:32 GOODNIGHT ANGIE-HOME-GN28 - Landed: 0 of 0 files; 0 decisions (0 LANDED, 0 NOT LANDED).
 - 2026-11-28 16:32 GOODNIGHT ANGIE-HOME-GN28 - Open: 26 open rows in AI_PRU\TO DO.md; 0 carried items still open; 0 decisions not landed; next: Wait for his word that the old saved plan on ONE VIEW is reset, then finish pru-planner-check steps 5 and 6.
 - 2026-11-28 16:32 GOODNIGHT ANGIE-HOME-GN28 - Checkpoint: AI_MISC\05 Checkpoints\Angie Checkpoint\2026-11-28 16-32 CLOSING Checkpoint Angie HOME ANGIE-HOME-GN28.md
+- 2026-11-29 15:05 - Read: wake page (pulled, closing checkpoint 2026-11-28 ANGIE-HOME-GN28); Piston's relay of Rick's request for 2026 classes by site x type.
+- 2026-11-29 15:05 - Open: 26 rows of TO DO.md carried, not re-checked this wake (task-only session from Piston).
+- 2026-11-29 15:05 - Will do: job 20, 2026 classes by site x type for Rick; blind check; file details to Piston.

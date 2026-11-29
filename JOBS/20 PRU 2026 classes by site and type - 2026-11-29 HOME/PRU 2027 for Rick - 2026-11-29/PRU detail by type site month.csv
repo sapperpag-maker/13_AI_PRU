@@ -1,0 +1,170 @@
+year,measure,class_type,site,month,value
+2026,classes,2-Wheel,Clarksburg,Feb,2
+2026,classes,2-Wheel,Clarksburg,Mar,5
+2026,classes,2-Wheel,Clarksburg,Apr,4
+2026,classes,2-Wheel,Clarksburg,May,8
+2026,classes,2-Wheel,Clarksburg,Jun,7
+2026,classes,2-Wheel,Clarksburg,Jul,5
+2026,classes,2-Wheel,Clarksburg,Aug,5
+2026,classes,2-Wheel,Clarksburg,Sep,3
+2026,classes,2-Wheel,Clarksburg,Oct,3
+2026,classes,2-Wheel,Clarksburg,Nov,2
+2026,classes,2-Wheel,Colonial Heights,Mar,5
+2026,classes,2-Wheel,Colonial Heights,Apr,4
+2026,classes,2-Wheel,Colonial Heights,May,6
+2026,classes,2-Wheel,Colonial Heights,Jun,4
+2026,classes,2-Wheel,Colonial Heights,Jul,4
+2026,classes,2-Wheel,Colonial Heights,Aug,3
+2026,classes,2-Wheel,Colonial Heights,Sep,5
+2026,classes,2-Wheel,Colonial Heights,Oct,2
+2026,classes,2-Wheel,Colonial Heights,Nov,1
+2026,classes,2-Wheel,Fairfax GMU,Mar,6
+2026,classes,2-Wheel,Fairfax GMU,Apr,4
+2026,classes,2-Wheel,Fairfax GMU,May,4
+2026,classes,2-Wheel,Fairfax GMU,Jun,2
+2026,classes,2-Wheel,Fairfax GMU,Jul,5
+2026,classes,2-Wheel,Fairfax GMU,Aug,3
+2026,classes,2-Wheel,Fairfax GMU,Sep,4
+2026,classes,2-Wheel,Fairfax GMU,Oct,3
+2026,classes,2-Wheel,Manassas GMU,Mar,4
+2026,classes,2-Wheel,Manassas GMU,Apr,6
+2026,classes,2-Wheel,Manassas GMU,May,8
+2026,classes,2-Wheel,Manassas GMU,Jun,6
+2026,classes,2-Wheel,Manassas GMU,Jul,3
+2026,classes,2-Wheel,Manassas GMU,Aug,5
+2026,classes,2-Wheel,Manassas GMU,Sep,3
+2026,classes,2-Wheel,Manassas GMU,Oct,2
+2026,classes,2-Wheel,Manassas GMU,Nov,2
+2026,classes,2-Wheel,Manassas Mall,Jan,1
+2026,classes,2-Wheel,Manassas Mall,Feb,5
+2026,classes,2-Wheel,Manassas Mall,Mar,7
+2026,classes,2-Wheel,Manassas Mall,Apr,7
+2026,classes,2-Wheel,Manassas Mall,May,6
+2026,classes,2-Wheel,Manassas Mall,Jun,8
+2026,classes,2-Wheel,Manassas Mall,Jul,7
+2026,classes,2-Wheel,Manassas Mall,Aug,6
+2026,classes,2-Wheel,Manassas Mall,Sep,3
+2026,classes,2-Wheel,Manassas Mall,Oct,6
+2026,classes,2-Wheel,Manassas Mall,Nov,1
+2026,classes,2-Wheel,Newport News,Jan,1
+2026,classes,2-Wheel,Newport News,Feb,6
+2026,classes,2-Wheel,Newport News,Mar,8
+2026,classes,2-Wheel,Newport News,Apr,6
+2026,classes,2-Wheel,Newport News,May,12
+2026,classes,2-Wheel,Newport News,Jun,8
+2026,classes,2-Wheel,Newport News,Jul,6
+2026,classes,2-Wheel,Newport News,Aug,10
+2026,classes,2-Wheel,Newport News,Sep,7
+2026,classes,2-Wheel,Newport News,Oct,9
+2026,classes,2-Wheel,Newport News,Nov,2
+2026,classes,2-Wheel,Stafford,Jan,1
+2026,classes,2-Wheel,Stafford,Feb,1
+2026,classes,2-Wheel,Stafford,Mar,3
+2026,classes,2-Wheel,Stafford,Apr,3
+2026,classes,2-Wheel,Stafford,May,2
+2026,classes,2-Wheel,Stafford,Jun,3
+2026,classes,2-Wheel,Stafford,Jul,3
+2026,classes,2-Wheel,Stafford,Aug,3
+2026,classes,2-Wheel,Stafford,Sep,3
+2026,classes,2-Wheel,Virginia Beach,Jan,1
+2026,classes,2-Wheel,Virginia Beach,Feb,5
+2026,classes,2-Wheel,Virginia Beach,Mar,7
+2026,classes,2-Wheel,Virginia Beach,Apr,5
+2026,classes,2-Wheel,Virginia Beach,May,7
+2026,classes,2-Wheel,Virginia Beach,Jun,5
+2026,classes,2-Wheel,Virginia Beach,Jul,5
+2026,classes,2-Wheel,Virginia Beach,Aug,4
+2026,classes,2-Wheel,Virginia Beach,Sep,3
+2026,classes,2-Wheel,Virginia Beach,Oct,3
+2026,classes,2-Wheel,Virginia Beach,Nov,2
+2026,classes,2-Wheel,Woodbridge,Mar,6
+2026,classes,2-Wheel,Woodbridge,Apr,7
+2026,classes,2-Wheel,Woodbridge,May,9
+2026,classes,2-Wheel,Woodbridge,Jun,6
+2026,classes,2-Wheel,Woodbridge,Jul,5
+2026,classes,2-Wheel,Woodbridge,Aug,7
+2026,classes,2-Wheel,Woodbridge,Sep,4
+2026,classes,2-Wheel,Woodbridge,Oct,5
+2026,classes,2-Wheel,Woodbridge,Nov,1
+2026,classes,3-Wheel,Clarksburg,Mar,1
+2026,classes,3-Wheel,Clarksburg,May,2
+2026,classes,3-Wheel,Clarksburg,Jun,2
+2026,classes,3-Wheel,Clarksburg,Jul,1
+2026,classes,3-Wheel,Clarksburg,Aug,1
+2026,classes,3-Wheel,Clarksburg,Sep,1
+2026,classes,3-Wheel,Clarksburg,Oct,1
+2026,classes,3-Wheel,Colonial Heights,Mar,1
+2026,classes,3-Wheel,Colonial Heights,Apr,1
+2026,classes,3-Wheel,Colonial Heights,Jun,2
+2026,classes,3-Wheel,Colonial Heights,Jul,1
+2026,classes,3-Wheel,Colonial Heights,Aug,1
+2026,classes,3-Wheel,Colonial Heights,Sep,1
+2026,classes,3-Wheel,Colonial Heights,Oct,1
+2026,classes,3-Wheel,Manassas Mall,Mar,1
+2026,classes,3-Wheel,Manassas Mall,May,1
+2026,classes,3-Wheel,Manassas Mall,Jun,1
+2026,classes,3-Wheel,Manassas Mall,Jul,1
+2026,classes,3-Wheel,Manassas Mall,Aug,1
+2026,classes,3-Wheel,Manassas Mall,Sep,1
+2026,classes,3-Wheel,Manassas Mall,Oct,1
+2026,classes,3-Wheel,Manassas Mall,Nov,1
+2026,classes,3-Wheel,Newport News,Apr,1
+2026,classes,3-Wheel,Newport News,May,1
+2026,classes,3-Wheel,Newport News,Jul,1
+2026,classes,3-Wheel,Newport News,Sep,1
+2026,classes,3-Wheel,Newport News,Oct,1
+2026,classes,3-Wheel,Newport News,Nov,1
+2026,classes,3-Wheel,Stafford,Mar,1
+2026,classes,3-Wheel,Stafford,Apr,1
+2026,classes,3-Wheel,Stafford,May,1
+2026,classes,3-Wheel,Stafford,Jun,1
+2026,classes,3-Wheel,Stafford,Jul,1
+2026,classes,3-Wheel,Stafford,Aug,1
+2026,classes,3-Wheel,Stafford,Sep,1
+2026,classes,3-Wheel,Virginia Beach,Feb,1
+2026,classes,3-Wheel,Virginia Beach,Mar,1
+2026,classes,3-Wheel,Virginia Beach,May,1
+2026,classes,3-Wheel,Virginia Beach,Jun,1
+2026,classes,3-Wheel,Virginia Beach,Jul,1
+2026,classes,3-Wheel,Virginia Beach,Aug,2
+2026,classes,3-Wheel,Virginia Beach,Sep,1
+2026,classes,3-Wheel,Virginia Beach,Oct,1
+2026,classes,3-Wheel,Woodbridge,Mar,1
+2026,classes,3-Wheel,Woodbridge,Apr,1
+2026,classes,3-Wheel,Woodbridge,May,1
+2026,classes,3-Wheel,Woodbridge,Jun,1
+2026,classes,3-Wheel,Woodbridge,Jul,1
+2026,classes,3-Wheel,Woodbridge,Aug,1
+2026,classes,3-Wheel,Woodbridge,Oct,1
+2026,classes,ARC,Manassas Mall,Apr,1
+2026,classes,BRC2,Colonial Heights,Apr,1
+2026,classes,BRC2,Manassas Mall,Apr,1
+2026,classes,BRC2,Manassas Mall,May,2
+2026,classes,BRC2,Manassas Mall,Jun,1
+2026,classes,BRC2,Manassas Mall,Jul,1
+2026,classes,BRC2,Manassas Mall,Aug,1
+2026,classes,BRC2,Manassas Mall,Oct,1
+2026,classes,BRC2,Manassas Mall,Nov,1
+2026,classes,BRC2,Woodbridge,Mar,2
+2026,classes,BRC2,Woodbridge,Jun,1
+2026,classes,BRC2,Woodbridge,Aug,1
+2026,classes,BRC2,Woodbridge,Sep,1
+2026,classes,BRC2,Woodbridge,Oct,1
+2026,classes,IME,Colonial Heights,Sep,2
+2026,classes,IME,Manassas Mall,Apr,1
+2026,classes,IME,Manassas Mall,May,1
+2026,classes,IME,Manassas Mall,Aug,1
+2026,classes,IME,Manassas Mall,Sep,2
+2026,classes,IME,Manassas Mall,Oct,2
+2026,classes,IME,Newport News,Apr,2
+2026,classes,IME,Newport News,May,3
+2026,classes,IME,Newport News,Sep,2
+2026,classes,IME,Virginia Beach,Apr,1
+2026,classes,IME,Virginia Beach,May,1
+2026,classes,IME,Virginia Beach,Jun,1
+2026,classes,IME,Woodbridge,Apr,2
+2026,classes,IME,Woodbridge,May,2
+2026,classes,IME,Woodbridge,Jul,2
+2026,classes,IME,Woodbridge,Aug,1
+2026,classes,IME,Woodbridge,Sep,1
+2026,classes,IME,Woodbridge,Oct,1
