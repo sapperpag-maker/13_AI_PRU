@@ -19,6 +19,7 @@ Built on the accepted page job22 011333f1.html (job 22 folder).
 3. Every total is unchanged from job22 011333f1.html: 2026 and 2027 classes, students, sales, coach cost, rent and gross profit, and the P&L. The 2027 plan (PLAN0) and both Download for Rick files are byte-identical.
 4. Where a range had a note saying its BRC2 and First Ride are counted on the other tab, that note goes.
 5. ONE VIEW is updated last, when he says he is done with changes.
+6. The course called First Ride, Start or IME is named First Ride everywhere the page shows it: tabs, rows, notes and downloads (Download for Rick excepted, which must stay byte-identical, item 3). His words, Angie's chat, 2026-11-30: "first ride IS start which is IME. You use First Start only"; his Q28: "First Ride", and typed again: "First Ride".
 
 ## The tests that say it shows it
 1. Each range row's 2026 classes and students on Results by range = job 21's out_2026_TEST4.json for that site (2-Wheel, 3-Wheel, BRC2, IME); "ARC and Other" = ARC and any site-less row. Rows add to 523 and 4,360.
@@ -26,3 +27,4 @@ Built on the accepted page job22 011333f1.html (job 22 folder).
 3. P&L by range: every range's sales, coach cost, rent and GP rebuilt by program from the page's own units; the rows add to the P&L totals to the cent.
 4. Totals, PLAN0 and Download for Rick identical to job22 011333f1.html; no console error; class-code scan 0.
 5. A planted fault (one range's BRC2 left on the other row) is caught.
+6. A scan of the page's shown text and its Download my edits finds no "IME" and no "Start" naming the course.
