@@ -122,3 +122,14 @@ He asked (his words): "So i don't have 12 month, this is only what we have up to
 - Own test (prog\pru_fc_test.py, data\fc_test.txt): every non-forecast row (810) and every Jan-Oct class/student row (318) unchanged; the Nov/Dec added equals the forecast; totals add. Two planted faults (prog\pru_fc_plant.py) each failed it.
 - Page `site\job21 TEST2.html` md5 3a01d36a: Download for Rick gives 2026 classes 521, students 4,337, sales 1,660,571.02; 2027 lines and every 2026 money line identical to the earlier page.
 - Class-code scan (prog\pru_mask_lines.py): 0 in the outputs, the program, the page and this file.
+
+## 2026 cost of sales and rent by month, all 12 (Rick's message, 2026-11-30; checked by Angie)
+
+- Source: the Book's `02 - 2027 P&L and Balance Sheet Budget.xlsx`, round 11 (`C:\AI_Building\AI_Financials\04 Budget\2027\06 All companies and Consolidated\2026-11-29 r32 round 11 service GP - rick RICK-HOME-dfb37107\`), md5 9f5e0a52567cba99cb0183cbf9127e57, sheet `PRU P&L`, row 126 (Total Cost of Sales) and row 180 (Rent).
+- Bench prog\pru_book_rows.py read rows 122, 124, 125, 126 and 180: every month equals Rick's figure, and each year cell (Y) equals its sum. ALL MATCH.
+- Jan-Oct tie to the GL sums already counted: sales 1,524,940.58, cost of sales 390,093.29, rent 147,260.65.
+- Nov-Dec are Rick's forecast (the 2025 month x Jan-Oct 2026/2025). His claim; not recomputed by Angie.
+- Year: cost of sales 421,005.32, rent 165,511.13. These replace the 2026 budget workbook's 427,937.70 and 164,739.64 (Q3's source, replaced by Q8).
+- Bench run (data\book_2026.json -> data\out_2026_TEST3.json, printout run_2026_TEST3.txt; REMS copy md5 73f114c2 before and after): 856 detail rows.
+- Own test (prog\pru_cr_test.py, data\cr_test.txt), TEST2 vs TEST3: the 850 rows outside Nov-Dec cost/rent/GP are identical; each of the 24 months of cost and rent equals the book file; Nov-Dec gross profit fell by exactly the cost added; the year totals equal the Book. Two planted faults (prog\pru_cr_plant.py) each failed it: a Dec cost +1 (tests 2, 3, 4) and a Jun classes +1 (test 1).
+- Page `site\job21 TEST3.html` md5 f0f406d4: Download for Rick gives 2026 cost_of_sale 421,005.32, rent 165,511.13, gross profit 1,201,096.65 (= revenue 1,622,101.97 - cost); classes 521, students 4,337; every 2027 total unchanged (cost 607,445, rent 188,995.49). No console errors. Class-code scan: 0.
