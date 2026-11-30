@@ -205,6 +205,21 @@
         "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-29 PRU 2026 classes by site and type - ANGIE-HOME-W29\\site"
       ],
       "port": 8821
+    },
+    {
+      "name": "pru-job22-2027",
+      "runtimeExecutable": "python3.14",
+      "runtimeArgs": [
+        "-B",
+        "-m",
+        "http.server",
+        "8822",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU 2027 redo - ANGIE-HOME-W30\\site"
+      ],
+      "port": 8822
     }
   ]
 }
