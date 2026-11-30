@@ -133,3 +133,15 @@ He asked (his words): "So i don't have 12 month, this is only what we have up to
 - Bench run (data\book_2026.json -> data\out_2026_TEST3.json, printout run_2026_TEST3.txt; REMS copy md5 73f114c2 before and after): 856 detail rows.
 - Own test (prog\pru_cr_test.py, data\cr_test.txt), TEST2 vs TEST3: the 850 rows outside Nov-Dec cost/rent/GP are identical; each of the 24 months of cost and rent equals the book file; Nov-Dec gross profit fell by exactly the cost added; the year totals equal the Book. Two planted faults (prog\pru_cr_plant.py) each failed it: a Dec cost +1 (tests 2, 3, 4) and a Jun classes +1 (test 1).
 - Page `site\job21 TEST3.html` md5 f0f406d4: Download for Rick gives 2026 cost_of_sale 421,005.32, rent 165,511.13, gross profit 1,201,096.65 (= revenue 1,622,101.97 - cost); classes 521, students 4,337; every 2027 total unchanged (cost 607,445, rent 188,995.49). No console errors. Class-code scan: 0.
+
+## Fresh class data, 2026-11-30 (his upload; his question 14 yes)
+
+- He asked: "do yo have access to this file" (the Google sheet 'Sergio PRU Class Data', owner aearles, changed 2026-11-30 12:11 EST) and said "She added fresh 2026 data". Q14: "Yes, download and rerun (Recommended)". The connector route would have carried the whole workbook, personal columns included, through the chat, so he uploaded the Excel himself.
+- Bench copy: data\Sergio PRU Class Data 2026-11-30.xlsx, 4,488,581 bytes, md5 3b6c96821e3ed93f5d5c9a2ae2b7349b (the same before and after the run). It has the same six tabs as the 11/29 copy.
+- Same rules (job 20 class rule to 11/20; Q10/Q11 forecast after). Run data\out_2026_TEST4.json, printout run_2026_TEST4.txt.
+- Against TEST3 (prog\pru_run_diff.py, data\diff_TEST3_TEST4.txt): 11 rows differ, all Nov-Dec classes or students. Every Jan-Oct row and every money row is unchanged.
+  - Nov 1-20: +1 2-Wheel class at Fairfax GMU (8 students) and +1 IME class at Manassas Mall (2 students); a few student counts moved.
+  - Nov 21-30 booked: still 10 classes, 88 students (was 90).
+  - Dec: 2-Wheel booked 10 classes, 72 students (was 59); 3-Wheel stays Dec 2025, 3 classes and 14 students; IME booked 1 class, 2 students.
+  - 2026 now: classes 523 (was 521), students 4,360 (was 4,337).
+- Page `site\job21 TEST4.html` md5 0aa03ea086436e8b7d886fcafadfddf4: Download for Rick gives 2026 by month for all 12 months; classes add to 523, students to 4,360; money and every 2027 total unchanged. No console errors. Class-code scan: 0.
