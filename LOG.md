@@ -324,3 +324,4 @@
 - 2026-11-29 15:05 - Read: wake page (pulled, closing checkpoint 2026-11-28 ANGIE-HOME-GN28); Piston's relay of Rick's request for 2026 classes by site x type.
 - 2026-11-29 15:05 - Open: 26 rows of TO DO.md carried, not re-checked this wake (task-only session from Piston).
 - 2026-11-29 15:05 - Will do: job 20, 2026 classes by site x type for Rick; blind check; file details to Piston.
+- 2026-11-30 08:08 EST - MISTAKES. One class code is in four job 20 files (commit 5782d83). A rules answer was cut by tail, then saved to a bench file, now in the trash. Job 21 files were written by shell heredoc. Four mistake forms went to the Legislator through Piston. The job 20 repair waits on Sergio.

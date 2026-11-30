@@ -97,3 +97,28 @@ Source: PL PRU MM.26.csv, column C (month) and column D (YTD), row 196 (46450-30
   - A figure typed by hand on P&L row 13, 16 or 72 stops the export and names the row (tested: typed, then cleared).
 - Spelling: the planner's "First Ride" is written `IME` in both years, as REMS and the GL call it.
 - 2026 ARC: its cost (66201, $580) sits at Manassas Mall, and its fees are inside 462xx with BRC2. 2027 ARC is planned at site `All`.
+
+## His answers 10-11, Angie's chat, question tool, 2026-11-30: 2026 classes and students after 11/20
+
+He asked (his words): "So i don't have 12 month, this is only what we have up to 11/20, you didnt complete th set with a forecast for Decmber?"
+
+- Q10, typed: "use 2025 December number for a forecast and what we have already booked into rems."
+- Q11: "Larger of the two (Recommended)".
+  - Nov 21-30 2026 comes from REMS as booked.
+  - December 2026, for each class type, takes whichever of these has more classes: the classes booked in REMS sheet `Sergio 2026`, or December 2025 from sheet `Sergio 2025` under job 20's rule.
+  - That source's sites and students go with it.
+- Counted before he answered (bench prog\pru_dec_counts.py, 2026-11-30):
+  - December 2025: 12 classes and 73 students (2-Wheel 9, 3-Wheel 3).
+  - December 2026 booked: 11 classes and 62 rows not cancelled (2-Wheel 10, IME 1).
+  - Nov 21-30 2026: 10 classes (2-Wheel 8, 3-Wheel 2).
+
+## Forecast built, 2026-11-30 (Angie; bench run between 10:26:59 EST and the page test)
+
+- `build\build_2026.py` now adds the forecast. A booked seat is a row with no status yet, or I-* or COMPLETE; a class counts if it has one.
+- Bench run (data\out_2026_TEST2.json, its printout run_2026_TEST2.txt; REMS copy md5 73f114c2 before and after):
+  - Nov 21-30 booked: 10 classes, 90 students.
+  - December: 2-Wheel booked 10 (Dec 2025: 9) -> booked, 59 students; 3-Wheel booked 0 (Dec 2025: 3) -> Dec 2025, 14 students; IME booked 1 -> booked, 1 student. 14 classes, 74 students.
+  - 2026 now: classes 521 (497 + 24), students 4,337 (4,173 + 164).
+- Own test (prog\pru_fc_test.py, data\fc_test.txt): every non-forecast row (810) and every Jan-Oct class/student row (318) unchanged; the Nov/Dec added equals the forecast; totals add. Two planted faults (prog\pru_fc_plant.py) each failed it.
+- Page `site\job21 TEST2.html` md5 3a01d36a: Download for Rick gives 2026 classes 521, students 4,337, sales 1,660,571.02; 2027 lines and every 2026 money line identical to the earlier page.
+- Class-code scan (prog\pru_mask_lines.py): 0 in the outputs, the program, the page and this file.
