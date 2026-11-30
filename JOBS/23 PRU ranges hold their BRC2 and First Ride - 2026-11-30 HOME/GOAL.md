@@ -23,7 +23,7 @@ Built on the accepted page job22 011333f1.html (job 22 folder).
 
 7. Where the 2026 figures come from (his Q30, Angie's chat, 2026-11-30, "REMS for 2026 (Recommended)", after his question to Q29: "does REM show the range"). The Manual Log files every BRC2 and First Ride student and sale of 2022 to 2026 under "All Locations", with no range; REMS (job 21's count) has the site of every 2026 BRC2 and First Ride class and student, and no sales. So:
    - 2026 BRC2 and First Ride classes and students, by range, come from job 21's count, on Results by range and on Students and Classes (students and classes views);
-   - 2026 BRC2 and First Ride sales, and all of 2025, stay on "ARC and Other", with a short note saying the Manual Log has no range for them;
+   - 2026 BRC2 and First Ride sales, by range, come from the Manual Log's sheet Master (column Total Fee, by Site and Class Date month), which is where the page's 2026 BRC2 ($37,912) and First Ride ($7,821) sales already come from (his Q32, Angie's chat, 2026-11-30, "Build it", after his words "You have the classes ranges and students in REMs, You have the money in the log ... What is your obstacle?"); all of 2025 stays on "ARC and Other", with a short note saying the Manual Log's summary has no range for it;
    - the consequence, the office's reading of Q30, told to him in the next reply: on Students and Classes, 2026 students and classes add the Manual Log's 2-Wheel, 3-Wheel, ARC and HD to REMS's BRC2 and First Ride, so that tab's 2026 totals move from the Manual Log's to that mix. Item 3's "unchanged" holds for every other total.
 
 ## The tests that say it shows it
@@ -33,4 +33,5 @@ Built on the accepted page job22 011333f1.html (job 22 folder).
 4. Totals, PLAN0 and Download for Rick identical to job22 011333f1.html; no console error; class-code scan 0.
 5. A planted fault (one range's BRC2 left on the other row) is caught.
 6. A scan of the page's shown text and its Download my edits finds no "IME" and no "Start" naming the course.
-7. On Students and Classes, each range's 2026 BRC2 and First Ride classes and students = job 21's count for that site; "ARC and Other" shows no 2026 BRC2 or First Ride classes or students, and keeps their 2026 sales and all of 2025, with the note.
+7. On Students and Classes, each range's 2026 BRC2 and First Ride classes and students = job 21's count for that site; "ARC and Other" shows no 2026 BRC2 or First Ride classes or students, and keeps all of their 2025, with the note.
+8. Each range's 2026 BRC2 and First Ride sales, by month, = the Manual Log's Master Total Fee for that site and Class Date month; "ARC and Other" shows no 2026 BRC2 or First Ride sales; the 2026 sales total of every view is unchanged.
