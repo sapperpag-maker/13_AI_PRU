@@ -1,6 +1,7 @@
 # ACCEPTED - job 22, PRU 2027 redone from 2026 as counted (2026-11-30)
 
 His answer, question 22, Angie's chat, question tool, 2026-11-30: "Accept, fix boxes later (Recommended)".
+In Piston's chat he then answered 164 "no decimals for students and classes, you cant split humans", 165 "Yes, round students (Recommended)", 166 "After the browser check (Recommended)". Asked which was final, question 23, Angie's chat: "Angie's: accepted now" (the option: Rick gets the figures now and the boxes are fixed later as their own job).
 
 - Page: job22 e1d1cc46.html in this folder (md5 e1d1cc463629bcee322aa91ce07d5157, 207,444 bytes), the bench's site\job22 TEST4.html. Accept record: job22 e1d1cc46.html.accept.json, written and checked by accept_record.py, RESULT: ACCEPTED 2026-11-30.
 - LAWYER round 1: FAIL, F1 students per class cut to 4 decimals (2839a70f). His Q21: "no decimals allowed on students and classes". Repaired.
