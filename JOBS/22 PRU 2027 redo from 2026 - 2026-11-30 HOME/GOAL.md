@@ -12,6 +12,7 @@ His words, Angie's chat, 2026-11-30: "we went overboard with 2027"; "ok do it. m
 5. Reset everything goes back to this plan. Every 2026 figure is unchanged from job 21.
 6. Download for Rick gives the new 2027 by month, with both files' 2027 totals equal to the page's P&L.
 7. ONE VIEW is updated last, when he says he is done with changes.
+8. The 2027 Goals tab, Results by range, and its download sheet show 2026 classes and students as counted in job 21, the base the plan is built on: Total 523 classes and 4,360 students; each range row = that range's 2-Wheel and 3-Wheel; the ARC, BRC2, IME and Other row = the rest. A note says where they come from. 2026 sales and every 2027 figure unchanged. His Q24, 2026-11-30, after asking why classes went from 566 to 553: "Table uses job 21 count (Recommended)".
 
 ## The tests that say it shows it
 
@@ -19,3 +20,4 @@ His words, Angie's chat, 2026-11-30: "we went overboard with 2027"; "ok do it. m
 2. In the browser, with nothing saved: the 2027 classes by range and month equal 2026's plus the Clarksburg and Virginia Beach 2-Wheel extras, then the holiday rule of 2b; total 553.
 3. Download for Rick: every 2026 row identical to job 21's TEST4 page; 2027 classes 553; 2027 sales = the P&L's Total Sales.
 4. No console error; class-code scan 0.
+5. Item 8: each range row's 2026 classes and students, summed again from job 21's out_2026_TEST4.json, equal the table's; rows add to 523 and 4,360; outside the table's 2026 classes and students, its note and the download's note, the page and both Rick files are unchanged from the accepted page (md5 e1d1cc46).
