@@ -1,0 +1,11 @@
+# ACCEPTED - job 22, PRU 2027 redone from 2026 as counted (2026-11-30)
+
+His answer, question 22, Angie's chat, question tool, 2026-11-30: "Accept, fix boxes later (Recommended)".
+
+- Page: job22 e1d1cc46.html in this folder (md5 e1d1cc463629bcee322aa91ce07d5157, 207,444 bytes), the bench's site\job22 TEST4.html. Accept record: job22 e1d1cc46.html.accept.json, written and checked by accept_record.py, RESULT: ACCEPTED 2026-11-30.
+- LAWYER round 1: FAIL, F1 students per class cut to 4 decimals (2839a70f). His Q21: "no decimals allowed on students and classes". Repaired.
+- LAWYER round 2: PASS, 0 findings: C:\AI_Building\AI_LAWYER\Office desk\Verdicts\2026-11-30 Angie PRU job 22 2027 redo round 2 - 395f7464.md. Blind checker r1 and r2: REACHES GOAL (CHECKER FINDINGS r1.md, r2.md). Order gap: LAWYER's round 2 started before Angie's own round 2 checker; named in its verdict.
+- Figures: 2027 553 classes, 4,589 students, sales $1,798,241.59, coach cost $525,705, rent $172,332.44, gross profit $1,100,204.15. 2026 unchanged from job 21.
+- For Rick: PRU 2027 by month for Rick.csv in this folder, the accepted page's Download for Rick, 2027 rows, by month (classes, students, class fees, LDW, other, sales, cost of sale, rent).
+- Left for later (his Q22): the students-per-class boxes show long decimals, and a typed figure is rounded to 2 decimals, which can give part-students (LAWYER round 2 risks 1-2). On TO DO.
+- ONE VIEW: updated last, when he says he is done with changes (his words, 2026-11-30).

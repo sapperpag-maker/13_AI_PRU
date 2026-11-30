@@ -1,0 +1,27 @@
+{
+ "tab": "pru-planner",
+ "page_md5": "e1d1cc463629bcee322aa91ce07d5157",
+ "data_date": "2026-11-30",
+ "sources": [
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-29 PRU 2026 classes by site and type - ANGIE-HOME-W29\\site\\job21 TEST4.html",
+   "md5": "0aa03ea086436e8b7d886fcafadfddf4"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-29 PRU 2026 classes by site and type - ANGIE-HOME-W29\\data\\out_2026_TEST4.json",
+   "md5": "3e266bdf61e4a15cba149bd26d6bfe0b"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU 2027 redo - ANGIE-HOME-W30\\prog\\build_2027.py",
+   "md5": "9eaa0905a400cf5a82a0cd7e4ac2c862"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU 2027 redo - ANGIE-HOME-W30\\prog\\holidays.py",
+   "md5": "32febc0b244430455a390d2134d96808"
+  }
+ ],
+ "accepted": {
+  "words": "Accept, fix boxes later (Recommended)",
+  "where": "Angie's chat (PRU), question 22, 2026-11-30; LAWYER round 2 PASS (0): C:\\AI_Building\\AI_LAWYER\\Office desk\\Verdicts\\2026-11-30 Angie PRU job 22 2027 redo round 2 - 395f7464.md"
+ }
+}
