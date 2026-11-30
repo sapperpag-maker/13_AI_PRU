@@ -184,7 +184,7 @@ Read: `PRU 2027 for Rick - 2026-11-29\PRU detail by type site month.csv`, its `n
 - **Format:** the header is exactly `year,measure,class_type,site,month,value`. Every row has year 2026 and measure `classes`. Every class_type and site is spelled as the format lists them, months run `Jan` to `Dec`, and every value is a plain whole number. The file is UTF-8 with no BOM and CRLF line ends; the format does not set line ends.
 - **Adds up to the 45-row CSV:** summed by site x type, with IME mapped to `Start/First Ride/IME`, all 45 rows are equal. By type: 2-Wheel 399, 3-Wheel 54, ARC 1, BRC2 15, IME 28.
 - **45-row CSV md5:** 60b89f03f3e673a1332f0292d95564f0, unchanged.
-- **TIE.txt:** it now names the RESCH class, `unknown code/site [('R261227-ACPS1', 'RESCH', 'CPSWB', '2026-12-27')]`. "after 11/20/26" is now 21, which is correct: 22 minus that class.
+- **TIE.txt:** it now names the RESCH class, `unknown code/site [('RESCH', 'CPSWB', '2026-12-27')]`. "after 11/20/26" is now 21, which is correct: 22 minus that class.
 - **notes.md, its numbers:**
   - Tie table 399/398, 54/54, 1/1, 15/15, 28/28, 497/496: right.
   - BRCE 346/345: right.

@@ -1,7 +1,7 @@
 source: C:/AI_Building/AI_MISC/06 Benches/2026-11-29 PRU 2026 classes by site and type - ANGIE-HOME-W29/data/Sergio PRU Class Data.xlsx  md5 73f114c28065272c8588767ce1b85312  sheet 'Sergio 2026' (cols Class Code, Course Code, First Date, Site, Status)
 summary: C:/Users/Sergio/.claude/uploads/034bc097-973b-403b-8a90-c7678efdb939/f32ce509-Class_Data.xlsx  md5 542d634b60f1ae711f43206c20ba6503  sheet '2027 Projections' cols G:H (row given per code)
 rule: one class = one Class Code; counted if First Date <= 2026-11-20 and >=1 student with status I-* or COMPLETE
-classes in sheet 552; counted 497; left out {'after 11/20/26': 21, 'no student with a result (cancelled / no-show only)': 33}; unknown code/site [('R261227-ACPS1', 'RESCH', 'CPSWB', '2026-12-27')]
+classes in sheet 552; counted 497; left out {'after 11/20/26': 21, 'no student with a result (cancelled / no-show only)': 33}; unknown code/site [('RESCH', 'CPSWB', '2026-12-27')]
 
 type | this CSV | course summary | Rick | gap (CSV - summary)
 2-Wheel | 399 | 398 | 398 | 1

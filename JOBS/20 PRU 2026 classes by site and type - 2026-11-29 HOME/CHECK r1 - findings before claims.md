@@ -6,7 +6,7 @@ Written before reading the builder's program, TIE.txt or CSV. My scripts: `C:\Us
 
 **Source facts (Sergio 2026, header row 3):** 4,705 student rows, 552 class codes. No class code is split across two courses, sites or first dates (0 splits). First dates run 2026-01-10 to 2026-12-27.
 
-**Codes outside the maps:** course `RESCH` at site `CPSWB`: one class, R261227-ACPS1, first date 2026-12-27, 53 rows. It is not in the summary's course list and is after 12/20; I leave it out. `VABEACH3` does not occur; `VABEACH` (2 BRCE classes) and `VABEACH2` (63 classes) both map to Virginia Beach. No other code outside the maps.
+**Codes outside the maps:** course `RESCH` at site `CPSWB`: one class, first date 2026-12-27, 53 rows. It is not in the summary's course list and is after 12/20; I leave it out. `VABEACH3` does not occur; `VABEACH` (2 BRCE classes) and `VABEACH2` (63 classes) both map to Virginia Beach. No other code outside the maps.
 
 **Summary (f32ce509-Class_Data.xlsx, 2027 Projections, rows 95-105, col H):** 3WBRE 45, 3WBRM 9, ARC 1, BRC2P 1, BRC2W 14, BRCE 345, BRCEM 44, BRCES 1, BRCR 6, BRCSA 2, IME 28 = 496. By type: 2-Wheel 398, 3-Wheel 54, ARC 1, BRC2 15, IME 28.
 
@@ -17,7 +17,7 @@ Written before reading the builder's program, TIE.txt or CSV. My scripts: `C:\Us
 
 **Is the cut grounded or tuned?** Partly grounded: the same file's note "Classes For Each Site ... as of 11/20/26" (2027 Projections A72:D82) dates the summary's snapshot, and the summary cannot have counted classes whose results were entered after it was run. But the cut is also the one that fits, so it is fitted to the summary, not read from it. Student totals do not tie exactly under any cut (e.g. BRCE passed: summary 2,564, export to 11/20 2,592; BRCES passed 5 vs 8), so the summary is a different, earlier snapshot of the same system. The note's site counts (total 448, Manassas Mall 81, Woodbridge 71, no Clarksburg) match neither my graded counts nor all-class counts; I did not use them.
 
-**The gap:** 2-Wheel 399 vs 398, BRCE +1. I cannot name which class from the files. Weakest candidate: B260328-29ANEW1 (Newport News, 3/28, one I-PASS, two N-CANCEL), not proven.
+**The gap:** 2-Wheel 399 vs 398, BRCE +1. I cannot name which class from the files. Weakest candidate: a class (Newport News, 3/28, one I-PASS, two N-CANCEL), not proven.
 
 **My site x type count (graded, First Date <= 2026-11-20):**
 

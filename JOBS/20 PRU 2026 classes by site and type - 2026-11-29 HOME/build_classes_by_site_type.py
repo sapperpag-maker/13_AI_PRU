@@ -32,12 +32,12 @@ for r in rows:
     if not cc: continue
     key = (r[I["Course Code"]], r[I["Site"]], r[I["First Date"]].date())
     c = cls.setdefault(cc, {"key": key, "took": False})
-    assert c["key"] == key, f"class {cc} has two course/site/date"
+    assert c["key"] == key, f"one class has two course/site/date: {c['key']} and {key}"  # never print a class code (M-2987)
     c["took"] |= took(r[I["Status"]])
 n = collections.Counter(); m = collections.Counter(); left = collections.Counter(); unknown = []
 for cc, c in cls.items():
     course, site, date = c["key"]
-    if course not in CODE2TYPE or site not in CODE2SITE: unknown.append((cc, course, site, str(date))); continue
+    if course not in CODE2TYPE or site not in CODE2SITE: unknown.append((course, site, str(date))); continue
     if date > AS_OF: left["after 11/20/26"] += 1; continue
     if not c["took"]: left["no student with a result (cancelled / no-show only)"] += 1; continue
     n[(CODE2SITE[site], CODE2TYPE[course], course)] += 1

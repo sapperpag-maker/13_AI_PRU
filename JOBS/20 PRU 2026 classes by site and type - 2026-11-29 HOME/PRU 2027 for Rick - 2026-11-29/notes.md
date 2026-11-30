@@ -21,7 +21,7 @@ Summary: Class_Data.xlsx, sheet 2027 Projections, "Course Summary Report for Dat
 
 **Gap: 2-Wheel +1, from BRCE (346 against 345).** Which class it is, and at which site, is not known from the files. Nothing was dropped to force the tie. The summary's student totals do not tie to this export either, so the summary was likely run on an earlier copy of the data.
 
-Every class is placed at a site, so none goes under `All`. One class is outside the maps and left out: R261227-ACPS1, course RESCH, site CPSWB, 2026-12-27.
+Every class is placed at a site, so none goes under `All`. One class is outside the maps and left out: course RESCH, site CPSWB, 2026-12-27.
 
 ## Ties 2 and 3
 Not in this file (no revenue or cost_of_sale rows).
