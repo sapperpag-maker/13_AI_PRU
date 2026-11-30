@@ -1,0 +1,28 @@
+# GOAL - job 23: each range holds its own BRC2 and First Ride
+
+His words, Angie's chat, 2026-11-30:
+- After Rick's round 15 message on hidden BRC2 and First Ride rows: "you need to fix teh planner accordingly".
+- His Q26: "Range holds its own (Recommended)".
+
+That option reads: each range shows its BRC2 and First Ride on its own tab, in the P&L by range and in Results by range. The other tab keeps ARC only, so nothing is counted twice, and totals do not change. This replaces his 84 of job 19, which put every BRC2 and First Ride class on the "ARC, BRC2, IME and Other" tab.
+
+Built on the accepted page job22 011333f1.html (job 22 folder).
+
+## What the finished page shows
+1. A range = its site's 2-Wheel, 3-Wheel, BRC2 and First Ride (IME), in both years, wherever the page shows a range:
+   - the plan tab's range picker;
+   - the Students and Classes tab;
+   - the P&L by range: sales, coach cost, rent and gross profit;
+   - Results by range on 2027 Goals: 2026 classes and students from job 21's count; 2026 and 2027 sales, gross profit, classes and students;
+   - the per-range sheets of Download my edits.
+2. The tab and row now called "ARC, BRC2, IME and Other" holds only what has no range: ARC (carried with no site), HD, and any class at a site with no range. It is renamed "ARC and Other".
+3. Every total is unchanged from job22 011333f1.html: 2026 and 2027 classes, students, sales, coach cost, rent and gross profit, and the P&L. The 2027 plan (PLAN0) and both Download for Rick files are byte-identical.
+4. Where a range had a note saying its BRC2 and First Ride are counted on the other tab, that note goes.
+5. ONE VIEW is updated last, when he says he is done with changes.
+
+## The tests that say it shows it
+1. Each range row's 2026 classes and students on Results by range = job 21's out_2026_TEST4.json for that site (2-Wheel, 3-Wheel, BRC2, IME); "ARC and Other" = ARC and any site-less row. Rows add to 523 and 4,360.
+2. Each range's 2027 classes = the sum of PLAN0 unitMonths for that site's four types; rows add to 553.
+3. P&L by range: every range's sales, coach cost, rent and GP rebuilt by program from the page's own units; the rows add to the P&L totals to the cent.
+4. Totals, PLAN0 and Download for Rick identical to job22 011333f1.html; no console error; class-code scan 0.
+5. A planted fault (one range's BRC2 left on the other row) is caught.
