@@ -16,7 +16,7 @@ Built on the accepted page job22 011333f1.html (job 22 folder).
    - Results by range on 2027 Goals: 2026 classes and students from job 21's count; 2026 and 2027 sales, gross profit, classes and students;
    - the per-range sheets of Download my edits.
 2. The tab and row now called "ARC, BRC2, IME and Other" holds only what has no range: ARC (carried with no site), HD, and any class at a site with no range. It is renamed "ARC and Other".
-3. Every total is unchanged from job22 011333f1.html: 2026 and 2027 classes, students, sales, coach cost, rent and gross profit, and the P&L. The 2027 plan (PLAN0) and both Download for Rick files are byte-identical.
+3. Every 2026 total is unchanged from job22 011333f1.html. The 2027 plan (PLAN0) changes only as item 9 says, and every 2027 figure, the P&L and both Download for Rick files change only through it.
 4. Where a range had a note saying its BRC2 and First Ride are counted on the other tab, that note goes.
 5. ONE VIEW is updated last, when he says he is done with changes.
 6. The course called First Ride, Start or IME is named First Ride everywhere the page shows it: tabs, rows, notes and downloads (Download for Rick excepted, which must stay byte-identical, item 3). His words, Angie's chat, 2026-11-30: "first ride IS start which is IME. You use First Start only"; his Q28: "First Ride", and typed again: "First Ride".
@@ -25,13 +25,15 @@ Built on the accepted page job22 011333f1.html (job 22 folder).
    - 2026 BRC2 and First Ride classes and students, by range, come from job 21's count, on Results by range and on Students and Classes (students and classes views);
    - 2026 BRC2 and First Ride sales, by range, come from the Manual Log's sheet Master (column Total Fee, by Site and Class Date month), which is where the page's 2026 BRC2 ($37,912) and First Ride ($7,821) sales already come from (his Q32, Angie's chat, 2026-11-30, "Build it", after his words "You have the classes ranges and students in REMs, You have the money in the log ... What is your obstacle?"); all of 2025 stays on "ARC and Other", with a short note saying the Manual Log's summary has no range for it;
    - the consequence, the office's reading of Q30, told to him in the next reply: on Students and Classes, 2026 students and classes add the Manual Log's 2-Wheel, 3-Wheel, ARC and HD to REMS's BRC2 and First Ride, so that tab's 2026 totals move from the Manual Log's to that mix. Item 3's "unchanged" holds for every other total.
+8. 2027 = 2026 + 20 classes, 543 in all (his words, Angie's chat, 2026-11-30, on Rick's budget sheet: "didn we say 20 class? 10 beach 10 clarcksburg", "do 20 total more for 2027"; his Q36 "Total 543 (Recommended)"). Job 22's method is unchanged but for the number of extra 2-Wheel classes: 16, 8 at Clarksburg and 8 at Virginia Beach, spread as in job 22 item 2, then the holiday rule (job 22 item 2b), which adds a net 4 elsewhere. This replaces job 22's 26 extras (his Q16 "+5%", Q18).
 
 ## The tests that say it shows it
 1. Each range row's 2026 classes and students on Results by range = job 21's out_2026_TEST4.json for that site (2-Wheel, 3-Wheel, BRC2, IME); "ARC and Other" = ARC and any site-less row. Rows add to 523 and 4,360.
 2. Each range's 2027 classes = the sum of PLAN0 unitMonths for that site's four types; rows add to 553.
 3. P&L by range: every range's sales, coach cost, rent and GP rebuilt by program from the page's own units; the rows add to the P&L totals to the cent.
-4. Totals, PLAN0 and Download for Rick identical to job22 011333f1.html; no console error; class-code scan 0.
+4. Every 2026 total identical to job22 011333f1.html; outside PLAN0 the page differs from TEST2 (the page before item 8) in nothing; no console error; class-code scan 0.
 5. A planted fault (one range's BRC2 left on the other row) is caught.
 6. A scan of the page's shown text and its Download my edits finds no "IME" and no "Start" naming the course.
 7. On Students and Classes, each range's 2026 BRC2 and First Ride classes and students = job 21's count for that site; "ARC and Other" shows no 2026 BRC2 or First Ride classes or students, and keeps all of their 2025, with the note.
 8. Each range's 2026 BRC2 and First Ride sales, by month, = the Manual Log's Master Total Fee for that site and Class Date month; "ARC and Other" shows no 2026 BRC2 or First Ride sales; the 2026 sales total of every view is unchanged.
+9. Item 8: with nothing saved, 2027 classes total 543; each range, type and month = job 21's 2026 + the extras (Clarksburg 8, Virginia Beach 8, spread as job 22 item 2), then job 22's holiday rule; the same method with 26 extras gives back job 22's PLAN0 exactly; Download for Rick's 2027 classes are 543 and its 2027 sales equal the P&L's Total Sales.
