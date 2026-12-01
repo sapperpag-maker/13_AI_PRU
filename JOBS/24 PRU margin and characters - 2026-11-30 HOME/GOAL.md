@@ -30,8 +30,8 @@ Built on the accepted page job23 9ebfda00.html (job 23 folder, md5 9ebfda0075692
 9. **The row "Loss Damage Waiver, other parts and range aid" has $70,000 of 2027B sales.** His words, on job24 72d97ad0.html: "LDW make it 70k for 2027b"; his Q51 "The whole row (Recommended)". Other parts stay $21,026.81; Loss Damage Waiver is $70,000 less other parts ($48,973.19), spread over the months as class fees are. The office's reading (R-0553): it is a fixed amount, so the row stays $70,000 whatever is typed on the plan.
 10. **2026 coach cost by range is Rick's actual cost by site.** It replaces item 4's coach estimate; rent stays item 4's estimate. His Q52 "Rick's actual by site (Recommended)", 2026-11-30.
    - Each range's 2026 coach cost is its own 2026 cost of sale in Rick's 2026 detail (src-2026, the page's own data).
-   - The cost tied to no site ($64,134.07) and the gap to the books ($6,932.38) are spread over the nine ranges in proportion to their own cost, so coach cost still adds to the 2026 Cost of Sales and the Total stays $1,058,440.
-   - The office's reading (R-0553): ARC and Other keeps ARC's own cost ($580, at Manassas Mall) and takes no share of the spread, as the option said "spread over the ranges".
+   - ARC and Other carries ARC's own cost ($580, at Manassas Mall) and HD's ($6,850, tied to no site), and no share of the spread. His Q53 "Give HD's cost to ARC and Other", 2026-11-30.
+   - The rest tied to no site ($57,284.07) and the gap to the books ($6,932.38), $64,216.45 in all, are spread over the nine ranges in proportion to their own cost, so coach cost still adds to the 2026 Cost of Sales and the Total stays $1,058,440.
    - Item 6's note now says coach cost is Rick's actual by site and rent the estimate.
    - The blind checker r1's notes, fixed: in Download my edits the margins and the change show to one decimal, the margins headed "(%)"; the change is the difference of the two margins as shown; a 2-Wheel line with one or two coaches by month says "one, or 2026's mix, by month".
 8. **Nothing else changes:**
