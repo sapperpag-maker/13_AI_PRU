@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRU COGS 2027 vs 2026</title>
+<style>
+  :root{--bg:#ffffff;--ink:#1b1f24;--mute:#5b6570;--line:#d9dee3;--soft:#f3f5f7;--up:#a3341c;--down:#1f6f43;--acc:#1f4e79;}
+  @page{size:16in 9in;margin:0}
+  *{box-sizing:border-box}
+  body{margin:0;background:#e9ecef;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink)}
+  .slide{width:1600px;height:900px;margin:0 auto;background:var(--bg);padding:28px 44px;display:flex;flex-direction:column;gap:10px}
+  h1{margin:0;font-size:30px;color:var(--acc)}
+  .sub{margin:2px 0 0;font-size:15px;color:var(--mute)}
+  .rules{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  .rule{background:var(--soft);border-left:5px solid var(--acc);padding:10px 14px;font-size:14px;line-height:1.38}
+  .rule>b:first-child{display:block;font-size:15px;margin-bottom:3px}
+  table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+  th,td{padding:3px 7px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  th{font-size:12px;color:var(--mute);font-weight:600;vertical-align:bottom;white-space:normal}
+  th.grp{text-align:center;border-bottom:2px solid var(--acc);color:var(--acc);font-size:13px}
+  td:first-child,th:first-child{text-align:left}
+  tr.tot td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+  .up{color:var(--up)} .down{color:var(--down)}
+  .sep{border-left:2px solid var(--line)}
+  .bottom{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;font-size:14px;line-height:1.4}
+  .bridge td{font-size:13px;padding:2px 8px}
+  .foot{margin-top:auto;font-size:11.5px;color:var(--mute);line-height:1.4}
+  .tag{display:inline-block;background:#fff4d6;border:1px solid #e0b84a;padding:1px 8px;font-size:12px;color:#6b4e00;margin-left:8px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="slide">
+  <div>
+    <h1>PRU cost of goods sold: 2027 budget against 2026 <span class="tag">Not yet checked by LAWYER</span></h1>
+    <p class="sub">Cost of goods sold = coaches + rent. 2026: <b>$586,516.45</b>. 2027B: <b>$592,797.34</b>, up <b>$6,280.89</b>. Planner page job26 cf1473d3.html, round 9, his Q87 "rent follows weekends, coaches follow classes!".</p>
+  </div>
+
+  <div class="rules">
+    <div class="rule"><b>1. 2026 coaches by range ($421,005.32, the book)</b>
+      Each range's own 2026 coach cost (Rick's 2026 detail by site; 9 ranges, $356,291.25), plus the $57,284.07 tied to no range, spread by each range's own cost (× 1.160779). That gives $413,575.32 for the 9 ranges. ARC and HD keep their own $7,430.</div>
+    <div class="rule"><b>2. 2026 rent by range ($165,511.13, the book)</b>
+      Each range's weekends × its weekend rate + storage ($171,558 in all), scaled to the book's 2026 Rent (× 0.964753). 2026 weekends are counted from the class data: weeks holding a class, cancelled classes out (268).</div>
+    <div class="rule"><b>3. 2027 rule</b>
+      Coaches = 2026 coach cost ÷ 2026 classes = <b>cost per class</b>, × 2027 classes, month by month.<br>
+      Rent = 2026 rent ÷ 2026 weekends = <b>rent per weekend</b>, × 2027 weekends (kept at 2026's).<br>
+      ARC: 1 class at its $390 rate. HD is not offered in 2027.</div>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th></th><th class="grp" colspan="5">Coaches: follow classes</th><th class="grp sep" colspan="4">Rent: follows weekends</th><th class="grp sep" colspan="3">Cost of goods sold</th></tr>
+      <tr><th>Range</th><th>2026 coaches</th><th>2026 classes</th><th>Cost per class</th><th>2027 classes</th><th>2027 coaches</th>
+          <th class="sep">2026 rent</th><th>Weekends 26 = 27</th><th>Rent per weekend</th><th>2027 rent</th>
+          <th class="sep">2026</th><th>2027B</th><th>Change</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Clarksburg</td><td>$34,271.99</td><td>56</td><td>$612.00</td><td>65</td><td>$39,779.99</td><td class="sep">$19,671.32</td><td>26</td><td>$756.59</td><td>$19,671.32</td><td class="sep">$53,943.31</td><td>$59,451.31</td><td class="up">+$5,508.00</td></tr>
+      <tr><td>Virginia Beach</td><td>$38,218.64</td><td>64</td><td>$597.17</td><td>73</td><td>$43,593.14</td><td class="sep">$18,482.74</td><td>31</td><td>$596.22</td><td>$18,482.74</td><td class="sep">$56,701.38</td><td>$62,075.88</td><td class="up">+$5,374.50</td></tr>
+      <tr><td>Woodbridge</td><td>$66,863.76</td><td>72</td><td>$928.66</td><td>74</td><td>$68,721.09</td><td class="sep">$33,645.77</td><td>35</td><td>$961.31</td><td>$33,645.77</td><td class="sep">$100,509.53</td><td>$102,366.86</td><td class="up">+$1,857.33</td></tr>
+      <tr><td>Fairfax GMU</td><td>$38,175.11</td><td>32</td><td>$1,192.97</td><td>33</td><td>$39,368.08</td><td class="sep">$9,551.06</td><td>18</td><td>$530.61</td><td>$9,551.06</td><td class="sep">$47,726.17</td><td>$48,919.14</td><td class="up">+$1,192.97</td></tr>
+      <tr><td>Manassas Mall</td><td>$76,824.69</td><td>87</td><td>$883.04</td><td>87</td><td>$76,824.69</td><td class="sep">$23,081.72</td><td>43</td><td>$536.78</td><td>$23,081.72</td><td class="sep">$99,906.41</td><td>$99,906.41</td><td>$0.00</td></tr>
+      <tr><td>Colonial Heights</td><td>$46,460.17</td><td>48</td><td>$967.92</td><td>48</td><td>$46,460.17</td><td class="sep">$16,410.45</td><td>27</td><td>$607.79</td><td>$16,410.45</td><td class="sep">$62,870.62</td><td>$62,870.62</td><td>$0.00</td></tr>
+      <tr><td>Stafford</td><td>$31,448.40</td><td>30</td><td>$1,048.28</td><td>30</td><td>$31,448.40</td><td class="sep">$8,200.40</td><td>17</td><td>$482.38</td><td>$8,200.40</td><td class="sep">$39,648.80</td><td>$39,648.80</td><td>$0.00</td></tr>
+      <tr><td>Manassas GMU</td><td>$24,405.37</td><td>40</td><td>$610.13</td><td>40</td><td>$24,405.37</td><td class="sep">$9,261.63</td><td>24</td><td>$385.90</td><td>$9,261.63</td><td class="sep">$33,667.00</td><td>$33,667.00</td><td>$0.00</td></tr>
+      <tr><td>Newport News</td><td>$56,907.18</td><td>93</td><td>$611.91</td><td>92</td><td>$56,295.27</td><td class="sep">$27,206.04</td><td>47</td><td>$578.85</td><td>$27,206.04</td><td class="sep">$84,113.22</td><td>$83,501.31</td><td class="down">−$611.91</td></tr>
+      <tr><td>ARC and Other (ARC, HD)</td><td>$7,430.00</td><td>1</td><td>–</td><td>1</td><td>$390.00</td><td class="sep">$0.00</td><td>–</td><td>–</td><td>$0.00</td><td class="sep">$7,430.00</td><td>$390.00</td><td class="down">−$7,040.00</td></tr>
+      <tr class="tot"><td>Total</td><td>$421,005.32</td><td>523</td><td></td><td>543</td><td>$427,286.21</td><td class="sep">$165,511.13</td><td>268</td><td></td><td>$165,511.13</td><td class="sep">$586,516.45</td><td>$592,797.34</td><td class="up">+$6,280.89</td></tr>
+    </tbody>
+  </table>
+
+  <div class="bottom">
+    <table class="bridge">
+      <tr><td>2026 cost of goods sold</td><td>$586,516.45</td></tr>
+      <tr><td>+ 21 extra classes: Clarksburg 9, Virginia Beach 9, Woodbridge 2, Fairfax 1, each at its range's cost per class</td><td class="up">+$13,932.80</td></tr>
+      <tr><td>− 1 class fewer at Newport News (93 to 92)</td><td class="down">−$611.91</td></tr>
+      <tr><td>− HD not offered in 2027 (its 2026 coaches)</td><td class="down">−$6,850.00</td></tr>
+      <tr><td>− ARC: 2026 coaches $580, 2027 1 class at $390</td><td class="down">−$190.00</td></tr>
+      <tr><td>Rent: same 268 weekends</td><td>$0.00</td></tr>
+      <tr class="tot"><td>2027B cost of goods sold</td><td>$592,797.34</td></tr>
+    </table>
+    <div>
+      <b>What it means</b><br>
+      Sales: $1,660,571.02 in 2026, $1,715,583.50 in 2027B.<br>
+      Gross profit: $1,074,054.57 (64.7%) in 2026, $1,122,786.16 (65.4%) in 2027B, <b>+0.7 points</b>.<br>
+      The 21 extra classes cost $13,932.80 of coaches, but add more in sales, at the 2027 prices with 10 students each (his Q77).<br>
+      HD's 2026 cost goes because HD is not offered in 2027 (his words 150 and 151, job 09).
+    </div>
+  </div>
+
+  <div class="foot">
+    Sources: 2026 Cost of Sales $421,005.32, Rent $165,511.13 and Sales $1,660,571.02 come from Rick's round 19 budget book, sheet 'PRU P&L'. Own coach cost by range comes from Rick's 2026 detail by site. Classes and weekends come from the class data (REMS) of 2026-11-30. Every 2027 figure is read from the planner page job26 cf1473d3.html on a fresh load (Download for Rick: cost of sale $427,286.21, rent $165,511.13).
+    Rounding: cost per class and rent per weekend are shown to the cent, but are used unrounded, so a row can differ by a cent from multiplying the figures shown. The 2026 coach total adds to $421,005.31 by range against the book's $421,005.32. The 21 extras add to $13,932.79 in the page's own total, against $13,932.80 by range.
+  </div>
+</div>
+</body>
+</html>
