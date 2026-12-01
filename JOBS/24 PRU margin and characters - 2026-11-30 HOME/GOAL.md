@@ -1,6 +1,6 @@
 # GOAL - job 24: margin % 2026 against 2027, and no weird characters
 
-DRAFT, waiting on his yes.
+His yes: Q49 "Build it (Recommended)", Angie's chat, 2026-11-30.
 
 His words, Angie's chat, 2026-11-30, with a screenshot of 2027 Goals:
 - "weird characters."
@@ -32,6 +32,13 @@ Built on the accepted page job23 9ebfda00.html (job 23 folder, md5 9ebfda0075692
    - every 2026 sales, class and student figure;
    - both Download for Rick files, but for item 7;
    - the P&L tab, but for item 7.
+
+## The office's readings made while building, for his yes (R-0553)
+- Item 7's share is counted on the same 2026 classes the page shows (2-Wheel courses BRCE, BRCEM, BRCES, BRCR, BRCSA; a class with a student started or complete): 408 classes, every one with a coach named. The 433 above counted every class code, cancelled ones too.
+- A 2-Wheel class the plan already costs with one coach (6 students or fewer) stays at $625; the mix replaces only the two-coach rate.
+- 2026 coach cost by range uses the same rates, 2-Wheel at its range's 2026 mix; 2026 rent uses the 2026 weekend rate (not the 2027 renewal). Typed 2027 figures never move 2026.
+- Download my edits' 2027 Goals sheet repeats the table, so it carries the 2026 gross profit by range and the three margin columns too.
+- On Prices, a 2-Wheel line costed at the mix shows "2026's mix" where it showed "two" coaches.
 
 ## The tests that say it shows it
 1. A scan of the shown text of every tab, every range and Download my edits finds no "Ã", "Â" or "â€". The page's first lines carry the UTF-8 line.

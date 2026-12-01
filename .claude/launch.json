@@ -220,6 +220,36 @@
         "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU 2027 redo - ANGIE-HOME-W30\\site"
       ],
       "port": 8822
+    },
+    {
+      "name": "pru-job23-ranges",
+      "runtimeExecutable": "python3.14",
+      "runtimeArgs": [
+        "-B",
+        "-m",
+        "http.server",
+        "8823",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU job 23 ranges - ANGIE-HOME-W30b\\out"
+      ],
+      "port": 8823
+    },
+    {
+      "name": "pru-job24-margin",
+      "runtimeExecutable": "python3.14",
+      "runtimeArgs": [
+        "-B",
+        "-m",
+        "http.server",
+        "8824",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU job 24 margin - ANGIE-HOME-W30b\\out"
+      ],
+      "port": 8824
     }
   ]
 }
