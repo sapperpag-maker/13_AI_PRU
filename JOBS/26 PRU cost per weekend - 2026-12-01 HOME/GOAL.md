@@ -10,6 +10,8 @@ His words, Angie's chat, 2026-11-30 and 2026-12-01:
 - Q61: "Same classes as shown (Recommended)". Q62: "2026 actual per weekend (Recommended)". Q63: "Rick's share of sales".
 - Q64: "A box per range (Recommended)". Q65: "Take the book's 2026 (Recommended)". Q66: "Its own line (Recommended)". Q67: "range aid goes into cogs".
 - Q72: "Move aides' pay into COGS (Recommended)". Q74: "check how it grows, fixed by year or variable". Q75: "Per weekend, like coaches (Recommended)".
+- Typed: "loss damage waiver should not lose anything, put it back at the same ratio to sales it had in 2026"; Q76: "Share of class fees (Recommended)".
+- Typed: "the extra classes fill them at 10 students per class"; Q77: "Yes, extra classes at 10 (Recommended)". Q78 (after checker r3 FAIL, the second failed check): "Rebuild once, then check (Recommended)".
 
 Built on the accepted page job25 dec4131e.html (job 25 folder, md5 dec4131e684f11fec728e8f8ee5cb12f; his Q57 "Accept (Recommended)").
 
@@ -23,10 +25,17 @@ Built on the accepted page job25 dec4131e.html (job 25 folder, md5 dec4131e684f1
 7. **Expenses follow Rick's round 19**: the share-of-sales lines are the 2026 line ÷ $1,660,571.02 × each 2027 month's sales; his fixed lines as he has them (Q63).
 8. **The Download for Rick files carry the new cost**, so the book can print rent on its own line (Q66) and range aid inside cost of goods sold (Q67).
 
+9. **Loss Damage Waiver and other parts are their 2026 share of class fees** (Q76): the row, each month, = that month's 2027 class fees × (the 2026 row, $75,481.02 = the book's 2026 sales less the Manual Log's weekly summary, ÷ the 2026 class fees by class date, $1,602,640.00) = 4.7098%; Loss Damage Waiver keeps its 3.02% (job 25); the other parts are the rest. The notes on Prices say so. This replaces job 25's fixed $21,026.81 of other parts and the $70,000 row.
+10. **Extra classes fill at 10 students** (Q77): for each range and course, the 2027 classes above its 2026 count (class data, the page's 2026 classes; First Ride is IME in 2026) get 10 students each; the others keep their students per class. The extra classes sit in the months where 2027 has more classes than 2026, in proportion to each month's surplus (the office's reading); a class moved between months is not extra.
+11. **The notes name things as they now are** (checker r3): no note names "range aid" in the Loss Damage Waiver row; the 2026 gross profit note says it takes off the range aides.
+
 ## The tests that say it shows it
 1. Fresh load: each range's 2027 coaches and rent equals its 2026 cost per weekend × its 2026 weekends, to the cent; the ranges add to the total; the $57,284.07 is spread and adds back to the cent; cost of goods sold has no line but coaches, rent and range aid.
-2. Type extra classes in one range: its sales rise, its cost of goods sold does not move, its margin rises.
+2. Type extra classes in one range: its sales rise, its cost of goods sold does not move, its margin rises; the Loss Damage Waiver row rises by 4.7098% of the added class fees.
 3. Type one more weekend in one range: its cost rises by exactly its 2026 cost per weekend (coaches, rent and $114.74 of aides); no other range moves.
+9. Fresh load: the Loss Damage Waiver row = 4.7098% × class fees each month, to the cent; Loss Damage Waiver alone = 3.02% × class fees.
+10. Fresh load: 21 extra classes (Woodbridge 2-Wheel 1, Fairfax 2-Wheel 1, Virginia Beach 2-Wheel 9, Clarksburg 2-Wheel 9, Woodbridge First Ride 1), each with 10 students, every other class as before; no unit whose 2027 classes do not exceed 2026's gets an extra class.
+11. No note on the page names "other parts and range aid".
 8. Fresh load: the range aides add to $30,750, each range's to $114.74 × its weekends; nothing sits in the Loss Damage Waiver block's cost; 2026 and 2027 Salaries are the book's less the aides, and the totals add up.
 4. With nothing typed, the 2027 gross margin in total is above 2026's.
 5. Every 2026 line on the page equals Rick's round 19 2026 file to the cent, but for the rent move of item 6, and the page's 2026 totals add up; every share-of-sales line equals his share × the month's sales.
