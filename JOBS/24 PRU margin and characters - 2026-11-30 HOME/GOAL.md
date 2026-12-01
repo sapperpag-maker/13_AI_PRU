@@ -28,6 +28,12 @@ Built on the accepted page job23 9ebfda00.html (job 23 folder, md5 9ebfda0075692
    - Each range's 2027 2-Wheel classes are now costed in its own 2026 share: one-coach classes at the page's one-coach rate, $625 (Class Data, 2027 Projections, already on the page); two-coach classes at $1,050.
    - The office's reading, for your yes (R-0553): classes with no coach named are left out of the share; three-coach classes count as two (the page has no three-coach rate); a range with no 2026 2-Wheel class keeps two coaches. A coach cost typed for a range still wins.
 9. **The row "Loss Damage Waiver, other parts and range aid" has $70,000 of 2027B sales.** His words, on job24 72d97ad0.html: "LDW make it 70k for 2027b"; his Q51 "The whole row (Recommended)". Other parts stay $21,026.81; Loss Damage Waiver is $70,000 less other parts ($48,973.19), spread over the months as class fees are. The office's reading (R-0553): it is a fixed amount, so the row stays $70,000 whatever is typed on the plan.
+10. **2026 coach cost by range is Rick's actual cost by site.** It replaces item 4's coach estimate; rent stays item 4's estimate. His Q52 "Rick's actual by site (Recommended)", 2026-11-30.
+   - Each range's 2026 coach cost is its own 2026 cost of sale in Rick's 2026 detail (src-2026, the page's own data).
+   - The cost tied to no site ($64,134.07) and the gap to the books ($6,932.38) are spread over the nine ranges in proportion to their own cost, so coach cost still adds to the 2026 Cost of Sales and the Total stays $1,058,440.
+   - The office's reading (R-0553): ARC and Other keeps ARC's own cost ($580, at Manassas Mall) and takes no share of the spread, as the option said "spread over the ranges".
+   - Item 6's note now says coach cost is Rick's actual by site and rent the estimate.
+   - The blind checker r1's notes, fixed: in Download my edits the margins and the change show to one decimal, the margins headed "(%)"; the change is the difference of the two margins as shown; a 2-Wheel line with one or two coaches by month says "one, or 2026's mix, by month".
 8. **Nothing else changes:**
    - every 2027 figure but 2-Wheel coach cost and what follows from it (gross profit, margin, the P&L's Cost of Sales and both Download for Rick files' 2027 cost rows);
    - every 2026 sales, class and student figure;
@@ -52,4 +58,5 @@ Built on the accepted page job23 9ebfda00.html (job 23 folder, md5 9ebfda0075692
 7. Item 7: a program counts, from the class data, each range's 2026 2-Wheel classes with one and with two coaches (counts only, never a name). It rebuilds each range's 2027 2-Wheel coach cost by month, and checks it to the cent against the page. 2027 sales do not move.
 5. A planted fault (one range's 2026 rent left unscaled) is caught by test 2.
 6. No console error. The class-code scan finds 0.
+9. Item 10: a program rebuilds each block's 2026 coach cost from src-2026's cost of sale by site and the spread, and checks it to the cent against the page; coach adds to the 2026 Cost of Sales; every change shown equals the 2027B margin less the 2026 margin, both rounded to 0.1; against job24 446d635e.html no 2027 figure moves. A planted fault (one range's share of the spread left out) is caught.
 8. Item 9: the row's 2027B sales are $70,000.00; Loss Damage Waiver ÷ class fees is the same in every month; against job24 72d97ad0.html only the row's and the Total's 2027B sales and gross profit move, by the same amount, and in Rick's files only the 2027 lines of "PRU figures by month.csv".
