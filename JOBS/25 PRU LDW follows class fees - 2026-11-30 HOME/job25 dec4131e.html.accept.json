@@ -1,0 +1,19 @@
+{
+ "tab": "pru-planner",
+ "page_md5": "dec4131e684f11fec728e8f8ee5cb12f",
+ "data_date": "2026-11-30",
+ "sources": [
+  {
+   "path": "C:\\AI_Building\\AI_PRU\\JOBS\\24 PRU margin and characters - 2026-11-30 HOME\\job24 dd790463.html",
+   "md5": "dd790463caba1e1305995e1a6309494a"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU job 25 LDW - ANGIE-HOME-W30b\\prog\\build_j25.py",
+   "md5": "3000a23b80787d67f19d780de4b80108"
+  }
+ ],
+ "accepted": {
+  "words": "Accept (Recommended)",
+  "where": "Angie's chat, question 57, 2026-11-30"
+ }
+}
