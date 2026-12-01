@@ -27,6 +27,7 @@ Built on the accepted page job23 9ebfda00.html (job 23 folder, md5 9ebfda0075692
    - The 2026 class data (sheet Sergio 2026, distinct Instructor names per Class Code) shows 433 2-Wheel classes: 17 with no coach named, 211 with one, 200 with two, 5 with three.
    - Each range's 2027 2-Wheel classes are now costed in its own 2026 share: one-coach classes at the page's one-coach rate, $625 (Class Data, 2027 Projections, already on the page); two-coach classes at $1,050.
    - The office's reading, for your yes (R-0553): classes with no coach named are left out of the share; three-coach classes count as two (the page has no three-coach rate); a range with no 2026 2-Wheel class keeps two coaches. A coach cost typed for a range still wins.
+9. **The row "Loss Damage Waiver, other parts and range aid" has $70,000 of 2027B sales.** His words, on job24 72d97ad0.html: "LDW make it 70k for 2027b"; his Q51 "The whole row (Recommended)". Other parts stay $21,026.81; Loss Damage Waiver is $70,000 less other parts ($48,973.19), spread over the months as class fees are. The office's reading (R-0553): it is a fixed amount, so the row stays $70,000 whatever is typed on the plan.
 8. **Nothing else changes:**
    - every 2027 figure but 2-Wheel coach cost and what follows from it (gross profit, margin, the P&L's Cost of Sales and both Download for Rick files' 2027 cost rows);
    - every 2026 sales, class and student figure;
@@ -51,3 +52,4 @@ Built on the accepted page job23 9ebfda00.html (job 23 folder, md5 9ebfda0075692
 7. Item 7: a program counts, from the class data, each range's 2026 2-Wheel classes with one and with two coaches (counts only, never a name). It rebuilds each range's 2027 2-Wheel coach cost by month, and checks it to the cent against the page. 2027 sales do not move.
 5. A planted fault (one range's 2026 rent left unscaled) is caught by test 2.
 6. No console error. The class-code scan finds 0.
+8. Item 9: the row's 2027B sales are $70,000.00; Loss Damage Waiver ÷ class fees is the same in every month; against job24 72d97ad0.html only the row's and the Total's 2027B sales and gross profit move, by the same amount, and in Rick's files only the 2027 lines of "PRU figures by month.csv".
