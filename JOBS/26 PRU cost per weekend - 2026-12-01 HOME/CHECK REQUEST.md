@@ -62,7 +62,7 @@ OWN TESTS r9.md in this folder: a typed class moves coaches only, a typed weeken
 
 ## Risks (not defects)
 - R1. 2026 rent by range is an estimate: weekends × rate + storage, scaled to the book's one total.
-- R2. The class data's split of 2026 classes by range differs by 1 from the page's in 4 ranges (checker r9).
+- R2. The class data's split of 2026 classes by range differs by 1 from the page's in 5 ranges: Manassas Mall, Newport News, Stafford, Virginia Beach and Woodbridge (LAWYER's count; checker r9 named 4).
 - R3. The Dirt Bike card still costs coaches per weekend, from Rick's inputs. Whether Q87 reaches it is Sergio's call.
 - R4. Row 55, Bad Debts, follows Rick's monthly ratio.
 - R5. Rick has the round 8 cost, not this one. He gets the round 9 figures with this request, marked not yet passed.

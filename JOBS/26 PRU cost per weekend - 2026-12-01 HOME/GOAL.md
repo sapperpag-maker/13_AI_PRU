@@ -31,21 +31,21 @@ Built on the accepted page job25 dec4131e.html (job 25 folder, md5 dec4131e684f1
 
 9. **Loss Damage Waiver and other parts are their 2026 share of class fees** (Q76): the row, each month, = that month's 2027 class fees × (the 2026 row, $75,481.02 = the book's 2026 sales less the Manual Log's weekly summary, ÷ the 2026 class fees by class date, $1,602,640.00) = 4.7098%; Loss Damage Waiver keeps its 3.02% (job 25); the other parts are the rest. The notes on Prices say so. This replaces job 25's fixed $21,026.81 of other parts and the $70,000 row.
 10. **Extra classes fill at 10 students** (Q77): for each range and course, the 2027 classes above its 2026 count (class data, the page's 2026 classes; First Ride is IME in 2026) get 10 students each; the others keep their students per class. The extra classes sit in the months where 2027 has more classes than 2026, in proportion to each month's surplus (the office's reading); a class moved between months is not extra. Each extra class sits whole in one month (Q83).
+11. **The notes name things as they now are** (checker r3, Q79, checker r8): no note names "range aid" in the Loss Damage Waiver row or in cost; the 2026 gross profit note says sales less Cost of Sales less Rent; every note, range card and download note says coaches follow classes and rent follows weekends.
 12. **Students are whole** (Q83): every month's students, on every tab and in every download, is a whole number; a unit's months are rounded by largest remainder so they add to its year's students rounded; sales follow the whole students.
 13. **Coaches follow classes** (Q86, then Q87). Every 2027 class, extra or not, costs its range's 2026 coach cost per class (the range's 2026 coach cost, with its share of the $57,284.07, ÷ its 2026 classes), in the month it sits.
-11. **The notes name things as they now are** (checker r3, Q79, checker r8): no note names "range aid" in the Loss Damage Waiver row or in cost; the 2026 gross profit note says sales less Cost of Sales less Rent; every note, range card and download note says coaches follow classes and rent follows weekends.
 
 ## The tests that say it shows it
-13. Fresh load: each range's 2027 coaches = its 2026 coach cost per class × its 2027 classes, to the cent, each month; typing one more class (above or below 2026) in a range raises its coaches by exactly that per-class cost, and its rent not at all.
 1. Fresh load: each range's 2027 rent equals its 2026 rent per weekend × its 2026 weekends, to the cent; the ranges add to the total; the $57,284.07 is spread and adds back to the cent; cost of goods sold has no line but coaches and rent.
-2. Type extra classes in one range: its sales rise, its cost of goods sold rises only by item 13's per-class coach cost per class added; the Loss Damage Waiver row rises by 4.7098% of the added class fees.
+2. Type extra classes in one range: its sales rise, its cost of goods sold rises only by item 13's coach cost per class, once for each class added; the Loss Damage Waiver row rises by 4.7098% of the added class fees.
 3. Type one more weekend in one range: its rent rises by exactly its 2026 rent per weekend, its coaches not at all; no other range moves.
-9. Fresh load: the Loss Damage Waiver row = 4.7098% × class fees each month, to the cent; Loss Damage Waiver alone = 3.02% × class fees.
-10. Fresh load: 21 extra classes (Woodbridge 2-Wheel 1, Fairfax 2-Wheel 1, Virginia Beach 2-Wheel 9, Clarksburg 2-Wheel 9, Woodbridge First Ride 1), each with 10 students, every other class as before; no unit whose 2027 classes do not exceed 2026's gets an extra class.
-11. No note on the page names "other parts and range aid", and no note or line puts range aid in cost.
-12. Fresh load: no student count with a decimal on any tab, in Download my edits or in Download for Rick (students per class, an average, may carry one); each unit's months add to its year; sales = whole students × price less discount.
-8. Fresh load: no range aid anywhere in cost of goods sold or in the Download for Rick files; nothing sits in the Loss Damage Waiver block's cost; 2026 and 2027 Salaries (row 33) are Rick's book's to the cent.
 4. With nothing typed, the 2027 gross margin in total is above 2026's.
 5. Every 2026 line on the page equals Rick's round 19 2026 file to the cent, but for the rent move of item 6, and the page's 2026 totals add up; every share-of-sales line equals his share × the month's sales.
 6. A planted fault (coaches following weekends, not classes; or rent following classes) is caught by test 2 or test 3.
 7. No console error; no weird characters; the class-code scan finds 0.
+8. Fresh load: no range aid anywhere in cost of goods sold or in the Download for Rick files; nothing sits in the Loss Damage Waiver block's cost; 2026 and 2027 Salaries (row 33) are Rick's book's to the cent.
+9. Fresh load: the Loss Damage Waiver row = 4.7098% × class fees each month, to the cent; Loss Damage Waiver alone = 3.02% × class fees.
+10. Fresh load: 21 extra classes (Woodbridge 2-Wheel 1, Fairfax 2-Wheel 1, Virginia Beach 2-Wheel 9, Clarksburg 2-Wheel 9, Woodbridge First Ride 1), each with 10 students, every other class as before; no unit whose 2027 classes do not exceed 2026's gets an extra class.
+11. No note on the page names "other parts and range aid", and no note or line puts range aid in cost.
+12. Fresh load: no student count with a decimal on any tab, in Download my edits or in Download for Rick (students per class, an average, may carry one); each unit's months add to its year; sales = whole students × price less discount.
+13. Fresh load: each range's 2027 coaches = its 2026 coach cost per class × its 2027 classes, to the cent, each month; typing one more class (above or below 2026) in a range raises its coaches by exactly that per-class cost, and its rent not at all.
