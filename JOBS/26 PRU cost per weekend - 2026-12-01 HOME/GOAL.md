@@ -13,7 +13,7 @@ His words, Angie's chat, 2026-11-30 and 2026-12-01:
 - Typed: "loss damage waiver should not lose anything, put it back at the same ratio to sales it had in 2026"; Q76: "Share of class fees (Recommended)".
 - Typed: "the extra classes fill them at 10 students per class"; Q77: "Yes, extra classes at 10 (Recommended)". Q78 (after checker r3 FAIL, the second failed check): "Rebuild once, then check (Recommended)".
 - Typed: "I changed idea, put the aid back into salary"; Q79: "All in Salaries, no $3,750 (Recommended)". This reverses Q67, Q72 and Q75: no range aid in cost of goods sold, in 2026 or 2027; Salaries are Rick's book's.
-- After LAWYER's PASS and his Q80 "Accept (Recommended)": LAWYER failed Rick's round 22 on part-students (his 41 in LAWYER's chat, "Whole students (Recommended)"); Q83: "Whole in the plan (Recommended)".
+- After LAWYER's PASS and his Q80 "Accept (Recommended)": LAWYER failed Rick's round 22 on part-students (his 41 in LAWYER's chat, "Whole students (Recommended)"); Q83: "Whole in the plan (Recommended)". After checker r6 FAIL (third failed check): Q84 "Fix both, then check (Recommended)": typed students are whole outside the 25 units too (ARC, Dirt Bike), and the class boxes take whole classes only.
 
 Built on the accepted page job25 dec4131e.html (job 25 folder, md5 dec4131e684f11fec728e8f8ee5cb12f; his Q57 "Accept (Recommended)").
 
