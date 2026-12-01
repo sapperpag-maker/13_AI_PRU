@@ -1,0 +1,32 @@
+# GOAL - job 26: cost of goods sold follows weekends, the page matches the book
+
+His yes: Q68 "Build it (Recommended)", Angie's chat, 2026-12-01 (R-1879).
+
+His words, Angie's chat, 2026-11-30 and 2026-12-01:
+- Through Rick: "COGS follows weekends not number of classes. I need to see an increase of margin since we are increasing the price of classes, while coaches and rent is basically going to stay the same."
+- Through Rick: "Cost of sale needs the prior column as well".
+- Q59: "not as % compared to sales. as an average cost per weekend per range. This way I can see the margin increase by the higher class prices".
+- Q60: "no only coaches and rent go in the Cost of Good sold."
+- Q61: "Same classes as shown (Recommended)". Q62: "2026 actual per weekend (Recommended)". Q63: "Rick's share of sales".
+- Q64: "A box per range (Recommended)". Q65: "Take the book's 2026 (Recommended)". Q66: "Its own line (Recommended)". Q67: "range aid goes into cogs".
+
+Built on the accepted page job25 dec4131e.html (job 25 folder, md5 dec4131e684f11fec728e8f8ee5cb12f; his Q57 "Accept (Recommended)").
+
+## What the finished page shows
+1. **Cost of goods sold is coaches, rent and range aid only** (Q60, Q67). Nothing else sits in it.
+2. **Each range's 2027 coaches and rent = its 2026 cost per weekend × its 2027 weekends** (Q59, Q62). The 2026 cost per weekend is the range's 2026 actual coach cost and rent ÷ its 2026 weekends, counted from the classes the page shows (Q61). The 2026 coach cost with no range ($49,390.57) is spread over the ranges by their 2026 coach cost. Range aid stays its own $3,750.
+3. **A 2027 weekends box per range** (Q64), starting at the range's 2026 count. With the boxes untouched, coaches and rent stay at 2026 cost per weekend × 2026 weekends; typing classes in or out moves sales, not cost. Typing weekends in or out moves cost.
+4. **The margin rises with the 2027 prices**: with the boxes untouched, 2027 gross margin is above 2026's in total.
+5. **A 2026 column beside 2027** for cost of goods sold, by range and in total ("prior column").
+6. **The page's 2026 is the book's 2026** (Q65): every 2026 line equals Rick's round 19 2026 (sales $1,660,571.02).
+7. **Expenses follow Rick's round 19**: the share-of-sales lines are the 2026 line ÷ $1,660,571.02 × each 2027 month's sales; his fixed lines as he has them (Q63).
+8. **The Download for Rick files carry the new cost**, so the book can print rent on its own line (Q66) and range aid inside cost of goods sold (Q67).
+
+## The tests that say it shows it
+1. Fresh load: each range's 2027 coaches and rent equals its 2026 cost per weekend × its 2026 weekends, to the cent; the ranges add to the total; the $49,390.57 is spread and adds back to the cent; cost of goods sold has no line but coaches, rent and range aid.
+2. Type extra classes in one range: its sales rise, its cost of goods sold does not move, its margin rises.
+3. Type one more weekend in one range: its cost rises by exactly its 2026 cost per weekend; no other range moves.
+4. With nothing typed, the 2027 gross margin in total is above 2026's.
+5. Every 2026 line on the page equals Rick's round 19 2026 file to the cent; every share-of-sales line equals his share × the month's sales.
+6. A planted fault (cost following classes, not weekends) is caught by test 2.
+7. No console error; no weird characters; the class-code scan finds 0.
