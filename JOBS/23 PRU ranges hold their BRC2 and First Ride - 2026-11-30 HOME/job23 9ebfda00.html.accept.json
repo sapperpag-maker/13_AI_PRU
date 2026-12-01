@@ -1,0 +1,35 @@
+{
+ "tab": "pru-planner",
+ "page_md5": "9ebfda007569248e223a6164ff53a5f3",
+ "data_date": "2026-11-30",
+ "sources": [
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU job 23 ranges - ANGIE-HOME-W30b\\prog\\build_j23.py",
+   "md5": "da682e9f9b83f6b5ac4f5b3b1d2c76da"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU job 23 ranges - ANGIE-HOME-W30b\\prog\\plan_543.py",
+   "md5": "c0fe312245fc0ecc1b2ae5af9c7c198a"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-30 PRU job 23 ranges - ANGIE-HOME-W30b\\prog\\build_j23b.py",
+   "md5": "ef1dc0b7c521b9de4e6ab01b7aca113e"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_PRU\\JOBS\\22 PRU 2027 redo from 2026 - 2026-11-30 HOME\\job22 011333f1.html",
+   "md5": "011333f1a3758c9db970196538733c48"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-29 PRU 2026 classes by site and type - ANGIE-HOME-W29\\data\\out_2026_TEST4.json",
+   "md5": "3e266bdf61e4a15cba149bd26d6bfe0b"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-11-26 PRU cancelled classes out - ANGIE-HOME-J17\\manual log\\2026 PRU Manual Log v3.xlsx",
+   "md5": "76f72b925241eaa7e0c51e5e2ebdcb80"
+  }
+ ],
+ "accepted": {
+  "words": "Accept (Recommended)",
+  "where": "Angie's chat, question 40, 2026-11-30"
+ }
+}
