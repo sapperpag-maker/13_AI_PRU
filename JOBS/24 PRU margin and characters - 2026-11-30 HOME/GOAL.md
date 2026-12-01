@@ -33,7 +33,7 @@ Built on the accepted page job23 9ebfda00.html (job 23 folder, md5 9ebfda0075692
    - both Download for Rick files, but for item 7;
    - the P&L tab, but for item 7.
 
-## The office's readings made while building, for his yes (R-0553)
+## The office's readings made while building (R-0553); his Q50 "Keep all five (Recommended)", 2026-11-30
 - Item 7's share is counted on the same 2026 classes the page shows (2-Wheel courses BRCE, BRCEM, BRCES, BRCR, BRCSA; a class with a student started or complete): 408 classes, every one with a coach named. The 433 above counted every class code, cancelled ones too.
 - A 2-Wheel class the plan already costs with one coach (6 students or fewer) stays at $625; the mix replaces only the two-coach rate.
 - 2026 coach cost by range uses the same rates, 2-Wheel at its range's 2026 mix; 2026 rent uses the 2026 weekend rate (not the 2027 renewal). Typed 2027 figures never move 2026.
