@@ -1,0 +1,31 @@
+{
+ "tab": "pru-planner",
+ "page_md5": "0d7e622707d1a18f956750acbd58ffe6",
+ "data_date": "2026-12-02",
+ "sources": [
+  {
+   "path": "C:\\AI_Building\\AI_PRU\\JOBS\\26 PRU cost per weekend - 2026-12-01 HOME\\job26 cf1473d3.html",
+   "md5": "cf1473d32858640ee419ada65bf7b2b6"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_PRU\\JOBS\\27 PRU ARC 2026 is the 11 paid - 2026-12-01 HOME\\build_j27c.py",
+   "md5": "10dd93e61a4a789bf74146d221a86d47"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-01 PRU job 27 ARC 11 - ANGIE-HOME-6ee23baf\\repair r1\\job27 LAWYER r1.changes.txt",
+   "md5": "1996d3a9691cb03ea5903197eb27960b"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-01 PRU job 27 ARC 11 - ANGIE-HOME-6ee23baf\\repair r2\\job27 LAWYER r2.changes.txt",
+   "md5": "ccbf064bc171344ccbe809df9ce346fb"
+  },
+  {
+   "path": "C:\\Users\\Sergio\\.claude\\uploads\\034bc097-973b-403b-8a90-c7678efdb939\\eb48a496-2026_PRU_Manual_Log_v3.xlsx",
+   "md5": "37c427cf4078f449459b532e4d8e9377"
+  }
+ ],
+ "accepted": {
+  "words": "Accept (Recommended)",
+  "where": "Angie's chat (ANGIE-HOME-6ee23baf), question 11, 2026-12-02"
+ }
+}
