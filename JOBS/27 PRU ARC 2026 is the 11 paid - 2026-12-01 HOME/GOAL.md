@@ -16,7 +16,8 @@ Built from the accepted page `C:\AI_Building\AI_PRU\JOBS\26 PRU cost per weekend
 
 - His question 5: "Yes, 10 (Recommended)". The Manual Log, Master row 899 (April class A260412-BMNM1, $199), says CANCEL/REFUND, so that student is out. **2026 ARC = 10 students: April 6, December 4.** Item 1's line "neither does the Manual Log" was wrong.
 - His question 6: "No, keep 2". The December 27 students sat at two sites: 3 at Manassas Mall (R261227-ACPS1) and 1 at Woodbridge (R261227-ACPS42). They count as **one class, placed at Manassas Mall**, where 3 of the 4 sat. Every tab shows 2 classes.
-- Wherever items 1-2 and tests 1-2 say 11, or April 7, read 10 and April 6. 2027B follows: April 6, December 4, 10 students.
+- Wherever items 1-2 and tests 1-2 say 11, or April 7, read 10 and April 6. 2027B follows: April 6, December 4, 10 students. Test 2's "coaches 2 in April" becomes 1: 6 students is "6 or fewer" under the coach rule.
+- After blind check r2 (FAIL; his question 7, "Yes, fix and recheck (Recommended)"): the Prices tab's Manual Log 2026 class count also follows question 6. December is 30, the year 565.
 - Not changed, for his word at acceptance: the 2026 ARC sales stay the Manual Log's $2,159, refund row included, because the GL shows no refund. Loss Damage Waiver and other parts move with class fees under the job 25 rule (3.02% of class fees), as one of "the totals they feed".
 
 ## Tests that say it shows it
