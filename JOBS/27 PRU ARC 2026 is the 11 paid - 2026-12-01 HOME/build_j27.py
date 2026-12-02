@@ -1,0 +1,46 @@
+"""Job 27: 2026 ARC is the 11 paid (his Q1 "all that havent got a refund"), 2027B ARC follows (his Q3), LAWYER note N1.
+Builds from the accepted job26 cf1473d3.html by exact swaps, each found the count named.
+Usage: build_j27.py <job26 cf1473d3.html> <out page>"""
+import sys, json, hashlib
+sys.stdout.reconfigure(encoding="utf-8", errors="backslashreplace")
+src, out = sys.argv[1:3]
+raw = open(src, "rb").read()
+assert hashlib.md5(raw).hexdigest() == "cf1473d32858640ee419ada65bf7b2b6", "input page is not job26 cf1473d3"
+t = raw.decode("utf-8")
+
+
+def swap(old, new, n=1):
+    global t
+    c = t.count(old)
+    assert c == n, f"found {c} times, wanted {n}: {old[:100]}"
+    t = t.replace(old, new)
+
+
+# 1. src-2026 detail: the 2026 ARC students and classes become the Manual Log's 11 paid, none refunded:
+#    April 7 (class at Manassas Mall), December 4 (class at Woodbridge, the class data's December ARC class)
+swap('[2026,"students","ARC","Manassas Mall","Apr",5.0]',
+     '[2026,"students","ARC","Manassas Mall","Apr",7.0],[2026,"students","ARC","Woodbridge","Dec",4.0]')
+swap('[2026,"classes","ARC","Manassas Mall","Apr",1.0]',
+     '[2026,"classes","ARC","Manassas Mall","Apr",1.0],[2026,"classes","ARC","Woodbridge","Dec",1.0]')
+
+# 2. his default plan, ARC (his Q3 "2027 follows: 2 classes, 11"): classes April 1 and December 1; students per class 7 and 4
+swap('"ARC":[0,0,0,1,0,0,0,0,0,0,0,0]},"price"', '"ARC":[0,0,0,1,0,0,0,0,0,0,0,1]},"price"')
+swap('"ARC":[null,null,null,5.0,null,null,null,null,null,null,null,null]},"pl"',
+     '"ARC":[null,null,null,7.0,null,null,null,null,null,null,null,4.0]},"pl"')
+
+# 3. LAWYER note N1 (verdict b6255d99): the class code is read too, to count classes
+swap('sheet Sergio 2026 (Course Code, First Date, Site, Status only)',
+     'sheet Sergio 2026 (Class Code to count classes, Course Code, First Date, Site, Status only)')
+swap('sheet Sergio 2026, course, first date, site and status only.',
+     'sheet Sergio 2026, class code (to count classes), course, first date, site and status only.')
+
+# 4. the ARC carried line's 2026 students are the Manual Log's 11 paid, not the class data's started or complete (8):
+#    its coach-rule base and its printed note then read 11 students in 2 classes
+swap('const CARRIED=[{key:"ARC",cls:"ARC",range:"All Locations",label:"ARC",n:ARC_N,cls26:ARC_CLS,s26:ARC_S26}];',
+     '// job 27, his Q1 "all that havent got a refund": 2026 ARC is the Manual Log\'s 11 paid (April 7, December 4); his Q3: 2027B follows (default plan)\n'
+     'const CARRIED=[{key:"ARC",cls:"ARC",range:"All Locations",label:"ARC",n:ARC_N,cls26:ARC_CLS,s26:ARC_N}];')
+
+data = t.encode("utf-8")
+md5 = hashlib.md5(data).hexdigest()
+open(out, "wb").write(data)
+print("written", out, len(data), "bytes, md5", md5)

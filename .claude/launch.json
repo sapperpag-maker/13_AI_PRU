@@ -40,6 +40,21 @@
         "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-01 PRU job 26 cost per weekend - ANGIE-HOME-W30b\\out"
       ],
       "port": 8826
+    },
+    {
+      "name": "pru-job27-bench",
+      "runtimeExecutable": "python3.14",
+      "runtimeArgs": [
+        "-B",
+        "-m",
+        "http.server",
+        "8827",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-01 PRU job 27 ARC 11 - ANGIE-HOME-6ee23baf"
+      ],
+      "port": 8827
     }
   ]
 }
