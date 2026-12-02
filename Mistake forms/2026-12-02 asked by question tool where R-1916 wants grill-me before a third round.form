@@ -6,4 +6,4 @@ moment: before building
 title: ON 2026-12-01 AND 02, IN JOB 27, AT THE PIECE'S SECOND, THIRD AND FOURTH FAILED CHECKS (BLIND R2, LAWYER R1, LAWYER R2), I PUT ONE QUESTION-TOOL ASK TO SERGIO EACH TIME (Q7, Q9, Q10) AND REPAIRED; R-1916 WANTS THE PIECE STOPPED AND GRILL-ME RUN WITH HIM BEFORE A THIRD ROUND (R-1917, PISTON'S GRILL-ME, IF THE RUN IS FULL AUTO); LAWYER'S ROUND 3 VERDICT NAMED IT
 test: at a piece's second failed check, count every failed check of the piece, then invoke grill-me with him (or hand to Piston in full auto) before any repair or new round; a single yes-or-no question is not grill-me
 count: 1
-old_label:
+old_label: M-3104-HOME-JQUL
