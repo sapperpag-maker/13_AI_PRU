@@ -1,0 +1,1909 @@
+year,measure,class_type,site,month,value
+2026,classes,2-Wheel,Clarksburg,Feb,2
+2026,classes,2-Wheel,Clarksburg,Mar,5
+2026,classes,2-Wheel,Clarksburg,Apr,4
+2026,classes,2-Wheel,Clarksburg,May,8
+2026,classes,2-Wheel,Clarksburg,Jun,7
+2026,classes,2-Wheel,Clarksburg,Jul,5
+2026,classes,2-Wheel,Clarksburg,Aug,5
+2026,classes,2-Wheel,Clarksburg,Sep,3
+2026,classes,2-Wheel,Clarksburg,Oct,3
+2026,classes,2-Wheel,Clarksburg,Nov,3
+2026,classes,2-Wheel,Clarksburg,Dec,1
+2026,classes,2-Wheel,Colonial Heights,Mar,5
+2026,classes,2-Wheel,Colonial Heights,Apr,4
+2026,classes,2-Wheel,Colonial Heights,May,6
+2026,classes,2-Wheel,Colonial Heights,Jun,4
+2026,classes,2-Wheel,Colonial Heights,Jul,4
+2026,classes,2-Wheel,Colonial Heights,Aug,3
+2026,classes,2-Wheel,Colonial Heights,Sep,5
+2026,classes,2-Wheel,Colonial Heights,Oct,2
+2026,classes,2-Wheel,Colonial Heights,Nov,2
+2026,classes,2-Wheel,Colonial Heights,Dec,1
+2026,classes,2-Wheel,Fairfax GMU,Mar,6
+2026,classes,2-Wheel,Fairfax GMU,Apr,4
+2026,classes,2-Wheel,Fairfax GMU,May,4
+2026,classes,2-Wheel,Fairfax GMU,Jun,2
+2026,classes,2-Wheel,Fairfax GMU,Jul,5
+2026,classes,2-Wheel,Fairfax GMU,Aug,3
+2026,classes,2-Wheel,Fairfax GMU,Sep,4
+2026,classes,2-Wheel,Fairfax GMU,Oct,3
+2026,classes,2-Wheel,Fairfax GMU,Nov,1
+2026,classes,2-Wheel,Manassas GMU,Mar,4
+2026,classes,2-Wheel,Manassas GMU,Apr,6
+2026,classes,2-Wheel,Manassas GMU,May,8
+2026,classes,2-Wheel,Manassas GMU,Jun,6
+2026,classes,2-Wheel,Manassas GMU,Jul,3
+2026,classes,2-Wheel,Manassas GMU,Aug,5
+2026,classes,2-Wheel,Manassas GMU,Sep,3
+2026,classes,2-Wheel,Manassas GMU,Oct,2
+2026,classes,2-Wheel,Manassas GMU,Nov,3
+2026,classes,2-Wheel,Manassas Mall,Jan,1
+2026,classes,2-Wheel,Manassas Mall,Feb,5
+2026,classes,2-Wheel,Manassas Mall,Mar,7
+2026,classes,2-Wheel,Manassas Mall,Apr,7
+2026,classes,2-Wheel,Manassas Mall,May,6
+2026,classes,2-Wheel,Manassas Mall,Jun,8
+2026,classes,2-Wheel,Manassas Mall,Jul,7
+2026,classes,2-Wheel,Manassas Mall,Aug,6
+2026,classes,2-Wheel,Manassas Mall,Sep,3
+2026,classes,2-Wheel,Manassas Mall,Oct,6
+2026,classes,2-Wheel,Manassas Mall,Nov,3
+2026,classes,2-Wheel,Manassas Mall,Dec,3
+2026,classes,2-Wheel,Newport News,Jan,1
+2026,classes,2-Wheel,Newport News,Feb,6
+2026,classes,2-Wheel,Newport News,Mar,8
+2026,classes,2-Wheel,Newport News,Apr,6
+2026,classes,2-Wheel,Newport News,May,12
+2026,classes,2-Wheel,Newport News,Jun,8
+2026,classes,2-Wheel,Newport News,Jul,6
+2026,classes,2-Wheel,Newport News,Aug,10
+2026,classes,2-Wheel,Newport News,Sep,7
+2026,classes,2-Wheel,Newport News,Oct,9
+2026,classes,2-Wheel,Newport News,Nov,4
+2026,classes,2-Wheel,Newport News,Dec,3
+2026,classes,2-Wheel,Stafford,Jan,1
+2026,classes,2-Wheel,Stafford,Feb,1
+2026,classes,2-Wheel,Stafford,Mar,3
+2026,classes,2-Wheel,Stafford,Apr,3
+2026,classes,2-Wheel,Stafford,May,2
+2026,classes,2-Wheel,Stafford,Jun,3
+2026,classes,2-Wheel,Stafford,Jul,3
+2026,classes,2-Wheel,Stafford,Aug,3
+2026,classes,2-Wheel,Stafford,Sep,3
+2026,classes,2-Wheel,Virginia Beach,Jan,1
+2026,classes,2-Wheel,Virginia Beach,Feb,5
+2026,classes,2-Wheel,Virginia Beach,Mar,7
+2026,classes,2-Wheel,Virginia Beach,Apr,5
+2026,classes,2-Wheel,Virginia Beach,May,7
+2026,classes,2-Wheel,Virginia Beach,Jun,5
+2026,classes,2-Wheel,Virginia Beach,Jul,5
+2026,classes,2-Wheel,Virginia Beach,Aug,4
+2026,classes,2-Wheel,Virginia Beach,Sep,3
+2026,classes,2-Wheel,Virginia Beach,Oct,3
+2026,classes,2-Wheel,Virginia Beach,Nov,3
+2026,classes,2-Wheel,Virginia Beach,Dec,2
+2026,classes,2-Wheel,Woodbridge,Mar,6
+2026,classes,2-Wheel,Woodbridge,Apr,7
+2026,classes,2-Wheel,Woodbridge,May,9
+2026,classes,2-Wheel,Woodbridge,Jun,6
+2026,classes,2-Wheel,Woodbridge,Jul,5
+2026,classes,2-Wheel,Woodbridge,Aug,7
+2026,classes,2-Wheel,Woodbridge,Sep,4
+2026,classes,2-Wheel,Woodbridge,Oct,5
+2026,classes,2-Wheel,Woodbridge,Nov,1
+2026,classes,3-Wheel,Clarksburg,Mar,1
+2026,classes,3-Wheel,Clarksburg,May,2
+2026,classes,3-Wheel,Clarksburg,Jun,2
+2026,classes,3-Wheel,Clarksburg,Jul,1
+2026,classes,3-Wheel,Clarksburg,Aug,1
+2026,classes,3-Wheel,Clarksburg,Sep,1
+2026,classes,3-Wheel,Clarksburg,Oct,1
+2026,classes,3-Wheel,Clarksburg,Nov,1
+2026,classes,3-Wheel,Colonial Heights,Mar,1
+2026,classes,3-Wheel,Colonial Heights,Apr,1
+2026,classes,3-Wheel,Colonial Heights,Jun,2
+2026,classes,3-Wheel,Colonial Heights,Jul,1
+2026,classes,3-Wheel,Colonial Heights,Aug,1
+2026,classes,3-Wheel,Colonial Heights,Sep,1
+2026,classes,3-Wheel,Colonial Heights,Oct,1
+2026,classes,3-Wheel,Colonial Heights,Dec,1
+2026,classes,3-Wheel,Manassas Mall,Mar,1
+2026,classes,3-Wheel,Manassas Mall,May,1
+2026,classes,3-Wheel,Manassas Mall,Jun,1
+2026,classes,3-Wheel,Manassas Mall,Jul,1
+2026,classes,3-Wheel,Manassas Mall,Aug,1
+2026,classes,3-Wheel,Manassas Mall,Sep,1
+2026,classes,3-Wheel,Manassas Mall,Oct,1
+2026,classes,3-Wheel,Manassas Mall,Nov,1
+2026,classes,3-Wheel,Newport News,Apr,1
+2026,classes,3-Wheel,Newport News,May,1
+2026,classes,3-Wheel,Newport News,Jul,1
+2026,classes,3-Wheel,Newport News,Sep,1
+2026,classes,3-Wheel,Newport News,Oct,1
+2026,classes,3-Wheel,Newport News,Nov,1
+2026,classes,3-Wheel,Stafford,Mar,1
+2026,classes,3-Wheel,Stafford,Apr,1
+2026,classes,3-Wheel,Stafford,May,1
+2026,classes,3-Wheel,Stafford,Jun,1
+2026,classes,3-Wheel,Stafford,Jul,1
+2026,classes,3-Wheel,Stafford,Aug,1
+2026,classes,3-Wheel,Stafford,Sep,1
+2026,classes,3-Wheel,Stafford,Dec,1
+2026,classes,3-Wheel,Virginia Beach,Feb,1
+2026,classes,3-Wheel,Virginia Beach,Mar,1
+2026,classes,3-Wheel,Virginia Beach,May,1
+2026,classes,3-Wheel,Virginia Beach,Jun,1
+2026,classes,3-Wheel,Virginia Beach,Jul,1
+2026,classes,3-Wheel,Virginia Beach,Aug,2
+2026,classes,3-Wheel,Virginia Beach,Sep,1
+2026,classes,3-Wheel,Virginia Beach,Oct,1
+2026,classes,3-Wheel,Virginia Beach,Nov,1
+2026,classes,3-Wheel,Virginia Beach,Dec,1
+2026,classes,3-Wheel,Woodbridge,Mar,1
+2026,classes,3-Wheel,Woodbridge,Apr,1
+2026,classes,3-Wheel,Woodbridge,May,1
+2026,classes,3-Wheel,Woodbridge,Jun,1
+2026,classes,3-Wheel,Woodbridge,Jul,1
+2026,classes,3-Wheel,Woodbridge,Aug,1
+2026,classes,3-Wheel,Woodbridge,Oct,1
+2026,classes,ARC,Manassas Mall,Apr,1
+2026,classes,ARC,Manassas Mall,Dec,1
+2026,classes,BRC2,Colonial Heights,Apr,1
+2026,classes,BRC2,Manassas Mall,Apr,1
+2026,classes,BRC2,Manassas Mall,May,2
+2026,classes,BRC2,Manassas Mall,Jun,1
+2026,classes,BRC2,Manassas Mall,Jul,1
+2026,classes,BRC2,Manassas Mall,Aug,1
+2026,classes,BRC2,Manassas Mall,Oct,1
+2026,classes,BRC2,Manassas Mall,Nov,1
+2026,classes,BRC2,Woodbridge,Mar,2
+2026,classes,BRC2,Woodbridge,Jun,1
+2026,classes,BRC2,Woodbridge,Aug,1
+2026,classes,BRC2,Woodbridge,Sep,1
+2026,classes,BRC2,Woodbridge,Oct,1
+2026,classes,IME,Colonial Heights,Sep,2
+2026,classes,IME,Manassas Mall,Apr,1
+2026,classes,IME,Manassas Mall,May,1
+2026,classes,IME,Manassas Mall,Aug,1
+2026,classes,IME,Manassas Mall,Sep,2
+2026,classes,IME,Manassas Mall,Oct,2
+2026,classes,IME,Manassas Mall,Nov,1
+2026,classes,IME,Manassas Mall,Dec,1
+2026,classes,IME,Newport News,Apr,2
+2026,classes,IME,Newport News,May,3
+2026,classes,IME,Newport News,Sep,2
+2026,classes,IME,Virginia Beach,Apr,1
+2026,classes,IME,Virginia Beach,May,1
+2026,classes,IME,Virginia Beach,Jun,1
+2026,classes,IME,Woodbridge,Apr,2
+2026,classes,IME,Woodbridge,May,2
+2026,classes,IME,Woodbridge,Jul,2
+2026,classes,IME,Woodbridge,Aug,1
+2026,classes,IME,Woodbridge,Sep,1
+2026,classes,IME,Woodbridge,Oct,1
+2026,cost_of_sale,2-Wheel,Clarksburg,Feb,1250
+2026,cost_of_sale,2-Wheel,Clarksburg,Mar,3125
+2026,cost_of_sale,2-Wheel,Clarksburg,Apr,1875
+2026,cost_of_sale,2-Wheel,Clarksburg,May,5000
+2026,cost_of_sale,2-Wheel,Clarksburg,Jun,3750
+2026,cost_of_sale,2-Wheel,Clarksburg,Jul,3125
+2026,cost_of_sale,2-Wheel,Clarksburg,Aug,3125
+2026,cost_of_sale,2-Wheel,Clarksburg,Sep,1875
+2026,cost_of_sale,2-Wheel,Clarksburg,Oct,1875
+2026,cost_of_sale,2-Wheel,Colonial Heights,Mar,5025
+2026,cost_of_sale,2-Wheel,Colonial Heights,Apr,4125
+2026,cost_of_sale,2-Wheel,Colonial Heights,May,6300
+2026,cost_of_sale,2-Wheel,Colonial Heights,Jun,3600
+2026,cost_of_sale,2-Wheel,Colonial Heights,Jul,4125
+2026,cost_of_sale,2-Wheel,Colonial Heights,Aug,3400
+2026,cost_of_sale,2-Wheel,Colonial Heights,Sep,4950
+2026,cost_of_sale,2-Wheel,Colonial Heights,Oct,2100
+2026,cost_of_sale,2-Wheel,Fairfax GMU,Feb,525
+2026,cost_of_sale,2-Wheel,Fairfax GMU,Mar,5475
+2026,cost_of_sale,2-Wheel,Fairfax GMU,Apr,4725
+2026,cost_of_sale,2-Wheel,Fairfax GMU,May,4387.5
+2026,cost_of_sale,2-Wheel,Fairfax GMU,Jun,2100
+2026,cost_of_sale,2-Wheel,Fairfax GMU,Jul,5250
+2026,cost_of_sale,2-Wheel,Fairfax GMU,Aug,4125
+2026,cost_of_sale,2-Wheel,Fairfax GMU,Sep,4200
+2026,cost_of_sale,2-Wheel,Fairfax GMU,Oct,2100
+2026,cost_of_sale,2-Wheel,Manassas GMU,Mar,1600
+2026,cost_of_sale,2-Wheel,Manassas GMU,Apr,3012.5
+2026,cost_of_sale,2-Wheel,Manassas GMU,May,4537.5
+2026,cost_of_sale,2-Wheel,Manassas GMU,Jun,3750
+2026,cost_of_sale,2-Wheel,Manassas GMU,Jul,1875
+2026,cost_of_sale,2-Wheel,Manassas GMU,Aug,3125
+2026,cost_of_sale,2-Wheel,Manassas GMU,Sep,1875
+2026,cost_of_sale,2-Wheel,Manassas GMU,Oct,1250
+2026,cost_of_sale,2-Wheel,Manassas Mall,Jan,900
+2026,cost_of_sale,2-Wheel,Manassas Mall,Feb,6225
+2026,cost_of_sale,2-Wheel,Manassas Mall,Mar,6600
+2026,cost_of_sale,2-Wheel,Manassas Mall,Apr,7290
+2026,cost_of_sale,2-Wheel,Manassas Mall,May,6225
+2026,cost_of_sale,2-Wheel,Manassas Mall,Jun,8400
+2026,cost_of_sale,2-Wheel,Manassas Mall,Jul,6981.25
+2026,cost_of_sale,2-Wheel,Manassas Mall,Aug,7125
+2026,cost_of_sale,2-Wheel,Manassas Mall,Sep,3000
+2026,cost_of_sale,2-Wheel,Manassas Mall,Oct,7275
+2026,cost_of_sale,2-Wheel,Newport News,Jan,550
+2026,cost_of_sale,2-Wheel,Newport News,Feb,3650
+2026,cost_of_sale,2-Wheel,Newport News,Mar,4300
+2026,cost_of_sale,2-Wheel,Newport News,Apr,3125
+2026,cost_of_sale,2-Wheel,Newport News,May,7925
+2026,cost_of_sale,2-Wheel,Newport News,Jun,5000
+2026,cost_of_sale,2-Wheel,Newport News,Jul,4700
+2026,cost_of_sale,2-Wheel,Newport News,Aug,6875
+2026,cost_of_sale,2-Wheel,Newport News,Sep,4200
+2026,cost_of_sale,2-Wheel,Newport News,Oct,5625
+2026,cost_of_sale,2-Wheel,Stafford,Jan,900
+2026,cost_of_sale,2-Wheel,Stafford,Feb,1300
+2026,cost_of_sale,2-Wheel,Stafford,Mar,3150
+2026,cost_of_sale,2-Wheel,Stafford,Apr,3180
+2026,cost_of_sale,2-Wheel,Stafford,May,1950
+2026,cost_of_sale,2-Wheel,Stafford,Jun,2925
+2026,cost_of_sale,2-Wheel,Stafford,Jul,2750
+2026,cost_of_sale,2-Wheel,Stafford,Aug,3150
+2026,cost_of_sale,2-Wheel,Stafford,Sep,2200
+2026,cost_of_sale,2-Wheel,Virginia Beach,Jan,525
+2026,cost_of_sale,2-Wheel,Virginia Beach,Feb,3650
+2026,cost_of_sale,2-Wheel,Virginia Beach,Mar,4600
+2026,cost_of_sale,2-Wheel,Virginia Beach,Apr,2950
+2026,cost_of_sale,2-Wheel,Virginia Beach,May,4300
+2026,cost_of_sale,2-Wheel,Virginia Beach,Jun,3125
+2026,cost_of_sale,2-Wheel,Virginia Beach,Jul,3125
+2026,cost_of_sale,2-Wheel,Virginia Beach,Aug,2500
+2026,cost_of_sale,2-Wheel,Virginia Beach,Sep,1875
+2026,cost_of_sale,2-Wheel,Virginia Beach,Oct,1875
+2026,cost_of_sale,2-Wheel,Woodbridge,Mar,6225
+2026,cost_of_sale,2-Wheel,Woodbridge,Apr,7350
+2026,cost_of_sale,2-Wheel,Woodbridge,May,9375
+2026,cost_of_sale,2-Wheel,Woodbridge,Jun,6225
+2026,cost_of_sale,2-Wheel,Woodbridge,Jul,5350
+2026,cost_of_sale,2-Wheel,Woodbridge,Aug,7612.5
+2026,cost_of_sale,2-Wheel,Woodbridge,Sep,4340
+2026,cost_of_sale,2-Wheel,Woodbridge,Oct,5250
+2026,cost_of_sale,3-Wheel,Clarksburg,Mar,525
+2026,cost_of_sale,3-Wheel,Clarksburg,May,1050
+2026,cost_of_sale,3-Wheel,Clarksburg,Jun,850
+2026,cost_of_sale,3-Wheel,Clarksburg,Jul,525
+2026,cost_of_sale,3-Wheel,Clarksburg,Aug,525
+2026,cost_of_sale,3-Wheel,Clarksburg,Sep,525
+2026,cost_of_sale,3-Wheel,Clarksburg,Oct,525
+2026,cost_of_sale,3-Wheel,Colonial Heights,Mar,775
+2026,cost_of_sale,3-Wheel,Colonial Heights,Apr,850
+2026,cost_of_sale,3-Wheel,Colonial Heights,Jun,1375
+2026,cost_of_sale,3-Wheel,Colonial Heights,Jul,850
+2026,cost_of_sale,3-Wheel,Colonial Heights,Aug,850
+2026,cost_of_sale,3-Wheel,Colonial Heights,Sep,850
+2026,cost_of_sale,3-Wheel,Colonial Heights,Oct,850
+2026,cost_of_sale,3-Wheel,Manassas Mall,Mar,850
+2026,cost_of_sale,3-Wheel,Manassas Mall,May,850
+2026,cost_of_sale,3-Wheel,Manassas Mall,Jun,1062.5
+2026,cost_of_sale,3-Wheel,Manassas Mall,Jul,850
+2026,cost_of_sale,3-Wheel,Manassas Mall,Aug,850
+2026,cost_of_sale,3-Wheel,Manassas Mall,Sep,850
+2026,cost_of_sale,3-Wheel,Manassas Mall,Oct,850
+2026,cost_of_sale,3-Wheel,Newport News,Apr,525
+2026,cost_of_sale,3-Wheel,Newport News,May,525
+2026,cost_of_sale,3-Wheel,Newport News,Jul,625
+2026,cost_of_sale,3-Wheel,Newport News,Aug,350
+2026,cost_of_sale,3-Wheel,Newport News,Sep,525
+2026,cost_of_sale,3-Wheel,Newport News,Oct,525
+2026,cost_of_sale,3-Wheel,Stafford,Mar,525
+2026,cost_of_sale,3-Wheel,Stafford,Apr,850
+2026,cost_of_sale,3-Wheel,Stafford,May,812.5
+2026,cost_of_sale,3-Wheel,Stafford,Jun,850
+2026,cost_of_sale,3-Wheel,Stafford,Jul,850
+2026,cost_of_sale,3-Wheel,Stafford,Aug,850
+2026,cost_of_sale,3-Wheel,Stafford,Sep,850
+2026,cost_of_sale,3-Wheel,Virginia Beach,Feb,525
+2026,cost_of_sale,3-Wheel,Virginia Beach,May,525
+2026,cost_of_sale,3-Wheel,Virginia Beach,Jun,525
+2026,cost_of_sale,3-Wheel,Virginia Beach,Jul,525
+2026,cost_of_sale,3-Wheel,Virginia Beach,Aug,1250
+2026,cost_of_sale,3-Wheel,Virginia Beach,Sep,525
+2026,cost_of_sale,3-Wheel,Virginia Beach,Oct,525
+2026,cost_of_sale,3-Wheel,Woodbridge,Mar,850
+2026,cost_of_sale,3-Wheel,Woodbridge,Apr,850
+2026,cost_of_sale,3-Wheel,Woodbridge,May,850
+2026,cost_of_sale,3-Wheel,Woodbridge,Jun,850
+2026,cost_of_sale,3-Wheel,Woodbridge,Jul,850
+2026,cost_of_sale,3-Wheel,Woodbridge,Aug,850
+2026,cost_of_sale,3-Wheel,Woodbridge,Oct,775
+2026,cost_of_sale,ARC,Manassas Mall,Apr,580
+2026,cost_of_sale,All,All,Jan,199.65
+2026,cost_of_sale,All,All,Feb,846.07
+2026,cost_of_sale,All,All,Mar,2790.32
+2026,cost_of_sale,All,All,Apr,2684.96
+2026,cost_of_sale,All,All,May,2695.37
+2026,cost_of_sale,All,All,Jun,5526.59
+2026,cost_of_sale,All,All,Jul,1265.62
+2026,cost_of_sale,All,All,Aug,776.29
+2026,cost_of_sale,All,All,Sep,1234.73
+2026,cost_of_sale,All,All,Oct,458.94
+2026,cost_of_sale,All,All,Nov,22762.99
+2026,cost_of_sale,All,All,Dec,8149.04
+2026,cost_of_sale,BRC2,All,Mar,970
+2026,cost_of_sale,BRC2,All,Apr,870
+2026,cost_of_sale,BRC2,All,May,1160
+2026,cost_of_sale,BRC2,All,Jun,1848.5
+2026,cost_of_sale,BRC2,All,Jul,870
+2026,cost_of_sale,BRC2,All,Aug,1160
+2026,cost_of_sale,BRC2,All,Sep,145
+2026,cost_of_sale,BRC2,All,Oct,870
+2026,cost_of_sale,HD,All,Mar,2250
+2026,cost_of_sale,HD,All,Apr,2300
+2026,cost_of_sale,HD,All,May,2300
+2026,gross_profit,2-Wheel,Clarksburg,Feb,4035
+2026,gross_profit,2-Wheel,Clarksburg,Mar,10714
+2026,gross_profit,2-Wheel,Clarksburg,Apr,10197
+2026,gross_profit,2-Wheel,Clarksburg,May,16493
+2026,gross_profit,2-Wheel,Clarksburg,Jun,11233
+2026,gross_profit,2-Wheel,Clarksburg,Jul,10836
+2026,gross_profit,2-Wheel,Clarksburg,Aug,9963
+2026,gross_profit,2-Wheel,Clarksburg,Sep,6274
+2026,gross_profit,2-Wheel,Clarksburg,Oct,6693
+2026,gross_profit,2-Wheel,Colonial Heights,Mar,16003
+2026,gross_profit,2-Wheel,Colonial Heights,Apr,13122
+2026,gross_profit,2-Wheel,Colonial Heights,May,20518
+2026,gross_profit,2-Wheel,Colonial Heights,Jun,12859
+2026,gross_profit,2-Wheel,Colonial Heights,Jul,13266
+2026,gross_profit,2-Wheel,Colonial Heights,Aug,8859
+2026,gross_profit,2-Wheel,Colonial Heights,Sep,13831
+2026,gross_profit,2-Wheel,Colonial Heights,Oct,5737
+2026,gross_profit,2-Wheel,Fairfax GMU,Feb,-525
+2026,gross_profit,2-Wheel,Fairfax GMU,Mar,18647
+2026,gross_profit,2-Wheel,Fairfax GMU,Apr,11528
+2026,gross_profit,2-Wheel,Fairfax GMU,May,12387.5
+2026,gross_profit,2-Wheel,Fairfax GMU,Jun,5714
+2026,gross_profit,2-Wheel,Fairfax GMU,Jul,14437
+2026,gross_profit,2-Wheel,Fairfax GMU,Aug,8470
+2026,gross_profit,2-Wheel,Fairfax GMU,Sep,10685
+2026,gross_profit,2-Wheel,Fairfax GMU,Oct,8616
+2026,gross_profit,2-Wheel,Manassas GMU,Mar,3886
+2026,gross_profit,2-Wheel,Manassas GMU,Apr,8554.5
+2026,gross_profit,2-Wheel,Manassas GMU,May,13020.5
+2026,gross_profit,2-Wheel,Manassas GMU,Jun,12902
+2026,gross_profit,2-Wheel,Manassas GMU,Jul,6701
+2026,gross_profit,2-Wheel,Manassas GMU,Aug,8474
+2026,gross_profit,2-Wheel,Manassas GMU,Sep,6423
+2026,gross_profit,2-Wheel,Manassas GMU,Oct,3688
+2026,gross_profit,2-Wheel,Manassas Mall,Jan,4665
+2026,gross_profit,2-Wheel,Manassas Mall,Feb,14773
+2026,gross_profit,2-Wheel,Manassas Mall,Mar,22248
+2026,gross_profit,2-Wheel,Manassas Mall,Apr,22102
+2026,gross_profit,2-Wheel,Manassas Mall,May,19705
+2026,gross_profit,2-Wheel,Manassas Mall,Jun,23602
+2026,gross_profit,2-Wheel,Manassas Mall,Jul,17998.75
+2026,gross_profit,2-Wheel,Manassas Mall,Aug,17863
+2026,gross_profit,2-Wheel,Manassas Mall,Sep,9637
+2026,gross_profit,2-Wheel,Manassas Mall,Oct,16020
+2026,gross_profit,2-Wheel,Newport News,Jan,1885
+2026,gross_profit,2-Wheel,Newport News,Feb,10015
+2026,gross_profit,2-Wheel,Newport News,Mar,15738
+2026,gross_profit,2-Wheel,Newport News,Apr,13730
+2026,gross_profit,2-Wheel,Newport News,May,25545
+2026,gross_profit,2-Wheel,Newport News,Jun,18672
+2026,gross_profit,2-Wheel,Newport News,Jul,12667
+2026,gross_profit,2-Wheel,Newport News,Aug,22358
+2026,gross_profit,2-Wheel,Newport News,Sep,15454
+2026,gross_profit,2-Wheel,Newport News,Oct,19138
+2026,gross_profit,2-Wheel,Stafford,Jan,3043
+2026,gross_profit,2-Wheel,Stafford,Feb,2210
+2026,gross_profit,2-Wheel,Stafford,Mar,8119
+2026,gross_profit,2-Wheel,Stafford,Apr,9113
+2026,gross_profit,2-Wheel,Stafford,May,6210
+2026,gross_profit,2-Wheel,Stafford,Jun,8595
+2026,gross_profit,2-Wheel,Stafford,Jul,7261
+2026,gross_profit,2-Wheel,Stafford,Aug,6466
+2026,gross_profit,2-Wheel,Stafford,Sep,5874
+2026,gross_profit,2-Wheel,Virginia Beach,Jan,2001
+2026,gross_profit,2-Wheel,Virginia Beach,Feb,9291
+2026,gross_profit,2-Wheel,Virginia Beach,Mar,14461
+2026,gross_profit,2-Wheel,Virginia Beach,Apr,11824
+2026,gross_profit,2-Wheel,Virginia Beach,May,15948
+2026,gross_profit,2-Wheel,Virginia Beach,Jun,10270
+2026,gross_profit,2-Wheel,Virginia Beach,Jul,10105
+2026,gross_profit,2-Wheel,Virginia Beach,Aug,9311
+2026,gross_profit,2-Wheel,Virginia Beach,Sep,7049
+2026,gross_profit,2-Wheel,Virginia Beach,Oct,6344
+2026,gross_profit,2-Wheel,Woodbridge,Mar,19759
+2026,gross_profit,2-Wheel,Woodbridge,Apr,22990
+2026,gross_profit,2-Wheel,Woodbridge,May,28030
+2026,gross_profit,2-Wheel,Woodbridge,Jun,18385
+2026,gross_profit,2-Wheel,Woodbridge,Jul,14754
+2026,gross_profit,2-Wheel,Woodbridge,Aug,18958.5
+2026,gross_profit,2-Wheel,Woodbridge,Sep,9140
+2026,gross_profit,2-Wheel,Woodbridge,Oct,14298
+2026,gross_profit,3-Wheel,Clarksburg,Mar,1679
+2026,gross_profit,3-Wheel,Clarksburg,May,2585
+2026,gross_profit,3-Wheel,Clarksburg,Jun,3347
+2026,gross_profit,3-Wheel,Clarksburg,Jul,1927
+2026,gross_profit,3-Wheel,Clarksburg,Aug,2096
+2026,gross_profit,3-Wheel,Clarksburg,Sep,1827
+2026,gross_profit,3-Wheel,Clarksburg,Oct,2258
+2026,gross_profit,3-Wheel,Colonial Heights,Mar,2207
+2026,gross_profit,3-Wheel,Colonial Heights,Apr,2732
+2026,gross_profit,3-Wheel,Colonial Heights,Jun,4398
+2026,gross_profit,3-Wheel,Colonial Heights,Jul,2509
+2026,gross_profit,3-Wheel,Colonial Heights,Aug,2978
+2026,gross_profit,3-Wheel,Colonial Heights,Sep,2809
+2026,gross_profit,3-Wheel,Colonial Heights,Oct,2471
+2026,gross_profit,3-Wheel,Manassas Mall,Mar,2779
+2026,gross_profit,3-Wheel,Manassas Mall,May,2340
+2026,gross_profit,3-Wheel,Manassas Mall,Jun,2165.5
+2026,gross_profit,3-Wheel,Manassas Mall,Jul,2878
+2026,gross_profit,3-Wheel,Manassas Mall,Aug,3209
+2026,gross_profit,3-Wheel,Manassas Mall,Sep,2740
+2026,gross_profit,3-Wheel,Manassas Mall,Oct,995
+2026,gross_profit,3-Wheel,Newport News,Apr,851
+2026,gross_profit,3-Wheel,Newport News,May,741
+2026,gross_profit,3-Wheel,Newport News,Jul,651
+2026,gross_profit,3-Wheel,Newport News,Aug,-350
+2026,gross_profit,3-Wheel,Newport News,Sep,1120
+2026,gross_profit,3-Wheel,Newport News,Oct,851
+2026,gross_profit,3-Wheel,Stafford,Mar,751
+2026,gross_profit,3-Wheel,Stafford,Apr,2570
+2026,gross_profit,3-Wheel,Stafford,May,1708.5
+2026,gross_profit,3-Wheel,Stafford,Jun,1402
+2026,gross_profit,3-Wheel,Stafford,Jul,2271
+2026,gross_profit,3-Wheel,Stafford,Aug,1264
+2026,gross_profit,3-Wheel,Stafford,Sep,2471
+2026,gross_profit,3-Wheel,Virginia Beach,Feb,1198
+2026,gross_profit,3-Wheel,Virginia Beach,Mar,1645
+2026,gross_profit,3-Wheel,Virginia Beach,May,1827
+2026,gross_profit,3-Wheel,Virginia Beach,Jun,2027
+2026,gross_profit,3-Wheel,Virginia Beach,Jul,1558
+2026,gross_profit,3-Wheel,Virginia Beach,Aug,3516
+2026,gross_profit,3-Wheel,Virginia Beach,Sep,1320
+2026,gross_profit,3-Wheel,Virginia Beach,Oct,1689
+2026,gross_profit,3-Wheel,Woodbridge,Mar,616
+2026,gross_profit,3-Wheel,Woodbridge,Apr,2140
+2026,gross_profit,3-Wheel,Woodbridge,May,1702
+2026,gross_profit,3-Wheel,Woodbridge,Jun,2578
+2026,gross_profit,3-Wheel,Woodbridge,Jul,1602
+2026,gross_profit,3-Wheel,Woodbridge,Aug,2171
+2026,gross_profit,3-Wheel,Woodbridge,Sep,897
+2026,gross_profit,3-Wheel,Woodbridge,Oct,701
+2026,gross_profit,ARC,Manassas Mall,Apr,-580
+2026,gross_profit,All,All,Jan,-199.65
+2026,gross_profit,All,All,Feb,-846.07
+2026,gross_profit,All,All,Mar,-2790.32
+2026,gross_profit,All,All,Apr,-2684.96
+2026,gross_profit,All,All,May,-2695.37
+2026,gross_profit,All,All,Jun,-5526.59
+2026,gross_profit,All,All,Jul,-1265.62
+2026,gross_profit,All,All,Aug,-776.29
+2026,gross_profit,All,All,Sep,-1234.73
+2026,gross_profit,All,All,Oct,-458.94
+2026,gross_profit,All,All,Nov,67378.33
+2026,gross_profit,All,All,Dec,34574.11
+2026,gross_profit,BRC2,All,Mar,-970
+2026,gross_profit,BRC2,All,Apr,-870
+2026,gross_profit,BRC2,All,May,-1160
+2026,gross_profit,BRC2,All,Jun,-1848.5
+2026,gross_profit,BRC2,All,Jul,-870
+2026,gross_profit,BRC2,All,Aug,-1160
+2026,gross_profit,BRC2,All,Sep,-145
+2026,gross_profit,BRC2,All,Oct,-870
+2026,gross_profit,BRC2,Colonial Heights,Apr,1824
+2026,gross_profit,BRC2,Colonial Heights,Aug,249
+2026,gross_profit,BRC2,Manassas Mall,Apr,4443
+2026,gross_profit,BRC2,Manassas Mall,May,7205
+2026,gross_profit,BRC2,Manassas Mall,Jun,3144
+2026,gross_profit,BRC2,Manassas Mall,Jul,3468
+2026,gross_profit,BRC2,Manassas Mall,Aug,2919
+2026,gross_profit,BRC2,Manassas Mall,Oct,1425
+2026,gross_profit,BRC2,Woodbridge,Mar,3585
+2026,gross_profit,BRC2,Woodbridge,Apr,3585
+2026,gross_profit,BRC2,Woodbridge,Jun,2739
+2026,gross_profit,BRC2,Woodbridge,Aug,2871
+2026,gross_profit,BRC2,Woodbridge,Oct,1446
+2026,gross_profit,HD,All,Mar,4614
+2026,gross_profit,HD,All,Apr,4564
+2026,gross_profit,HD,All,May,4993
+2026,gross_profit,HD,All,Jul,1114.5
+2026,gross_profit,IME,All,Apr,1386
+2026,gross_profit,IME,All,May,1683
+2026,gross_profit,IME,All,Jun,396
+2026,gross_profit,IME,All,Jul,891
+2026,gross_profit,IME,All,Aug,792
+2026,gross_profit,IME,All,Sep,1386
+2026,gross_profit,IME,All,Oct,1089
+2026,rent,All,All,Jan,5361
+2026,rent,All,All,Feb,4611
+2026,rent,All,All,Mar,17784
+2026,rent,All,All,Apr,15806.95
+2026,rent,All,All,May,20106.95
+2026,rent,All,All,Jun,15631.95
+2026,rent,All,All,Jul,18326.95
+2026,rent,All,All,Aug,19471.95
+2026,rent,All,All,Sep,15169.95
+2026,rent,All,All,Oct,14989.95
+2026,rent,All,All,Nov,12598.57
+2026,rent,All,All,Dec,5651.91
+2026,revenue,2-Wheel,Clarksburg,Feb,5285
+2026,revenue,2-Wheel,Clarksburg,Mar,13839
+2026,revenue,2-Wheel,Clarksburg,Apr,12072
+2026,revenue,2-Wheel,Clarksburg,May,21493
+2026,revenue,2-Wheel,Clarksburg,Jun,14983
+2026,revenue,2-Wheel,Clarksburg,Jul,13961
+2026,revenue,2-Wheel,Clarksburg,Aug,13088
+2026,revenue,2-Wheel,Clarksburg,Sep,8149
+2026,revenue,2-Wheel,Clarksburg,Oct,8568
+2026,revenue,2-Wheel,Colonial Heights,Mar,21028
+2026,revenue,2-Wheel,Colonial Heights,Apr,17247
+2026,revenue,2-Wheel,Colonial Heights,May,26818
+2026,revenue,2-Wheel,Colonial Heights,Jun,16459
+2026,revenue,2-Wheel,Colonial Heights,Jul,17391
+2026,revenue,2-Wheel,Colonial Heights,Aug,12259
+2026,revenue,2-Wheel,Colonial Heights,Sep,18781
+2026,revenue,2-Wheel,Colonial Heights,Oct,7837
+2026,revenue,2-Wheel,Fairfax GMU,Mar,24122
+2026,revenue,2-Wheel,Fairfax GMU,Apr,16253
+2026,revenue,2-Wheel,Fairfax GMU,May,16775
+2026,revenue,2-Wheel,Fairfax GMU,Jun,7814
+2026,revenue,2-Wheel,Fairfax GMU,Jul,19687
+2026,revenue,2-Wheel,Fairfax GMU,Aug,12595
+2026,revenue,2-Wheel,Fairfax GMU,Sep,14885
+2026,revenue,2-Wheel,Fairfax GMU,Oct,10716
+2026,revenue,2-Wheel,Manassas GMU,Mar,5486
+2026,revenue,2-Wheel,Manassas GMU,Apr,11567
+2026,revenue,2-Wheel,Manassas GMU,May,17558
+2026,revenue,2-Wheel,Manassas GMU,Jun,16652
+2026,revenue,2-Wheel,Manassas GMU,Jul,8576
+2026,revenue,2-Wheel,Manassas GMU,Aug,11599
+2026,revenue,2-Wheel,Manassas GMU,Sep,8298
+2026,revenue,2-Wheel,Manassas GMU,Oct,4938
+2026,revenue,2-Wheel,Manassas Mall,Jan,5565
+2026,revenue,2-Wheel,Manassas Mall,Feb,20998
+2026,revenue,2-Wheel,Manassas Mall,Mar,28848
+2026,revenue,2-Wheel,Manassas Mall,Apr,29392
+2026,revenue,2-Wheel,Manassas Mall,May,25930
+2026,revenue,2-Wheel,Manassas Mall,Jun,32002
+2026,revenue,2-Wheel,Manassas Mall,Jul,24980
+2026,revenue,2-Wheel,Manassas Mall,Aug,24988
+2026,revenue,2-Wheel,Manassas Mall,Sep,12637
+2026,revenue,2-Wheel,Manassas Mall,Oct,23295
+2026,revenue,2-Wheel,Newport News,Jan,2435
+2026,revenue,2-Wheel,Newport News,Feb,13665
+2026,revenue,2-Wheel,Newport News,Mar,20038
+2026,revenue,2-Wheel,Newport News,Apr,16855
+2026,revenue,2-Wheel,Newport News,May,33470
+2026,revenue,2-Wheel,Newport News,Jun,23672
+2026,revenue,2-Wheel,Newport News,Jul,17367
+2026,revenue,2-Wheel,Newport News,Aug,29233
+2026,revenue,2-Wheel,Newport News,Sep,19654
+2026,revenue,2-Wheel,Newport News,Oct,24763
+2026,revenue,2-Wheel,Stafford,Jan,3943
+2026,revenue,2-Wheel,Stafford,Feb,3510
+2026,revenue,2-Wheel,Stafford,Mar,11269
+2026,revenue,2-Wheel,Stafford,Apr,12293
+2026,revenue,2-Wheel,Stafford,May,8160
+2026,revenue,2-Wheel,Stafford,Jun,11520
+2026,revenue,2-Wheel,Stafford,Jul,10011
+2026,revenue,2-Wheel,Stafford,Aug,9616
+2026,revenue,2-Wheel,Stafford,Sep,8074
+2026,revenue,2-Wheel,Virginia Beach,Jan,2526
+2026,revenue,2-Wheel,Virginia Beach,Feb,12941
+2026,revenue,2-Wheel,Virginia Beach,Mar,19061
+2026,revenue,2-Wheel,Virginia Beach,Apr,14774
+2026,revenue,2-Wheel,Virginia Beach,May,20248
+2026,revenue,2-Wheel,Virginia Beach,Jun,13395
+2026,revenue,2-Wheel,Virginia Beach,Jul,13230
+2026,revenue,2-Wheel,Virginia Beach,Aug,11811
+2026,revenue,2-Wheel,Virginia Beach,Sep,8924
+2026,revenue,2-Wheel,Virginia Beach,Oct,8219
+2026,revenue,2-Wheel,Woodbridge,Mar,25984
+2026,revenue,2-Wheel,Woodbridge,Apr,30340
+2026,revenue,2-Wheel,Woodbridge,May,37405
+2026,revenue,2-Wheel,Woodbridge,Jun,24610
+2026,revenue,2-Wheel,Woodbridge,Jul,20104
+2026,revenue,2-Wheel,Woodbridge,Aug,26571
+2026,revenue,2-Wheel,Woodbridge,Sep,13480
+2026,revenue,2-Wheel,Woodbridge,Oct,19548
+2026,revenue,3-Wheel,Clarksburg,Mar,2204
+2026,revenue,3-Wheel,Clarksburg,May,3635
+2026,revenue,3-Wheel,Clarksburg,Jun,4197
+2026,revenue,3-Wheel,Clarksburg,Jul,2452
+2026,revenue,3-Wheel,Clarksburg,Aug,2621
+2026,revenue,3-Wheel,Clarksburg,Sep,2352
+2026,revenue,3-Wheel,Clarksburg,Oct,2783
+2026,revenue,3-Wheel,Colonial Heights,Mar,2982
+2026,revenue,3-Wheel,Colonial Heights,Apr,3582
+2026,revenue,3-Wheel,Colonial Heights,Jun,5773
+2026,revenue,3-Wheel,Colonial Heights,Jul,3359
+2026,revenue,3-Wheel,Colonial Heights,Aug,3828
+2026,revenue,3-Wheel,Colonial Heights,Sep,3659
+2026,revenue,3-Wheel,Colonial Heights,Oct,3321
+2026,revenue,3-Wheel,Manassas Mall,Mar,3629
+2026,revenue,3-Wheel,Manassas Mall,May,3190
+2026,revenue,3-Wheel,Manassas Mall,Jun,3228
+2026,revenue,3-Wheel,Manassas Mall,Jul,3728
+2026,revenue,3-Wheel,Manassas Mall,Aug,4059
+2026,revenue,3-Wheel,Manassas Mall,Sep,3590
+2026,revenue,3-Wheel,Manassas Mall,Oct,1845
+2026,revenue,3-Wheel,Newport News,Apr,1376
+2026,revenue,3-Wheel,Newport News,May,1266
+2026,revenue,3-Wheel,Newport News,Jul,1276
+2026,revenue,3-Wheel,Newport News,Sep,1645
+2026,revenue,3-Wheel,Newport News,Oct,1376
+2026,revenue,3-Wheel,Stafford,Mar,1276
+2026,revenue,3-Wheel,Stafford,Apr,3420
+2026,revenue,3-Wheel,Stafford,May,2521
+2026,revenue,3-Wheel,Stafford,Jun,2252
+2026,revenue,3-Wheel,Stafford,Jul,3121
+2026,revenue,3-Wheel,Stafford,Aug,2114
+2026,revenue,3-Wheel,Stafford,Sep,3321
+2026,revenue,3-Wheel,Virginia Beach,Feb,1723
+2026,revenue,3-Wheel,Virginia Beach,Mar,1645
+2026,revenue,3-Wheel,Virginia Beach,May,2352
+2026,revenue,3-Wheel,Virginia Beach,Jun,2552
+2026,revenue,3-Wheel,Virginia Beach,Jul,2083
+2026,revenue,3-Wheel,Virginia Beach,Aug,4766
+2026,revenue,3-Wheel,Virginia Beach,Sep,1845
+2026,revenue,3-Wheel,Virginia Beach,Oct,2214
+2026,revenue,3-Wheel,Woodbridge,Mar,1466
+2026,revenue,3-Wheel,Woodbridge,Apr,2990
+2026,revenue,3-Wheel,Woodbridge,May,2552
+2026,revenue,3-Wheel,Woodbridge,Jun,3428
+2026,revenue,3-Wheel,Woodbridge,Jul,2452
+2026,revenue,3-Wheel,Woodbridge,Aug,3021
+2026,revenue,3-Wheel,Woodbridge,Sep,897
+2026,revenue,3-Wheel,Woodbridge,Oct,1476
+2026,revenue,All,All,Nov,90141.32
+2026,revenue,All,All,Dec,42723.15
+2026,revenue,BRC2,Colonial Heights,Apr,1824
+2026,revenue,BRC2,Colonial Heights,Aug,249
+2026,revenue,BRC2,Manassas Mall,Apr,4443
+2026,revenue,BRC2,Manassas Mall,May,7205
+2026,revenue,BRC2,Manassas Mall,Jun,3144
+2026,revenue,BRC2,Manassas Mall,Jul,3468
+2026,revenue,BRC2,Manassas Mall,Aug,2919
+2026,revenue,BRC2,Manassas Mall,Oct,1425
+2026,revenue,BRC2,Woodbridge,Mar,3585
+2026,revenue,BRC2,Woodbridge,Apr,3585
+2026,revenue,BRC2,Woodbridge,Jun,2739
+2026,revenue,BRC2,Woodbridge,Aug,2871
+2026,revenue,BRC2,Woodbridge,Oct,1446
+2026,revenue,HD,All,Mar,6864
+2026,revenue,HD,All,Apr,6864
+2026,revenue,HD,All,May,7293
+2026,revenue,HD,All,Jul,1114.5
+2026,revenue,IME,All,Apr,1386
+2026,revenue,IME,All,May,1683
+2026,revenue,IME,All,Jun,396
+2026,revenue,IME,All,Jul,891
+2026,revenue,IME,All,Aug,792
+2026,revenue,IME,All,Sep,1386
+2026,revenue,IME,All,Oct,1089
+2026,students,2-Wheel,Clarksburg,Feb,15
+2026,students,2-Wheel,Clarksburg,Mar,36
+2026,students,2-Wheel,Clarksburg,Apr,33
+2026,students,2-Wheel,Clarksburg,May,63
+2026,students,2-Wheel,Clarksburg,Jun,45
+2026,students,2-Wheel,Clarksburg,Jul,38
+2026,students,2-Wheel,Clarksburg,Aug,35
+2026,students,2-Wheel,Clarksburg,Sep,20
+2026,students,2-Wheel,Clarksburg,Oct,24
+2026,students,2-Wheel,Clarksburg,Nov,23
+2026,students,2-Wheel,Clarksburg,Dec,8
+2026,students,2-Wheel,Colonial Heights,Mar,57
+2026,students,2-Wheel,Colonial Heights,Apr,45
+2026,students,2-Wheel,Colonial Heights,May,75
+2026,students,2-Wheel,Colonial Heights,Jun,39
+2026,students,2-Wheel,Colonial Heights,Jul,43
+2026,students,2-Wheel,Colonial Heights,Aug,36
+2026,students,2-Wheel,Colonial Heights,Sep,53
+2026,students,2-Wheel,Colonial Heights,Oct,21
+2026,students,2-Wheel,Colonial Heights,Nov,24
+2026,students,2-Wheel,Colonial Heights,Dec,5
+2026,students,2-Wheel,Fairfax GMU,Mar,66
+2026,students,2-Wheel,Fairfax GMU,Apr,43
+2026,students,2-Wheel,Fairfax GMU,May,43
+2026,students,2-Wheel,Fairfax GMU,Jun,21
+2026,students,2-Wheel,Fairfax GMU,Jul,54
+2026,students,2-Wheel,Fairfax GMU,Aug,31
+2026,students,2-Wheel,Fairfax GMU,Sep,40
+2026,students,2-Wheel,Fairfax GMU,Oct,30
+2026,students,2-Wheel,Fairfax GMU,Nov,8
+2026,students,2-Wheel,Manassas GMU,Mar,28
+2026,students,2-Wheel,Manassas GMU,Apr,46
+2026,students,2-Wheel,Manassas GMU,May,59
+2026,students,2-Wheel,Manassas GMU,Jun,42
+2026,students,2-Wheel,Manassas GMU,Jul,24
+2026,students,2-Wheel,Manassas GMU,Aug,31
+2026,students,2-Wheel,Manassas GMU,Sep,23
+2026,students,2-Wheel,Manassas GMU,Oct,10
+2026,students,2-Wheel,Manassas GMU,Nov,23
+2026,students,2-Wheel,Manassas Mall,Jan,10
+2026,students,2-Wheel,Manassas Mall,Feb,56
+2026,students,2-Wheel,Manassas Mall,Mar,78
+2026,students,2-Wheel,Manassas Mall,Apr,77
+2026,students,2-Wheel,Manassas Mall,May,69
+2026,students,2-Wheel,Manassas Mall,Jun,84
+2026,students,2-Wheel,Manassas Mall,Jul,70
+2026,students,2-Wheel,Manassas Mall,Aug,66
+2026,students,2-Wheel,Manassas Mall,Sep,34
+2026,students,2-Wheel,Manassas Mall,Oct,63
+2026,students,2-Wheel,Manassas Mall,Nov,35
+2026,students,2-Wheel,Manassas Mall,Dec,23
+2026,students,2-Wheel,Newport News,Jan,6
+2026,students,2-Wheel,Newport News,Feb,37
+2026,students,2-Wheel,Newport News,Mar,53
+2026,students,2-Wheel,Newport News,Apr,45
+2026,students,2-Wheel,Newport News,May,88
+2026,students,2-Wheel,Newport News,Jun,62
+2026,students,2-Wheel,Newport News,Jul,44
+2026,students,2-Wheel,Newport News,Aug,76
+2026,students,2-Wheel,Newport News,Sep,55
+2026,students,2-Wheel,Newport News,Oct,68
+2026,students,2-Wheel,Newport News,Nov,29
+2026,students,2-Wheel,Newport News,Dec,20
+2026,students,2-Wheel,Stafford,Jan,11
+2026,students,2-Wheel,Stafford,Feb,9
+2026,students,2-Wheel,Stafford,Mar,31
+2026,students,2-Wheel,Stafford,Apr,31
+2026,students,2-Wheel,Stafford,May,22
+2026,students,2-Wheel,Stafford,Jun,31
+2026,students,2-Wheel,Stafford,Jul,26
+2026,students,2-Wheel,Stafford,Aug,24
+2026,students,2-Wheel,Stafford,Sep,21
+2026,students,2-Wheel,Virginia Beach,Jan,8
+2026,students,2-Wheel,Virginia Beach,Feb,36
+2026,students,2-Wheel,Virginia Beach,Mar,55
+2026,students,2-Wheel,Virginia Beach,Apr,37
+2026,students,2-Wheel,Virginia Beach,May,52
+2026,students,2-Wheel,Virginia Beach,Jun,33
+2026,students,2-Wheel,Virginia Beach,Jul,33
+2026,students,2-Wheel,Virginia Beach,Aug,31
+2026,students,2-Wheel,Virginia Beach,Sep,24
+2026,students,2-Wheel,Virginia Beach,Oct,23
+2026,students,2-Wheel,Virginia Beach,Nov,22
+2026,students,2-Wheel,Virginia Beach,Dec,16
+2026,students,2-Wheel,Woodbridge,Mar,70
+2026,students,2-Wheel,Woodbridge,Apr,82
+2026,students,2-Wheel,Woodbridge,May,100
+2026,students,2-Wheel,Woodbridge,Jun,67
+2026,students,2-Wheel,Woodbridge,Jul,56
+2026,students,2-Wheel,Woodbridge,Aug,67
+2026,students,2-Wheel,Woodbridge,Sep,39
+2026,students,2-Wheel,Woodbridge,Oct,51
+2026,students,2-Wheel,Woodbridge,Nov,10
+2026,students,3-Wheel,Clarksburg,Mar,6
+2026,students,3-Wheel,Clarksburg,May,15
+2026,students,3-Wheel,Clarksburg,Jun,13
+2026,students,3-Wheel,Clarksburg,Jul,8
+2026,students,3-Wheel,Clarksburg,Aug,8
+2026,students,3-Wheel,Clarksburg,Sep,8
+2026,students,3-Wheel,Clarksburg,Oct,7
+2026,students,3-Wheel,Clarksburg,Nov,7
+2026,students,3-Wheel,Colonial Heights,Mar,8
+2026,students,3-Wheel,Colonial Heights,Apr,14
+2026,students,3-Wheel,Colonial Heights,Jun,16
+2026,students,3-Wheel,Colonial Heights,Jul,11
+2026,students,3-Wheel,Colonial Heights,Aug,11
+2026,students,3-Wheel,Colonial Heights,Sep,8
+2026,students,3-Wheel,Colonial Heights,Oct,9
+2026,students,3-Wheel,Colonial Heights,Dec,5
+2026,students,3-Wheel,Manassas Mall,Mar,10
+2026,students,3-Wheel,Manassas Mall,May,10
+2026,students,3-Wheel,Manassas Mall,Jun,12
+2026,students,3-Wheel,Manassas Mall,Jul,12
+2026,students,3-Wheel,Manassas Mall,Aug,11
+2026,students,3-Wheel,Manassas Mall,Sep,10
+2026,students,3-Wheel,Manassas Mall,Oct,4
+2026,students,3-Wheel,Manassas Mall,Nov,9
+2026,students,3-Wheel,Newport News,Apr,4
+2026,students,3-Wheel,Newport News,May,4
+2026,students,3-Wheel,Newport News,Jul,4
+2026,students,3-Wheel,Newport News,Sep,4
+2026,students,3-Wheel,Newport News,Oct,4
+2026,students,3-Wheel,Newport News,Nov,4
+2026,students,3-Wheel,Stafford,Mar,3
+2026,students,3-Wheel,Stafford,Apr,9
+2026,students,3-Wheel,Stafford,May,7
+2026,students,3-Wheel,Stafford,Jun,8
+2026,students,3-Wheel,Stafford,Jul,9
+2026,students,3-Wheel,Stafford,Aug,5
+2026,students,3-Wheel,Stafford,Sep,9
+2026,students,3-Wheel,Stafford,Dec,6
+2026,students,3-Wheel,Virginia Beach,Feb,5
+2026,students,3-Wheel,Virginia Beach,Mar,4
+2026,students,3-Wheel,Virginia Beach,May,8
+2026,students,3-Wheel,Virginia Beach,Jun,8
+2026,students,3-Wheel,Virginia Beach,Jul,6
+2026,students,3-Wheel,Virginia Beach,Aug,13
+2026,students,3-Wheel,Virginia Beach,Sep,4
+2026,students,3-Wheel,Virginia Beach,Oct,6
+2026,students,3-Wheel,Virginia Beach,Nov,8
+2026,students,3-Wheel,Virginia Beach,Dec,3
+2026,students,3-Wheel,Woodbridge,Mar,4
+2026,students,3-Wheel,Woodbridge,Apr,10
+2026,students,3-Wheel,Woodbridge,May,9
+2026,students,3-Wheel,Woodbridge,Jun,9
+2026,students,3-Wheel,Woodbridge,Jul,8
+2026,students,3-Wheel,Woodbridge,Aug,7
+2026,students,3-Wheel,Woodbridge,Oct,4
+2026,students,ARC,Manassas Mall,Apr,6
+2026,students,ARC,Manassas Mall,Dec,4
+2026,students,BRC2,Colonial Heights,Apr,6
+2026,students,BRC2,Manassas Mall,Apr,10
+2026,students,BRC2,Manassas Mall,May,23
+2026,students,BRC2,Manassas Mall,Jun,9
+2026,students,BRC2,Manassas Mall,Jul,11
+2026,students,BRC2,Manassas Mall,Aug,11
+2026,students,BRC2,Manassas Mall,Oct,5
+2026,students,BRC2,Manassas Mall,Nov,11
+2026,students,BRC2,Woodbridge,Mar,14
+2026,students,BRC2,Woodbridge,Jun,10
+2026,students,BRC2,Woodbridge,Aug,9
+2026,students,BRC2,Woodbridge,Sep,3
+2026,students,BRC2,Woodbridge,Oct,4
+2026,students,IME,Colonial Heights,Sep,4
+2026,students,IME,Manassas Mall,Apr,2
+2026,students,IME,Manassas Mall,May,3
+2026,students,IME,Manassas Mall,Aug,3
+2026,students,IME,Manassas Mall,Sep,4
+2026,students,IME,Manassas Mall,Oct,6
+2026,students,IME,Manassas Mall,Nov,2
+2026,students,IME,Manassas Mall,Dec,2
+2026,students,IME,Newport News,Apr,4
+2026,students,IME,Newport News,May,3
+2026,students,IME,Newport News,Sep,4
+2026,students,IME,Virginia Beach,Apr,1
+2026,students,IME,Virginia Beach,May,3
+2026,students,IME,Virginia Beach,Jun,4
+2026,students,IME,Woodbridge,Apr,6
+2026,students,IME,Woodbridge,May,7
+2026,students,IME,Woodbridge,Jul,9
+2026,students,IME,Woodbridge,Aug,2
+2026,students,IME,Woodbridge,Sep,2
+2026,students,IME,Woodbridge,Oct,4
+2026,revenue_manual_log,BRC2,Manassas Mall,Mar,219
+2026,revenue_manual_log,BRC2,Manassas Mall,Apr,3249
+2026,revenue_manual_log,BRC2,Manassas Mall,May,7006
+2026,revenue_manual_log,BRC2,Manassas Mall,Jun,3144
+2026,revenue_manual_log,BRC2,Manassas Mall,Jul,3219
+2026,revenue_manual_log,BRC2,Manassas Mall,Aug,2919
+2026,revenue_manual_log,BRC2,Manassas Mall,Oct,1425
+2026,revenue_manual_log,BRC2,Manassas Mall,Nov,2790
+2026,revenue_manual_log,BRC2,Woodbridge,Mar,3366
+2026,revenue_manual_log,BRC2,Woodbridge,Jun,2739
+2026,revenue_manual_log,BRC2,Woodbridge,Aug,2871
+2026,revenue_manual_log,BRC2,Woodbridge,Sep,897
+2026,revenue_manual_log,BRC2,Woodbridge,Oct,1446
+2026,revenue_manual_log,BRC2,Woodbridge,Dec,399
+2026,revenue_manual_log,BRC2,Colonial Heights,Apr,1824
+2026,revenue_manual_log,BRC2,Colonial Heights,Dec,399
+2026,revenue_manual_log,IME,Woodbridge,Apr,693
+2026,revenue_manual_log,IME,Woodbridge,May,693
+2026,revenue_manual_log,IME,Woodbridge,Jul,891
+2026,revenue_manual_log,IME,Woodbridge,Aug,198
+2026,revenue_manual_log,IME,Woodbridge,Sep,297
+2026,revenue_manual_log,IME,Woodbridge,Oct,396
+2026,revenue_manual_log,IME,Manassas Mall,Apr,198
+2026,revenue_manual_log,IME,Manassas Mall,May,297
+2026,revenue_manual_log,IME,Manassas Mall,Aug,297
+2026,revenue_manual_log,IME,Manassas Mall,Sep,198
+2026,revenue_manual_log,IME,Manassas Mall,Oct,693
+2026,revenue_manual_log,IME,Manassas Mall,Nov,99
+2026,revenue_manual_log,IME,Manassas Mall,Dec,198
+2026,revenue_manual_log,IME,Newport News,Apr,396
+2026,revenue_manual_log,IME,Newport News,May,396
+2026,revenue_manual_log,IME,Newport News,Sep,396
+2026,revenue_manual_log,IME,Virginia Beach,Apr,99
+2026,revenue_manual_log,IME,Virginia Beach,May,297
+2026,revenue_manual_log,IME,Virginia Beach,Jun,396
+2026,revenue_manual_log,IME,Colonial Heights,Sep,297
+2026,revenue_manual_log,IME,Colonial Heights,Dec,396
+2027,classes,2-Wheel,Clarksburg,Feb,2
+2027,classes,2-Wheel,Clarksburg,Nov,3
+2027,classes,2-Wheel,Clarksburg,Dec,1
+2027,classes,2-Wheel,Clarksburg,Mar,6
+2027,classes,2-Wheel,Clarksburg,Apr,5
+2027,classes,2-Wheel,Clarksburg,May,9
+2027,classes,2-Wheel,Clarksburg,Jun,8
+2027,classes,2-Wheel,Clarksburg,Jul,8
+2027,classes,2-Wheel,Clarksburg,Aug,5
+2027,classes,2-Wheel,Clarksburg,Sep,4
+2027,classes,2-Wheel,Clarksburg,Oct,4
+2027,classes,2-Wheel,Colonial Heights,Nov,2
+2027,classes,2-Wheel,Colonial Heights,Dec,1
+2027,classes,2-Wheel,Colonial Heights,Mar,5
+2027,classes,2-Wheel,Colonial Heights,Apr,4
+2027,classes,2-Wheel,Colonial Heights,May,6
+2027,classes,2-Wheel,Colonial Heights,Jun,4
+2027,classes,2-Wheel,Colonial Heights,Jul,5
+2027,classes,2-Wheel,Colonial Heights,Aug,2
+2027,classes,2-Wheel,Colonial Heights,Sep,5
+2027,classes,2-Wheel,Colonial Heights,Oct,2
+2027,classes,2-Wheel,Fairfax GMU,Nov,1
+2027,classes,2-Wheel,Fairfax GMU,Mar,6
+2027,classes,2-Wheel,Fairfax GMU,Apr,4
+2027,classes,2-Wheel,Fairfax GMU,May,4
+2027,classes,2-Wheel,Fairfax GMU,Jun,2
+2027,classes,2-Wheel,Fairfax GMU,Jul,7
+2027,classes,2-Wheel,Fairfax GMU,Aug,2
+2027,classes,2-Wheel,Fairfax GMU,Sep,4
+2027,classes,2-Wheel,Fairfax GMU,Oct,3
+2027,classes,2-Wheel,Manassas GMU,Nov,3
+2027,classes,2-Wheel,Manassas GMU,Mar,4
+2027,classes,2-Wheel,Manassas GMU,Apr,6
+2027,classes,2-Wheel,Manassas GMU,May,8
+2027,classes,2-Wheel,Manassas GMU,Jun,6
+2027,classes,2-Wheel,Manassas GMU,Jul,4
+2027,classes,2-Wheel,Manassas GMU,Aug,4
+2027,classes,2-Wheel,Manassas GMU,Sep,3
+2027,classes,2-Wheel,Manassas GMU,Oct,2
+2027,classes,2-Wheel,Manassas Mall,Jan,1
+2027,classes,2-Wheel,Manassas Mall,Feb,5
+2027,classes,2-Wheel,Manassas Mall,Nov,2
+2027,classes,2-Wheel,Manassas Mall,Dec,3
+2027,classes,2-Wheel,Manassas Mall,Mar,7
+2027,classes,2-Wheel,Manassas Mall,Apr,7
+2027,classes,2-Wheel,Manassas Mall,May,6
+2027,classes,2-Wheel,Manassas Mall,Jun,8
+2027,classes,2-Wheel,Manassas Mall,Jul,9
+2027,classes,2-Wheel,Manassas Mall,Aug,5
+2027,classes,2-Wheel,Manassas Mall,Sep,3
+2027,classes,2-Wheel,Manassas Mall,Oct,6
+2027,classes,2-Wheel,Newport News,Jan,1
+2027,classes,2-Wheel,Newport News,Feb,6
+2027,classes,2-Wheel,Newport News,Nov,3
+2027,classes,2-Wheel,Newport News,Dec,3
+2027,classes,2-Wheel,Newport News,Mar,8
+2027,classes,2-Wheel,Newport News,Apr,6
+2027,classes,2-Wheel,Newport News,May,12
+2027,classes,2-Wheel,Newport News,Jun,8
+2027,classes,2-Wheel,Newport News,Jul,8
+2027,classes,2-Wheel,Newport News,Aug,8
+2027,classes,2-Wheel,Newport News,Sep,7
+2027,classes,2-Wheel,Newport News,Oct,9
+2027,classes,2-Wheel,Stafford,Jan,1
+2027,classes,2-Wheel,Stafford,Feb,1
+2027,classes,2-Wheel,Stafford,Mar,3
+2027,classes,2-Wheel,Stafford,Apr,3
+2027,classes,2-Wheel,Stafford,May,2
+2027,classes,2-Wheel,Stafford,Jun,3
+2027,classes,2-Wheel,Stafford,Jul,4
+2027,classes,2-Wheel,Stafford,Aug,2
+2027,classes,2-Wheel,Stafford,Sep,3
+2027,classes,2-Wheel,Virginia Beach,Jan,1
+2027,classes,2-Wheel,Virginia Beach,Feb,6
+2027,classes,2-Wheel,Virginia Beach,Nov,3
+2027,classes,2-Wheel,Virginia Beach,Dec,2
+2027,classes,2-Wheel,Virginia Beach,Mar,8
+2027,classes,2-Wheel,Virginia Beach,Apr,6
+2027,classes,2-Wheel,Virginia Beach,May,8
+2027,classes,2-Wheel,Virginia Beach,Jun,6
+2027,classes,2-Wheel,Virginia Beach,Jul,8
+2027,classes,2-Wheel,Virginia Beach,Aug,4
+2027,classes,2-Wheel,Virginia Beach,Sep,4
+2027,classes,2-Wheel,Virginia Beach,Oct,3
+2027,classes,2-Wheel,Woodbridge,Nov,1
+2027,classes,2-Wheel,Woodbridge,Mar,6
+2027,classes,2-Wheel,Woodbridge,Apr,7
+2027,classes,2-Wheel,Woodbridge,May,9
+2027,classes,2-Wheel,Woodbridge,Jun,6
+2027,classes,2-Wheel,Woodbridge,Jul,7
+2027,classes,2-Wheel,Woodbridge,Aug,6
+2027,classes,2-Wheel,Woodbridge,Sep,4
+2027,classes,2-Wheel,Woodbridge,Oct,5
+2027,classes,3-Wheel,Clarksburg,Nov,1
+2027,classes,3-Wheel,Clarksburg,Mar,1
+2027,classes,3-Wheel,Clarksburg,May,2
+2027,classes,3-Wheel,Clarksburg,Jun,2
+2027,classes,3-Wheel,Clarksburg,Jul,1
+2027,classes,3-Wheel,Clarksburg,Aug,1
+2027,classes,3-Wheel,Clarksburg,Sep,1
+2027,classes,3-Wheel,Clarksburg,Oct,1
+2027,classes,3-Wheel,Colonial Heights,Dec,1
+2027,classes,3-Wheel,Colonial Heights,Mar,1
+2027,classes,3-Wheel,Colonial Heights,Apr,1
+2027,classes,3-Wheel,Colonial Heights,Jun,2
+2027,classes,3-Wheel,Colonial Heights,Jul,1
+2027,classes,3-Wheel,Colonial Heights,Aug,1
+2027,classes,3-Wheel,Colonial Heights,Sep,1
+2027,classes,3-Wheel,Colonial Heights,Oct,1
+2027,classes,3-Wheel,Manassas Mall,Nov,1
+2027,classes,3-Wheel,Manassas Mall,Mar,1
+2027,classes,3-Wheel,Manassas Mall,May,1
+2027,classes,3-Wheel,Manassas Mall,Jun,1
+2027,classes,3-Wheel,Manassas Mall,Jul,1
+2027,classes,3-Wheel,Manassas Mall,Aug,1
+2027,classes,3-Wheel,Manassas Mall,Sep,1
+2027,classes,3-Wheel,Manassas Mall,Oct,1
+2027,classes,3-Wheel,Newport News,Nov,1
+2027,classes,3-Wheel,Newport News,Apr,1
+2027,classes,3-Wheel,Newport News,May,1
+2027,classes,3-Wheel,Newport News,Jul,1
+2027,classes,3-Wheel,Newport News,Sep,1
+2027,classes,3-Wheel,Newport News,Oct,1
+2027,classes,3-Wheel,Stafford,Dec,1
+2027,classes,3-Wheel,Stafford,Mar,1
+2027,classes,3-Wheel,Stafford,Apr,1
+2027,classes,3-Wheel,Stafford,May,1
+2027,classes,3-Wheel,Stafford,Jun,1
+2027,classes,3-Wheel,Stafford,Jul,1
+2027,classes,3-Wheel,Stafford,Aug,1
+2027,classes,3-Wheel,Stafford,Sep,1
+2027,classes,3-Wheel,Virginia Beach,Feb,1
+2027,classes,3-Wheel,Virginia Beach,Nov,1
+2027,classes,3-Wheel,Virginia Beach,Dec,1
+2027,classes,3-Wheel,Virginia Beach,Mar,1
+2027,classes,3-Wheel,Virginia Beach,May,1
+2027,classes,3-Wheel,Virginia Beach,Jun,1
+2027,classes,3-Wheel,Virginia Beach,Jul,1
+2027,classes,3-Wheel,Virginia Beach,Aug,2
+2027,classes,3-Wheel,Virginia Beach,Sep,1
+2027,classes,3-Wheel,Virginia Beach,Oct,1
+2027,classes,3-Wheel,Woodbridge,Mar,1
+2027,classes,3-Wheel,Woodbridge,Apr,1
+2027,classes,3-Wheel,Woodbridge,May,1
+2027,classes,3-Wheel,Woodbridge,Jun,1
+2027,classes,3-Wheel,Woodbridge,Jul,1
+2027,classes,3-Wheel,Woodbridge,Aug,1
+2027,classes,3-Wheel,Woodbridge,Oct,1
+2027,classes,ARC,All,Dec,1
+2027,classes,ARC,All,Apr,1
+2027,classes,BRC2,Colonial Heights,Apr,1
+2027,classes,BRC2,Manassas Mall,Nov,1
+2027,classes,BRC2,Manassas Mall,Apr,1
+2027,classes,BRC2,Manassas Mall,May,2
+2027,classes,BRC2,Manassas Mall,Jun,1
+2027,classes,BRC2,Manassas Mall,Jul,1
+2027,classes,BRC2,Manassas Mall,Aug,1
+2027,classes,BRC2,Manassas Mall,Oct,1
+2027,classes,BRC2,Woodbridge,Mar,2
+2027,classes,BRC2,Woodbridge,Jun,1
+2027,classes,BRC2,Woodbridge,Aug,1
+2027,classes,BRC2,Woodbridge,Sep,1
+2027,classes,BRC2,Woodbridge,Oct,1
+2027,classes,IME,Colonial Heights,Sep,2
+2027,classes,IME,Manassas Mall,Nov,1
+2027,classes,IME,Manassas Mall,Dec,1
+2027,classes,IME,Manassas Mall,Apr,1
+2027,classes,IME,Manassas Mall,May,1
+2027,classes,IME,Manassas Mall,Aug,1
+2027,classes,IME,Manassas Mall,Sep,2
+2027,classes,IME,Manassas Mall,Oct,2
+2027,classes,IME,Newport News,Apr,2
+2027,classes,IME,Newport News,May,3
+2027,classes,IME,Newport News,Sep,2
+2027,classes,IME,Virginia Beach,Apr,1
+2027,classes,IME,Virginia Beach,May,1
+2027,classes,IME,Virginia Beach,Jun,1
+2027,classes,IME,Woodbridge,Apr,2
+2027,classes,IME,Woodbridge,May,2
+2027,classes,IME,Woodbridge,Jul,3
+2027,classes,IME,Woodbridge,Aug,1
+2027,classes,IME,Woodbridge,Sep,1
+2027,classes,IME,Woodbridge,Oct,1
+2027,cost_of_sale,2-Wheel,Clarksburg,Feb,1223.999759727069
+2027,cost_of_sale,2-Wheel,Clarksburg,Nov,1684.4033390739482
+2027,cost_of_sale,2-Wheel,Clarksburg,Dec,611.9998798635345
+2027,cost_of_sale,2-Wheel,Clarksburg,Mar,3757.893999162054
+2027,cost_of_sale,2-Wheel,Clarksburg,Apr,3059.999399317672
+2027,cost_of_sale,2-Wheel,Clarksburg,May,5169.623558574225
+2027,cost_of_sale,2-Wheel,Clarksburg,Jun,4567.16328256369
+2027,cost_of_sale,2-Wheel,Clarksburg,Jul,4707.69138356565
+2027,cost_of_sale,2-Wheel,Clarksburg,Aug,2886.7918861487474
+2027,cost_of_sale,2-Wheel,Clarksburg,Sep,2283.581641281845
+2027,cost_of_sale,2-Wheel,Clarksburg,Oct,2283.581641281845
+2027,cost_of_sale,2-Wheel,Colonial Heights,Nov,1935.8404328621598
+2027,cost_of_sale,2-Wheel,Colonial Heights,Dec,1052.0871917729128
+2027,cost_of_sale,2-Wheel,Colonial Heights,Mar,4990.141009370878
+2027,cost_of_sale,2-Wheel,Colonial Heights,Apr,4471.822176389059
+2027,cost_of_sale,2-Wheel,Colonial Heights,May,5807.52129858648
+2027,cost_of_sale,2-Wheel,Colonial Heights,Jun,4120.277561936598
+2027,cost_of_sale,2-Wheel,Colonial Heights,Jul,4990.141009370878
+2027,cost_of_sale,2-Wheel,Colonial Heights,Aug,2060.138780968299
+2027,cost_of_sale,2-Wheel,Colonial Heights,Sep,6492.27039572699
+2027,cost_of_sale,2-Wheel,Colonial Heights,Oct,2060.138780968299
+2027,cost_of_sale,2-Wheel,Fairfax GMU,Nov,1192.9722467661638
+2027,cost_of_sale,2-Wheel,Fairfax GMU,Mar,7157.833480596983
+2027,cost_of_sale,2-Wheel,Fairfax GMU,Apr,4771.888987064655
+2027,cost_of_sale,2-Wheel,Fairfax GMU,May,4771.888987064655
+2027,cost_of_sale,2-Wheel,Fairfax GMU,Jun,2385.9444935323277
+2027,cost_of_sale,2-Wheel,Fairfax GMU,Jul,8350.805727363148
+2027,cost_of_sale,2-Wheel,Fairfax GMU,Aug,2385.9444935323277
+2027,cost_of_sale,2-Wheel,Fairfax GMU,Sep,4771.888987064655
+2027,cost_of_sale,2-Wheel,Fairfax GMU,Oct,3578.9167402984913
+2027,cost_of_sale,2-Wheel,Manassas GMU,Nov,1830.40302764943
+2027,cost_of_sale,2-Wheel,Manassas GMU,Mar,2440.53737019924
+2027,cost_of_sale,2-Wheel,Manassas GMU,Apr,3660.80605529886
+2027,cost_of_sale,2-Wheel,Manassas GMU,May,4881.07474039848
+2027,cost_of_sale,2-Wheel,Manassas GMU,Jun,3660.80605529886
+2027,cost_of_sale,2-Wheel,Manassas GMU,Jul,2440.53737019924
+2027,cost_of_sale,2-Wheel,Manassas GMU,Aug,2440.53737019924
+2027,cost_of_sale,2-Wheel,Manassas GMU,Sep,1830.40302764943
+2027,cost_of_sale,2-Wheel,Manassas GMU,Oct,1220.26868509962
+2027,cost_of_sale,2-Wheel,Manassas Mall,Jan,883.042438120595
+2027,cost_of_sale,2-Wheel,Manassas Mall,Feb,4415.212190602975
+2027,cost_of_sale,2-Wheel,Manassas Mall,Nov,2571.9682663706653
+2027,cost_of_sale,2-Wheel,Manassas Mall,Dec,3450.0262698665106
+2027,cost_of_sale,2-Wheel,Manassas Mall,Mar,6332.060409937925
+2027,cost_of_sale,2-Wheel,Manassas Mall,Apr,7297.096474912849
+2027,cost_of_sale,2-Wheel,Manassas Mall,May,6634.665903589444
+2027,cost_of_sale,2-Wheel,Manassas Mall,Jun,7545.835686890131
+2027,cost_of_sale,2-Wheel,Manassas Mall,Jul,8436.788735536384
+2027,cost_of_sale,2-Wheel,Manassas Mall,Aug,5490.419304376756
+2027,cost_of_sale,2-Wheel,Manassas Mall,Sep,4021.566766380541
+2027,cost_of_sale,2-Wheel,Manassas Mall,Oct,7553.519837284112
+2027,cost_of_sale,2-Wheel,Newport News,Jan,611.90515425322
+2027,cost_of_sale,2-Wheel,Newport News,Feb,3671.4309255193198
+2027,cost_of_sale,2-Wheel,Newport News,Nov,1919.4911083779948
+2027,cost_of_sale,2-Wheel,Newport News,Dec,1835.7154627596599
+2027,cost_of_sale,2-Wheel,Newport News,Mar,4895.24123402576
+2027,cost_of_sale,2-Wheel,Newport News,Apr,4679.462057965092
+2027,cost_of_sale,2-Wheel,Newport News,May,8914.503906536334
+2027,cost_of_sale,2-Wheel,Newport News,Jun,4895.24123402576
+2027,cost_of_sale,2-Wheel,Newport News,Jul,4992.075782122052
+2027,cost_of_sale,2-Wheel,Newport News,Aug,4895.24123402576
+2027,cost_of_sale,2-Wheel,Newport News,Sep,5313.484916587136
+2027,cost_of_sale,2-Wheel,Newport News,Oct,5604.997804778948
+2027,cost_of_sale,2-Wheel,Stafford,Jan,1048.2799635691306
+2027,cost_of_sale,2-Wheel,Stafford,Feb,1048.2799635691306
+2027,cost_of_sale,2-Wheel,Stafford,Mar,3564.3560202370045
+2027,cost_of_sale,2-Wheel,Stafford,Apr,3261.592188402201
+2027,cost_of_sale,2-Wheel,Stafford,May,2201.640115948318
+2027,cost_of_sale,2-Wheel,Stafford,Jun,3261.592188402201
+2027,cost_of_sale,2-Wheel,Stafford,Jul,4316.7377745087315
+2027,cost_of_sale,2-Wheel,Stafford,Aug,2486.81632661916
+2027,cost_of_sale,2-Wheel,Stafford,Sep,3261.592188402201
+2027,cost_of_sale,2-Wheel,Virginia Beach,Jan,597.1662671953773
+2027,cost_of_sale,2-Wheel,Virginia Beach,Feb,3666.8104126031935
+2027,cost_of_sale,2-Wheel,Virginia Beach,Nov,1643.5768821891118
+2027,cost_of_sale,2-Wheel,Virginia Beach,Dec,1261.6188743564308
+2027,cost_of_sale,2-Wheel,Virginia Beach,Mar,4863.797651365064
+2027,cost_of_sale,2-Wheel,Virginia Beach,Apr,4098.199872909452
+2027,cost_of_sale,2-Wheel,Virginia Beach,May,5039.37778223947
+2027,cost_of_sale,2-Wheel,Virginia Beach,Jun,3832.0829980452017
+2027,cost_of_sale,2-Wheel,Virginia Beach,Jul,4863.797651365064
+2027,cost_of_sale,2-Wheel,Virginia Beach,Aug,2132.7366685549187
+2027,cost_of_sale,2-Wheel,Virginia Beach,Sep,2467.629203286683
+2027,cost_of_sale,2-Wheel,Virginia Beach,Oct,1866.1445849855538
+2027,cost_of_sale,2-Wheel,Woodbridge,Nov,928.6633232058508
+2027,cost_of_sale,2-Wheel,Woodbridge,Mar,6594.265551129836
+2027,cost_of_sale,2-Wheel,Woodbridge,Apr,8174.461587500603
+2027,cost_of_sale,2-Wheel,Woodbridge,May,10077.552234597462
+2027,cost_of_sale,2-Wheel,Woodbridge,Jun,6054.93292232534
+2027,cost_of_sale,2-Wheel,Woodbridge,Jul,8911.86108975585
+2027,cost_of_sale,2-Wheel,Woodbridge,Aug,6746.343424186001
+2027,cost_of_sale,2-Wheel,Woodbridge,Sep,5016.57357873257
+2027,cost_of_sale,2-Wheel,Woodbridge,Oct,6250.618521577842
+2027,cost_of_sale,3-Wheel,Clarksburg,Nov,763.5961803801898
+2027,cost_of_sale,3-Wheel,Clarksburg,Mar,526.1051598826875
+2027,cost_of_sale,3-Wheel,Clarksburg,May,1562.3751199246547
+2027,cost_of_sale,3-Wheel,Clarksburg,Jun,1552.8355160716546
+2027,cost_of_sale,3-Wheel,Clarksburg,Jul,800.3075352061605
+2027,cost_of_sale,3-Wheel,Clarksburg,Aug,785.2073930324593
+2027,cost_of_sale,3-Wheel,Clarksburg,Sep,776.4177580358273
+2027,cost_of_sale,3-Wheel,Clarksburg,Oct,776.4177580358273
+2027,cost_of_sale,3-Wheel,Colonial Heights,Dec,883.7532410892469
+2027,cost_of_sale,3-Wheel,Colonial Heights,Mar,817.3802892156015
+2027,cost_of_sale,3-Wheel,Colonial Heights,Apr,915.6002047321026
+2027,cost_of_sale,3-Wheel,Colonial Heights,Jun,1687.2437366498805
+2027,cost_of_sale,3-Wheel,Colonial Heights,Jul,817.3802892156015
+2027,cost_of_sale,3-Wheel,Colonial Heights,Aug,843.6218683249402
+2027,cost_of_sale,3-Wheel,Colonial Heights,Sep,1063.4276353634023
+2027,cost_of_sale,3-Wheel,Colonial Heights,Oct,843.6218683249402
+2027,cost_of_sale,3-Wheel,Manassas Mall,Nov,1041.0347744833643
+2027,cost_of_sale,3-Wheel,Manassas Mall,Mar,732.2790950268349
+2027,cost_of_sale,3-Wheel,Manassas Mall,May,895.1533361985757
+2027,cost_of_sale,3-Wheel,Manassas Mall,Jun,763.5667064115013
+2027,cost_of_sale,3-Wheel,Manassas Mall,Jul,758.8645952598863
+2027,cost_of_sale,3-Wheel,Manassas Mall,Aug,888.9250302324272
+2027,cost_of_sale,3-Wheel,Manassas Mall,Sep,1085.1846829915746
+2027,cost_of_sale,3-Wheel,Manassas Mall,Oct,629.4599864403427
+2027,cost_of_sale,3-Wheel,Newport News,Nov,528.1295086348849
+2027,cost_of_sale,3-Wheel,Newport News,Apr,643.7544791330232
+2027,cost_of_sale,3-Wheel,Newport News,May,613.1849930606286
+2027,cost_of_sale,3-Wheel,Newport News,Jul,515.0706061569269
+2027,cost_of_sale,3-Wheel,Newport News,Sep,626.5518201794938
+2027,cost_of_sale,3-Wheel,Newport News,Oct,514.0537377532505
+2027,cost_of_sale,3-Wheel,Stafford,Dec,1048.2799635691306
+2027,cost_of_sale,3-Wheel,Stafford,Mar,628.7638340395175
+2027,cost_of_sale,3-Wheel,Stafford,Apr,931.527665874321
+2027,cost_of_sale,3-Wheel,Stafford,May,943.1997747590734
+2027,cost_of_sale,3-Wheel,Stafford,Jun,931.527665874321
+2027,cost_of_sale,3-Wheel,Stafford,Jul,924.6620433369218
+2027,cost_of_sale,3-Wheel,Stafford,Aug,658.0235640882314
+2027,cost_of_sale,3-Wheel,Stafford,Sep,931.527665874321
+2027,cost_of_sale,3-Wheel,Virginia Beach,Feb,513.3534577644472
+2027,cost_of_sale,3-Wheel,Virginia Beach,Nov,745.0881865923973
+2027,cost_of_sale,3-Wheel,Virginia Beach,Dec,529.8799272297009
+2027,cost_of_sale,3-Wheel,Virginia Beach,Mar,510.6987533933317
+2027,cost_of_sale,3-Wheel,Virginia Beach,May,856.69422298071
+2027,cost_of_sale,3-Wheel,Virginia Beach,Jun,868.6054795569123
+2027,cost_of_sale,3-Wheel,Virginia Beach,Jul,510.6987533933317
+2027,cost_of_sale,3-Wheel,Virginia Beach,Aug,1450.260934617345
+2027,cost_of_sale,3-Wheel,Virginia Beach,Sep,518.2021326902034
+2027,cost_of_sale,3-Wheel,Virginia Beach,Oct,522.5204837959551
+2027,cost_of_sale,3-Wheel,Woodbridge,Mar,549.5221292608196
+2027,cost_of_sale,3-Wheel,Woodbridge,Apr,945.3458978742194
+2027,cost_of_sale,3-Wheel,Woodbridge,May,906.4464972918353
+2027,cost_of_sale,3-Wheel,Woodbridge,Jun,816.9353942819904
+2027,cost_of_sale,3-Wheel,Woodbridge,Jul,1030.623391332309
+2027,cost_of_sale,3-Wheel,Woodbridge,Aug,910.2209381838255
+2027,cost_of_sale,3-Wheel,Woodbridge,Oct,625.0618521577842
+2027,cost_of_sale,ARC,All,Dec,390
+2027,cost_of_sale,ARC,All,Apr,390
+2027,cost_of_sale,BRC2,Colonial Heights,Apr,420.09891746531764
+2027,cost_of_sale,BRC2,Manassas Mall,Nov,710.3531402357075
+2027,cost_of_sale,BRC2,Manassas Mall,Apr,575.82530006115
+2027,cost_of_sale,BRC2,Manassas Mall,May,1221.6210235180563
+2027,cost_of_sale,BRC2,Manassas Mall,Jun,521.0219879043185
+2027,cost_of_sale,BRC2,Manassas Mall,Jul,517.8134885302753
+2027,cost_of_sale,BRC2,Manassas Mall,Aug,606.5606088644797
+2027,cost_of_sale,BRC2,Manassas Mall,Oct,467.5988470699689
+2027,cost_of_sale,BRC2,Woodbridge,Mar,1214.1822284620018
+2027,cost_of_sale,BRC2,Woodbridge,Jun,557.4382690394757
+2027,cost_of_sale,BRC2,Woodbridge,Aug,621.0919342901399
+2027,cost_of_sale,BRC2,Woodbridge,Sep,465.82468945373876
+2027,cost_of_sale,BRC2,Woodbridge,Oct,464.3316616029254
+2027,cost_of_sale,IME,Colonial Heights,Sep,187.66370035824744
+2027,cost_of_sale,IME,Manassas Mall,Nov,91.85600951323804
+2027,cost_of_sale,IME,Manassas Mall,Dec,82.1434826158693
+2027,cost_of_sale,IME,Manassas Mall,Apr,74.4601681113556
+2027,cost_of_sale,IME,Manassas Mall,May,78.98411789987433
+2027,cost_of_sale,IME,Manassas Mall,Aug,78.43456149109652
+2027,cost_of_sale,IME,Manassas Mall,Sep,191.50317935145435
+2027,cost_of_sale,IME,Manassas Mall,Oct,179.84571041152648
+2027,cost_of_sale,IME,Newport News,Apr,183.92985118086378
+2027,cost_of_sale,IME,Newport News,May,262.7935684545551
+2027,cost_of_sale,IME,Newport News,Sep,179.01480576556966
+2027,cost_of_sale,IME,Virginia Beach,Apr,81.96399745818903
+2027,cost_of_sale,IME,Virginia Beach,May,75.59066673359206
+2027,cost_of_sale,IME,Virginia Beach,Jun,76.64165996090404
+2027,cost_of_sale,IME,Woodbridge,Apr,166.8257466836858
+2027,cost_of_sale,IME,Woodbridge,May,159.9611465809121
+2027,cost_of_sale,IME,Woodbridge,Jul,272.8120741761995
+2027,cost_of_sale,IME,Woodbridge,Aug,80.3136121926905
+2027,cost_of_sale,IME,Woodbridge,Sep,89.5816710487959
+2027,cost_of_sale,IME,Woodbridge,Oct,89.2945503082549
+2027,gross_profit,2-Wheel,Clarksburg,Feb,4318.153196571131
+2027,gross_profit,2-Wheel,Clarksburg,Nov,6813.564527249959
+2027,gross_profit,2-Wheel,Clarksburg,Dec,2343.8150301621727
+2027,gross_profit,2-Wheel,Clarksburg,Mar,13238.04173348576
+2027,gross_profit,2-Wheel,Clarksburg,Apr,12827.505742070502
+2027,gross_profit,2-Wheel,Clarksburg,May,21802.18749541035
+2027,gross_profit,2-Wheel,Clarksburg,Jun,15754.064223863044
+2027,gross_profit,2-Wheel,Clarksburg,Jul,20416.73535165286
+2027,gross_profit,2-Wheel,Clarksburg,Aug,10044.89834521372
+2027,gross_profit,2-Wheel,Clarksburg,Sep,8800.724271314557
+2027,gross_profit,2-Wheel,Clarksburg,Oct,10278.63172632741
+2027,gross_profit,2-Wheel,Colonial Heights,Nov,6931.604297214961
+2027,gross_profit,2-Wheel,Colonial Heights,Dec,795.297126993154
+2027,gross_profit,2-Wheel,Colonial Heights,Mar,16070.040224562284
+2027,gross_profit,2-Wheel,Colonial Heights,Apr,12154.636692505544
+2027,gross_profit,2-Wheel,Colonial Heights,May,21903.243482904523
+2027,gross_profit,2-Wheel,Colonial Heights,Jun,10289.320124438722
+2027,gross_profit,2-Wheel,Colonial Heights,Jul,14961.609633302642
+2027,gross_profit,2-Wheel,Colonial Heights,Aug,6807.305949108822
+2027,gross_profit,2-Wheel,Colonial Heights,Sep,13090.00338319332
+2027,gross_profit,2-Wheel,Colonial Heights,Oct,5698.8753578491815
+2027,gross_profit,2-Wheel,Fairfax GMU,Nov,1762.842663259543
+2027,gross_profit,2-Wheel,Fairfax GMU,Mar,17227.6395271151
+2027,gross_profit,2-Wheel,Fairfax GMU,Apr,11115.616154323518
+2027,gross_profit,2-Wheel,Fairfax GMU,May,11115.616154323518
+2027,gross_profit,2-Wheel,Fairfax GMU,Jun,5373.0696452851535
+2027,gross_profit,2-Wheel,Fairfax GMU,Jul,19359.959054127852
+2027,gross_profit,2-Wheel,Fairfax GMU,Aug,5373.0696452851535
+2027,gross_profit,2-Wheel,Fairfax GMU,Sep,10007.185563063878
+2027,gross_profit,2-Wheel,Fairfax GMU,Oct,7505.38917229791
+2027,gross_profit,2-Wheel,Manassas GMU,Nov,6667.564838674476
+2027,gross_profit,2-Wheel,Manassas GMU,Mar,7904.814814890735
+2027,gross_profit,2-Wheel,Manassas GMU,Apr,13335.129677348952
+2027,gross_profit,2-Wheel,Manassas GMU,May,16918.06022104111
+2027,gross_profit,2-Wheel,Manassas GMU,Jun,11857.222222336102
+2027,gross_profit,2-Wheel,Manassas GMU,Jul,9382.722269903588
+2027,gross_profit,2-Wheel,Manassas GMU,Aug,6796.384223631096
+2027,gross_profit,2-Wheel,Manassas GMU,Sep,6667.564838674476
+2027,gross_profit,2-Wheel,Manassas GMU,Oct,2474.499952432514
+2027,gross_profit,2-Wheel,Manassas Mall,Jan,2811.726199411539
+2027,gross_profit,2-Wheel,Manassas Mall,Feb,16275.492179576973
+2027,gross_profit,2-Wheel,Manassas Mall,Nov,5925.999599953241
+2027,gross_profit,2-Wheel,Manassas Mall,Dec,5047.941596457396
+2027,gross_profit,2-Wheel,Manassas Mall,Mar,22487.134962812714
+2027,gross_profit,2-Wheel,Manassas Mall,Apr,21152.622034084583
+2027,gross_profit,2-Wheel,Manassas Mall,May,18859.23769538228
+2027,gross_profit,2-Wheel,Manassas Mall,Jun,23490.22086837979
+2027,gross_profit,2-Wheel,Manassas Mall,Jul,24816.12900225282
+2027,gross_profit,2-Wheel,Manassas Mall,Aug,14830.808202049979
+2027,gross_profit,2-Wheel,Manassas Mall,Sep,8540.646601228713
+2027,gross_profit,2-Wheel,Manassas Mall,Oct,15723.52257916833
+2027,gross_profit,2-Wheel,Newport News,Jan,1604.9560282660602
+2027,gross_profit,2-Wheel,Newport News,Feb,9999.213033349575
+2027,gross_profit,2-Wheel,Newport News,Nov,6208.999894192699
+2027,gross_profit,2-Wheel,Newport News,Dec,5553.821812304607
+2027,gross_profit,2-Wheel,Newport News,Mar,14687.03254489455
+2027,gross_profit,2-Wheel,Newport News,Apr,11946.996810929511
+2027,gross_profit,2-Wheel,Newport News,May,23599.46010374644
+2027,gross_profit,2-Wheel,Newport News,Jun,18012.32431867347
+2027,gross_profit,2-Wheel,Newport News,Jul,16807.059179317534
+2027,gross_profit,2-Wheel,Newport News,Aug,17642.84745492026
+2027,gross_profit,2-Wheel,Newport News,Sep,15007.7425898396
+2027,gross_profit,2-Wheel,Newport News,Oct,19519.42893043956
+2027,gross_profit,2-Wheel,Stafford,Jan,3015.965537716216
+2027,gross_profit,2-Wheel,Stafford,Feb,2277.0118102097895
+2027,gross_profit,2-Wheel,Stafford,Mar,7889.426756112609
+2027,gross_profit,2-Wheel,Stafford,Apr,8192.190587947412
+2027,gross_profit,2-Wheel,Stafford,May,5926.8508866223765
+2027,gross_profit,2-Wheel,Stafford,Jun,8192.190587947412
+2027,gross_profit,2-Wheel,Stafford,Jul,8614.952456853734
+2027,gross_profit,2-Wheel,Stafford,Aug,3424.813493432254
+2027,gross_profit,2-Wheel,Stafford,Sep,4497.42195041528
+2027,gross_profit,2-Wheel,Virginia Beach,Jan,2358.6486428303297
+2027,gross_profit,2-Wheel,Virginia Beach,Feb,13329.125320044619
+2027,gross_profit,2-Wheel,Virginia Beach,Nov,6484.9141203815825
+2027,gross_profit,2-Wheel,Virginia Beach,Dec,4650.010945694983
+2027,gross_profit,2-Wheel,Virginia Beach,Mar,19152.198492593805
+2027,gross_profit,2-Wheel,Virginia Beach,Apr,13267.212723491575
+2027,gross_profit,2-Wheel,Virginia Beach,May,17868.187770459757
+2027,gross_profit,2-Wheel,Virginia Beach,Jun,12055.422143342972
+2027,gross_profit,2-Wheel,Virginia Beach,Jul,18413.244765087376
+2027,gross_profit,2-Wheel,Virginia Beach,Aug,9321.046107794695
+2027,gross_profit,2-Wheel,Virginia Beach,Sep,10094.584164322572
+2027,gross_profit,2-Wheel,Virginia Beach,Oct,6631.823281338353
+2027,gross_profit,2-Wheel,Woodbridge,Nov,2766.105314326283
+2027,gross_profit,2-Wheel,Woodbridge,Mar,19269.114911595098
+2027,gross_profit,2-Wheel,Woodbridge,Apr,22122.641240262896
+2027,gross_profit,2-Wheel,Woodbridge,May,26870.13414072388
+2027,gross_profit,2-Wheel,Woodbridge,Jun,18700.016949139954
+2027,gross_profit,2-Wheel,Woodbridge,Jul,19537.85741924158
+2027,gross_profit,2-Wheel,Woodbridge,Aug,14313.837809747161
+2027,gross_profit,2-Wheel,Woodbridge,Sep,9393.02410764275
+2027,gross_profit,2-Wheel,Woodbridge,Oct,12592.701529836038
+2027,gross_profit,3-Wheel,Clarksburg,Nov,1677.9667335270947
+2027,gross_profit,3-Wheel,Clarksburg,Mar,1566.6630520378421
+2027,gross_profit,3-Wheel,Clarksburg,May,3669.5454098766695
+2027,gross_profit,3-Wheel,Clarksburg,Jun,2981.49560975616
+2027,gross_profit,3-Wheel,Clarksburg,Jul,1990.050080687879
+2027,gross_profit,3-Wheel,Clarksburg,Aug,2005.1502228615802
+2027,gross_profit,3-Wheel,Clarksburg,Sep,2013.9398578582122
+2027,gross_profit,3-Wheel,Clarksburg,Oct,1665.145155871457
+2027,gross_profit,3-Wheel,Colonial Heights,Dec,860.2202688445278
+2027,gross_profit,3-Wheel,Colonial Heights,Mar,1972.9773266784382
+2027,gross_profit,3-Wheel,Colonial Heights,Apr,3967.525623082466
+2027,gross_profit,3-Wheel,Colonial Heights,Jun,3893.4714951381984
+2027,gross_profit,3-Wheel,Colonial Heights,Jul,3019.361432638703
+2027,gross_profit,3-Wheel,Colonial Heights,Aug,2993.119853529364
+2027,gross_profit,3-Wheel,Colonial Heights,Sep,1726.9299805306373
+2027,gross_profit,3-Wheel,Colonial Heights,Oct,2295.5304495558544
+2027,gross_profit,3-Wheel,Manassas Mall,Nov,2098.1175433974304
+2027,gross_profit,3-Wheel,Manassas Mall,Mar,2755.6679248407145
+2027,gross_profit,3-Wheel,Manassas Mall,May,2592.7936836689737
+2027,gross_profit,3-Wheel,Manassas Mall,Jun,3421.969717429558
+2027,gross_profit,3-Wheel,Manassas Mall,Jul,3426.671828581173
+2027,gross_profit,3-Wheel,Manassas Mall,Aug,2947.816691621877
+2027,gross_profit,3-Wheel,Manassas Mall,Sep,2402.762336875975
+2027,gross_profit,3-Wheel,Manassas Mall,Oct,765.718821506677
+2027,gross_profit,3-Wheel,Newport News,Nov,867.0492993121348
+2027,gross_profit,3-Wheel,Newport News,Apr,751.4243288139966
+2027,gross_profit,3-Wheel,Newport News,May,781.9938148863912
+2027,gross_profit,3-Wheel,Newport News,Jul,880.1082017900928
+2027,gross_profit,3-Wheel,Newport News,Sep,768.626987767526
+2027,gross_profit,3-Wheel,Newport News,Oct,881.1250701937693
+2027,gross_profit,3-Wheel,Stafford,Dec,1044.488248351399
+2027,gross_profit,3-Wheel,Stafford,Mar,417.6202719207473
+2027,gross_profit,3-Wheel,Stafford,Apr,2207.6246520064738
+2027,gross_profit,3-Wheel,Stafford,May,1498.3631391482108
+2027,gross_profit,3-Wheel,Stafford,Jun,1858.8299500197186
+2027,gross_profit,3-Wheel,Stafford,Jul,2214.490274543873
+2027,gross_profit,3-Wheel,Stafford,Aug,1085.9499458455434
+2027,gross_profit,3-Wheel,Stafford,Sep,2207.6246520064738
+2027,gross_profit,3-Wheel,Virginia Beach,Feb,1230.6200521693277
+2027,gross_profit,3-Wheel,Virginia Beach,Nov,2045.2694293016423
+2027,gross_profit,3-Wheel,Virginia Beach,Dec,516.5041787305639
+2027,gross_profit,3-Wheel,Virginia Beach,Mar,884.4800545536881
+2027,gross_profit,3-Wheel,Virginia Beach,May,1933.6633929133295
+2027,gross_profit,3-Wheel,Virginia Beach,Jun,1921.7521363371272
+2027,gross_profit,3-Wheel,Virginia Beach,Jul,1582.069458527198
+2027,gross_profit,3-Wheel,Virginia Beach,Aug,3084.0701912104696
+2027,gross_profit,3-Wheel,Virginia Beach,Sep,876.9766752568164
+2027,gross_profit,3-Wheel,Virginia Beach,Oct,1570.2477281245747
+2027,gross_profit,3-Wheel,Woodbridge,Mar,845.6566786862002
+2027,gross_profit,3-Wheel,Woodbridge,Apr,2542.60112199333
+2027,gross_profit,3-Wheel,Woodbridge,May,2232.7058205889593
+2027,gross_profit,3-Wheel,Woodbridge,Jun,2322.2169235988044
+2027,gross_profit,3-Wheel,Woodbridge,Jul,1759.7342245617306
+2027,gross_profit,3-Wheel,Woodbridge,Aug,1531.3419757234587
+2027,gross_profit,3-Wheel,Woodbridge,Oct,770.1169557892356
+2027,gross_profit,ARC,All,Dec,406
+2027,gross_profit,ARC,All,Apr,804
+2027,gross_profit,BRC2,Colonial Heights,Apr,1073.9010825346822
+2027,gross_profit,BRC2,Manassas Mall,Nov,2028.6468597642925
+2027,gross_profit,BRC2,Manassas Mall,Apr,1914.1746999388502
+2027,gross_profit,BRC2,Manassas Mall,May,4505.378976481944
+2027,gross_profit,BRC2,Manassas Mall,Jun,1719.9780120956816
+2027,gross_profit,BRC2,Manassas Mall,Jul,2221.186511469725
+2027,gross_profit,BRC2,Manassas Mall,Aug,2132.43939113552
+2027,gross_profit,BRC2,Manassas Mall,Oct,777.4011529300311
+2027,gross_profit,BRC2,Woodbridge,Mar,2271.817771537998
+2027,gross_profit,BRC2,Woodbridge,Jun,1932.5617309605243
+2027,gross_profit,BRC2,Woodbridge,Aug,1619.9080657098602
+2027,gross_profit,BRC2,Woodbridge,Sep,281.17531054626124
+2027,gross_profit,BRC2,Woodbridge,Oct,531.6683383970746
+2027,gross_profit,IME,Colonial Heights,Sep,208.33629964175256
+2027,gross_profit,IME,Manassas Mall,Nov,106.14399048676196
+2027,gross_profit,IME,Manassas Mall,Dec,115.8565173841307
+2027,gross_profit,IME,Manassas Mall,Apr,123.5398318886444
+2027,gross_profit,IME,Manassas Mall,May,218.01588210012568
+2027,gross_profit,IME,Manassas Mall,Aug,218.56543850890347
+2027,gross_profit,IME,Manassas Mall,Sep,204.49682064854565
+2027,gross_profit,IME,Manassas Mall,Oct,414.1542895884735
+2027,gross_profit,IME,Newport News,Apr,212.07014881913622
+2027,gross_profit,IME,Newport News,May,34.2064315454449
+2027,gross_profit,IME,Newport News,Sep,216.98519423443034
+2027,gross_profit,IME,Virginia Beach,Apr,17.036002541810973
+2027,gross_profit,IME,Virginia Beach,May,221.40933326640794
+2027,gross_profit,IME,Virginia Beach,Jun,319.358340039096
+2027,gross_profit,IME,Woodbridge,Apr,427.1742533163142
+2027,gross_profit,IME,Woodbridge,May,533.0388534190879
+2027,gross_profit,IME,Woodbridge,Jul,1608.1879258238005
+2027,gross_profit,IME,Woodbridge,Aug,117.6863878073095
+2027,gross_profit,IME,Woodbridge,Sep,108.4183289512041
+2027,gross_profit,IME,Woodbridge,Oct,306.7054496917451
+2027,rent,All,Clarksburg,Feb,605.2713172042288
+2027,rent,All,Clarksburg,Nov,1210.5426344084576
+2027,rent,All,Clarksburg,Dec,302.6356586021144
+2027,rent,All,Clarksburg,Mar,2118.449610214801
+2027,rent,All,Clarksburg,Apr,1513.178293010572
+2027,rent,All,Clarksburg,May,3328.9922446232586
+2027,rent,All,Clarksburg,Jun,3026.356586021144
+2027,rent,All,Clarksburg,Jul,2723.7209274190295
+2027,rent,All,Clarksburg,Aug,1815.8139516126864
+2027,rent,All,Clarksburg,Sep,1513.178293010572
+2027,rent,All,Clarksburg,Oct,1513.178293010572
+2027,rent,All,Colonial Heights,Nov,683.768832625118
+2027,rent,All,Colonial Heights,Dec,683.768832625118
+2027,rent,All,Colonial Heights,Mar,2051.306497875354
+2027,rent,All,Colonial Heights,Apr,2051.306497875354
+2027,rent,All,Colonial Heights,May,2051.306497875354
+2027,rent,All,Colonial Heights,Jun,2051.306497875354
+2027,rent,All,Colonial Heights,Jul,2051.306497875354
+2027,rent,All,Colonial Heights,Aug,1025.653248937677
+2027,rent,All,Colonial Heights,Sep,2735.075330500472
+2027,rent,All,Colonial Heights,Oct,1025.653248937677
+2027,rent,All,Fairfax GMU,Nov,289.4259608995209
+2027,rent,All,Fairfax GMU,Mar,1736.5557653971255
+2027,rent,All,Fairfax GMU,Apr,1157.7038435980835
+2027,rent,All,Fairfax GMU,May,1157.7038435980835
+2027,rent,All,Fairfax GMU,Jun,578.8519217990417
+2027,rent,All,Fairfax GMU,Jul,2025.9817262966465
+2027,rent,All,Fairfax GMU,Aug,578.8519217990417
+2027,rent,All,Fairfax GMU,Sep,1157.7038435980835
+2027,rent,All,Fairfax GMU,Oct,868.2778826985627
+2027,rent,All,Manassas GMU,Nov,694.62230615885
+2027,rent,All,Manassas GMU,Mar,926.1630748784669
+2027,rent,All,Manassas GMU,Apr,1389.2446123177
+2027,rent,All,Manassas GMU,May,1852.3261497569338
+2027,rent,All,Manassas GMU,Jun,1389.2446123177
+2027,rent,All,Manassas GMU,Jul,926.1630748784669
+2027,rent,All,Manassas GMU,Aug,926.1630748784669
+2027,rent,All,Manassas GMU,Sep,694.62230615885
+2027,rent,All,Manassas GMU,Oct,463.08153743923344
+2027,rent,All,Manassas Mall,Jan,265.30713082456083
+2027,rent,All,Manassas Mall,Feb,1326.5356541228043
+2027,rent,All,Manassas Mall,Nov,1326.5356541228043
+2027,rent,All,Manassas Mall,Dec,1061.2285232982433
+2027,rent,All,Manassas Mall,Mar,2122.4570465964866
+2027,rent,All,Manassas Mall,Apr,2387.7641774210474
+2027,rent,All,Manassas Mall,May,2653.0713082456086
+2027,rent,All,Manassas Mall,Jun,2653.0713082456086
+2027,rent,All,Manassas Mall,Jul,2918.3784390701694
+2027,rent,All,Manassas Mall,Aug,2122.4570465964866
+2027,rent,All,Manassas Mall,Sep,1591.8427849473653
+2027,rent,All,Manassas Mall,Oct,2653.0713082456086
+2027,rent,All,Newport News,Jan,295.71782961472786
+2027,rent,All,Newport News,Feb,1774.306977688367
+2027,rent,All,Newport News,Nov,1182.8713184589114
+2027,rent,All,Newport News,Dec,887.1534888441835
+2027,rent,All,Newport News,Mar,2365.742636917823
+2027,rent,All,Newport News,Apr,2661.460466532551
+2027,rent,All,Newport News,May,4731.485273835646
+2027,rent,All,Newport News,Jun,2365.742636917823
+2027,rent,All,Newport News,Jul,2661.460466532551
+2027,rent,All,Newport News,Aug,2365.742636917823
+2027,rent,All,Newport News,Sep,2957.178296147278
+2027,rent,All,Newport News,Oct,2957.178296147278
+2027,rent,All,Stafford,Jan,273.34674084954753
+2027,rent,All,Stafford,Feb,273.34674084954753
+2027,rent,All,Stafford,Dec,273.34674084954753
+2027,rent,All,Stafford,Mar,1093.3869633981901
+2027,rent,All,Stafford,Apr,1093.3869633981901
+2027,rent,All,Stafford,May,820.0402225486425
+2027,rent,All,Stafford,Jun,1093.3869633981901
+2027,rent,All,Stafford,Jul,1366.7337042477375
+2027,rent,All,Stafford,Aug,820.0402225486425
+2027,rent,All,Stafford,Sep,1093.3869633981901
+2027,rent,All,Virginia Beach,Jan,253.18824469922473
+2027,rent,All,Virginia Beach,Feb,1772.317712894573
+2027,rent,All,Virginia Beach,Nov,1012.7529787968989
+2027,rent,All,Virginia Beach,Dec,759.5647340976741
+2027,rent,All,Virginia Beach,Mar,2278.6942022930225
+2027,rent,All,Virginia Beach,Apr,1772.317712894573
+2027,rent,All,Virginia Beach,May,2531.8824469922474
+2027,rent,All,Virginia Beach,Jun,2025.5059575937978
+2027,rent,All,Virginia Beach,Jul,2278.6942022930225
+2027,rent,All,Virginia Beach,Aug,1519.1294681953482
+2027,rent,All,Virginia Beach,Sep,1265.9412234961237
+2027,rent,All,Virginia Beach,Oct,1012.7529787968989
+2027,rent,All,Woodbridge,Nov,454.6725399266122
+2027,rent,All,Woodbridge,Mar,4092.0528593395097
+2027,rent,All,Woodbridge,Apr,4546.725399266122
+2027,rent,All,Woodbridge,May,5456.070479119347
+2027,rent,All,Woodbridge,Jun,3637.3803194128977
+2027,rent,All,Woodbridge,Jul,5001.397939192735
+2027,rent,All,Woodbridge,Aug,4092.0528593395097
+2027,rent,All,Woodbridge,Sep,2728.0352395596733
+2027,rent,All,Woodbridge,Oct,3637.3803194128977
+2027,revenue,2-Wheel,Clarksburg,Feb,5542.1529562982005
+2027,revenue,2-Wheel,Clarksburg,Nov,8497.967866323906
+2027,revenue,2-Wheel,Clarksburg,Dec,2955.814910025707
+2027,revenue,2-Wheel,Clarksburg,Mar,16995.935732647813
+2027,revenue,2-Wheel,Clarksburg,Apr,15887.505141388174
+2027,revenue,2-Wheel,Clarksburg,May,26971.811053984577
+2027,revenue,2-Wheel,Clarksburg,Jun,20321.227506426734
+2027,revenue,2-Wheel,Clarksburg,Jul,25124.42673521851
+2027,revenue,2-Wheel,Clarksburg,Aug,12931.690231362467
+2027,revenue,2-Wheel,Clarksburg,Sep,11084.305912596401
+2027,revenue,2-Wheel,Clarksburg,Oct,12562.213367609254
+2027,revenue,2-Wheel,Colonial Heights,Nov,8867.44473007712
+2027,revenue,2-Wheel,Colonial Heights,Dec,1847.3843187660668
+2027,revenue,2-Wheel,Colonial Heights,Mar,21060.181233933163
+2027,revenue,2-Wheel,Colonial Heights,Apr,16626.458868894602
+2027,revenue,2-Wheel,Colonial Heights,May,27710.764781491
+2027,revenue,2-Wheel,Colonial Heights,Jun,14409.59768637532
+2027,revenue,2-Wheel,Colonial Heights,Jul,19951.75064267352
+2027,revenue,2-Wheel,Colonial Heights,Aug,8867.44473007712
+2027,revenue,2-Wheel,Colonial Heights,Sep,19582.27377892031
+2027,revenue,2-Wheel,Colonial Heights,Oct,7759.014138817481
+2027,revenue,2-Wheel,Fairfax GMU,Nov,2955.814910025707
+2027,revenue,2-Wheel,Fairfax GMU,Mar,24385.473007712084
+2027,revenue,2-Wheel,Fairfax GMU,Apr,15887.505141388174
+2027,revenue,2-Wheel,Fairfax GMU,May,15887.505141388174
+2027,revenue,2-Wheel,Fairfax GMU,Jun,7759.014138817481
+2027,revenue,2-Wheel,Fairfax GMU,Jul,27710.764781491
+2027,revenue,2-Wheel,Fairfax GMU,Aug,7759.014138817481
+2027,revenue,2-Wheel,Fairfax GMU,Sep,14779.074550128535
+2027,revenue,2-Wheel,Fairfax GMU,Oct,11084.305912596401
+2027,revenue,2-Wheel,Manassas GMU,Nov,8497.967866323906
+2027,revenue,2-Wheel,Manassas GMU,Mar,10345.352185089974
+2027,revenue,2-Wheel,Manassas GMU,Apr,16995.935732647813
+2027,revenue,2-Wheel,Manassas GMU,May,21799.134961439588
+2027,revenue,2-Wheel,Manassas GMU,Jun,15518.028277634961
+2027,revenue,2-Wheel,Manassas GMU,Jul,11823.259640102828
+2027,revenue,2-Wheel,Manassas GMU,Aug,9236.921593830335
+2027,revenue,2-Wheel,Manassas GMU,Sep,8497.967866323906
+2027,revenue,2-Wheel,Manassas GMU,Oct,3694.7686375321337
+2027,revenue,2-Wheel,Manassas Mall,Jan,3694.7686375321337
+2027,revenue,2-Wheel,Manassas Mall,Feb,20690.70437017995
+2027,revenue,2-Wheel,Manassas Mall,Nov,8497.967866323906
+2027,revenue,2-Wheel,Manassas Mall,Dec,8497.967866323906
+2027,revenue,2-Wheel,Manassas Mall,Mar,28819.19537275064
+2027,revenue,2-Wheel,Manassas Mall,Apr,28449.71850899743
+2027,revenue,2-Wheel,Manassas Mall,May,25493.903598971723
+2027,revenue,2-Wheel,Manassas Mall,Jun,31036.056555269923
+2027,revenue,2-Wheel,Manassas Mall,Jul,33252.917737789205
+2027,revenue,2-Wheel,Manassas Mall,Aug,20321.227506426734
+2027,revenue,2-Wheel,Manassas Mall,Sep,12562.213367609254
+2027,revenue,2-Wheel,Manassas Mall,Oct,23277.04241645244
+2027,revenue,2-Wheel,Newport News,Jan,2216.86118251928
+2027,revenue,2-Wheel,Newport News,Feb,13670.643958868895
+2027,revenue,2-Wheel,Newport News,Nov,8128.491002570694
+2027,revenue,2-Wheel,Newport News,Dec,7389.537275064267
+2027,revenue,2-Wheel,Newport News,Mar,19582.27377892031
+2027,revenue,2-Wheel,Newport News,Apr,16626.458868894602
+2027,revenue,2-Wheel,Newport News,May,32513.964010282776
+2027,revenue,2-Wheel,Newport News,Jun,22907.565552699227
+2027,revenue,2-Wheel,Newport News,Jul,21799.134961439588
+2027,revenue,2-Wheel,Newport News,Aug,22538.088688946016
+2027,revenue,2-Wheel,Newport News,Sep,20321.227506426734
+2027,revenue,2-Wheel,Newport News,Oct,25124.42673521851
+2027,revenue,2-Wheel,Stafford,Jan,4064.245501285347
+2027,revenue,2-Wheel,Stafford,Feb,3325.2917737789203
+2027,revenue,2-Wheel,Stafford,Mar,11453.782776349613
+2027,revenue,2-Wheel,Stafford,Apr,11453.782776349613
+2027,revenue,2-Wheel,Stafford,May,8128.491002570694
+2027,revenue,2-Wheel,Stafford,Jun,11453.782776349613
+2027,revenue,2-Wheel,Stafford,Jul,12931.690231362467
+2027,revenue,2-Wheel,Stafford,Aug,5911.629820051414
+2027,revenue,2-Wheel,Stafford,Sep,7759.014138817481
+2027,revenue,2-Wheel,Virginia Beach,Jan,2955.814910025707
+2027,revenue,2-Wheel,Virginia Beach,Feb,16995.935732647813
+2027,revenue,2-Wheel,Virginia Beach,Nov,8128.491002570694
+2027,revenue,2-Wheel,Virginia Beach,Dec,5911.629820051414
+2027,revenue,2-Wheel,Virginia Beach,Mar,24015.99614395887
+2027,revenue,2-Wheel,Virginia Beach,Apr,17365.412596401027
+2027,revenue,2-Wheel,Virginia Beach,May,22907.565552699227
+2027,revenue,2-Wheel,Virginia Beach,Jun,15887.505141388174
+2027,revenue,2-Wheel,Virginia Beach,Jul,23277.04241645244
+2027,revenue,2-Wheel,Virginia Beach,Aug,11453.782776349613
+2027,revenue,2-Wheel,Virginia Beach,Sep,12562.213367609254
+2027,revenue,2-Wheel,Virginia Beach,Oct,8497.967866323906
+2027,revenue,2-Wheel,Woodbridge,Nov,3694.7686375321337
+2027,revenue,2-Wheel,Woodbridge,Mar,25863.380462724934
+2027,revenue,2-Wheel,Woodbridge,Apr,30297.102827763498
+2027,revenue,2-Wheel,Woodbridge,May,36947.68637532134
+2027,revenue,2-Wheel,Woodbridge,Jun,24754.949871465295
+2027,revenue,2-Wheel,Woodbridge,Jul,28449.71850899743
+2027,revenue,2-Wheel,Woodbridge,Aug,21060.181233933163
+2027,revenue,2-Wheel,Woodbridge,Sep,14409.59768637532
+2027,revenue,2-Wheel,Woodbridge,Oct,18843.32005141388
+2027,revenue,3-Wheel,Clarksburg,Nov,2441.5629139072844
+2027,revenue,3-Wheel,Clarksburg,Mar,2092.7682119205297
+2027,revenue,3-Wheel,Clarksburg,May,5231.920529801324
+2027,revenue,3-Wheel,Clarksburg,Jun,4534.3311258278145
+2027,revenue,3-Wheel,Clarksburg,Jul,2790.3576158940396
+2027,revenue,3-Wheel,Clarksburg,Aug,2790.3576158940396
+2027,revenue,3-Wheel,Clarksburg,Sep,2790.3576158940396
+2027,revenue,3-Wheel,Clarksburg,Oct,2441.5629139072844
+2027,revenue,3-Wheel,Colonial Heights,Dec,1743.9735099337747
+2027,revenue,3-Wheel,Colonial Heights,Mar,2790.3576158940396
+2027,revenue,3-Wheel,Colonial Heights,Apr,4883.125827814569
+2027,revenue,3-Wheel,Colonial Heights,Jun,5580.715231788079
+2027,revenue,3-Wheel,Colonial Heights,Jul,3836.741721854304
+2027,revenue,3-Wheel,Colonial Heights,Aug,3836.741721854304
+2027,revenue,3-Wheel,Colonial Heights,Sep,2790.3576158940396
+2027,revenue,3-Wheel,Colonial Heights,Oct,3139.1523178807947
+2027,revenue,3-Wheel,Manassas Mall,Nov,3139.1523178807947
+2027,revenue,3-Wheel,Manassas Mall,Mar,3487.9470198675494
+2027,revenue,3-Wheel,Manassas Mall,May,3487.9470198675494
+2027,revenue,3-Wheel,Manassas Mall,Jun,4185.536423841059
+2027,revenue,3-Wheel,Manassas Mall,Jul,4185.536423841059
+2027,revenue,3-Wheel,Manassas Mall,Aug,3836.741721854304
+2027,revenue,3-Wheel,Manassas Mall,Sep,3487.9470198675494
+2027,revenue,3-Wheel,Manassas Mall,Oct,1395.1788079470198
+2027,revenue,3-Wheel,Newport News,Nov,1395.1788079470198
+2027,revenue,3-Wheel,Newport News,Apr,1395.1788079470198
+2027,revenue,3-Wheel,Newport News,May,1395.1788079470198
+2027,revenue,3-Wheel,Newport News,Jul,1395.1788079470198
+2027,revenue,3-Wheel,Newport News,Sep,1395.1788079470198
+2027,revenue,3-Wheel,Newport News,Oct,1395.1788079470198
+2027,revenue,3-Wheel,Stafford,Dec,2092.7682119205297
+2027,revenue,3-Wheel,Stafford,Mar,1046.3841059602648
+2027,revenue,3-Wheel,Stafford,Apr,3139.1523178807947
+2027,revenue,3-Wheel,Stafford,May,2441.5629139072844
+2027,revenue,3-Wheel,Stafford,Jun,2790.3576158940396
+2027,revenue,3-Wheel,Stafford,Jul,3139.1523178807947
+2027,revenue,3-Wheel,Stafford,Aug,1743.9735099337747
+2027,revenue,3-Wheel,Stafford,Sep,3139.1523178807947
+2027,revenue,3-Wheel,Virginia Beach,Feb,1743.9735099337747
+2027,revenue,3-Wheel,Virginia Beach,Nov,2790.3576158940396
+2027,revenue,3-Wheel,Virginia Beach,Dec,1046.3841059602648
+2027,revenue,3-Wheel,Virginia Beach,Mar,1395.1788079470198
+2027,revenue,3-Wheel,Virginia Beach,May,2790.3576158940396
+2027,revenue,3-Wheel,Virginia Beach,Jun,2790.3576158940396
+2027,revenue,3-Wheel,Virginia Beach,Jul,2092.7682119205297
+2027,revenue,3-Wheel,Virginia Beach,Aug,4534.3311258278145
+2027,revenue,3-Wheel,Virginia Beach,Sep,1395.1788079470198
+2027,revenue,3-Wheel,Virginia Beach,Oct,2092.7682119205297
+2027,revenue,3-Wheel,Woodbridge,Mar,1395.1788079470198
+2027,revenue,3-Wheel,Woodbridge,Apr,3487.9470198675494
+2027,revenue,3-Wheel,Woodbridge,May,3139.1523178807947
+2027,revenue,3-Wheel,Woodbridge,Jun,3139.1523178807947
+2027,revenue,3-Wheel,Woodbridge,Jul,2790.3576158940396
+2027,revenue,3-Wheel,Woodbridge,Aug,2441.5629139072844
+2027,revenue,3-Wheel,Woodbridge,Oct,1395.1788079470198
+2027,revenue,ARC,All,Dec,796
+2027,revenue,ARC,All,Apr,1194
+2027,revenue,BRC2,Colonial Heights,Apr,1494
+2027,revenue,BRC2,Manassas Mall,Nov,2739
+2027,revenue,BRC2,Manassas Mall,Apr,2490
+2027,revenue,BRC2,Manassas Mall,May,5727
+2027,revenue,BRC2,Manassas Mall,Jun,2241
+2027,revenue,BRC2,Manassas Mall,Jul,2739
+2027,revenue,BRC2,Manassas Mall,Aug,2739
+2027,revenue,BRC2,Manassas Mall,Oct,1245
+2027,revenue,BRC2,Woodbridge,Mar,3486
+2027,revenue,BRC2,Woodbridge,Jun,2490
+2027,revenue,BRC2,Woodbridge,Aug,2241
+2027,revenue,BRC2,Woodbridge,Sep,747
+2027,revenue,BRC2,Woodbridge,Oct,996
+2027,revenue,IME,Colonial Heights,Sep,396
+2027,revenue,IME,Manassas Mall,Nov,198
+2027,revenue,IME,Manassas Mall,Dec,198
+2027,revenue,IME,Manassas Mall,Apr,198
+2027,revenue,IME,Manassas Mall,May,297
+2027,revenue,IME,Manassas Mall,Aug,297
+2027,revenue,IME,Manassas Mall,Sep,396
+2027,revenue,IME,Manassas Mall,Oct,594
+2027,revenue,IME,Newport News,Apr,396
+2027,revenue,IME,Newport News,May,297
+2027,revenue,IME,Newport News,Sep,396
+2027,revenue,IME,Virginia Beach,Apr,99
+2027,revenue,IME,Virginia Beach,May,297
+2027,revenue,IME,Virginia Beach,Jun,396
+2027,revenue,IME,Woodbridge,Apr,594
+2027,revenue,IME,Woodbridge,May,693
+2027,revenue,IME,Woodbridge,Jul,1881
+2027,revenue,IME,Woodbridge,Aug,198
+2027,revenue,IME,Woodbridge,Sep,198
+2027,revenue,IME,Woodbridge,Oct,396
+2027,students,2-Wheel,Clarksburg,Feb,15
+2027,students,2-Wheel,Clarksburg,Nov,23
+2027,students,2-Wheel,Clarksburg,Dec,8
+2027,students,2-Wheel,Clarksburg,Mar,46
+2027,students,2-Wheel,Clarksburg,Apr,43
+2027,students,2-Wheel,Clarksburg,May,73
+2027,students,2-Wheel,Clarksburg,Jun,55
+2027,students,2-Wheel,Clarksburg,Jul,68
+2027,students,2-Wheel,Clarksburg,Aug,35
+2027,students,2-Wheel,Clarksburg,Sep,30
+2027,students,2-Wheel,Clarksburg,Oct,34
+2027,students,2-Wheel,Colonial Heights,Nov,24
+2027,students,2-Wheel,Colonial Heights,Dec,5
+2027,students,2-Wheel,Colonial Heights,Mar,57
+2027,students,2-Wheel,Colonial Heights,Apr,45
+2027,students,2-Wheel,Colonial Heights,May,75
+2027,students,2-Wheel,Colonial Heights,Jun,39
+2027,students,2-Wheel,Colonial Heights,Jul,54
+2027,students,2-Wheel,Colonial Heights,Aug,24
+2027,students,2-Wheel,Colonial Heights,Sep,53
+2027,students,2-Wheel,Colonial Heights,Oct,21
+2027,students,2-Wheel,Fairfax GMU,Nov,8
+2027,students,2-Wheel,Fairfax GMU,Mar,66
+2027,students,2-Wheel,Fairfax GMU,Apr,43
+2027,students,2-Wheel,Fairfax GMU,May,43
+2027,students,2-Wheel,Fairfax GMU,Jun,21
+2027,students,2-Wheel,Fairfax GMU,Jul,75
+2027,students,2-Wheel,Fairfax GMU,Aug,21
+2027,students,2-Wheel,Fairfax GMU,Sep,40
+2027,students,2-Wheel,Fairfax GMU,Oct,30
+2027,students,2-Wheel,Manassas GMU,Nov,23
+2027,students,2-Wheel,Manassas GMU,Mar,28
+2027,students,2-Wheel,Manassas GMU,Apr,46
+2027,students,2-Wheel,Manassas GMU,May,59
+2027,students,2-Wheel,Manassas GMU,Jun,42
+2027,students,2-Wheel,Manassas GMU,Jul,32
+2027,students,2-Wheel,Manassas GMU,Aug,25
+2027,students,2-Wheel,Manassas GMU,Sep,23
+2027,students,2-Wheel,Manassas GMU,Oct,10
+2027,students,2-Wheel,Manassas Mall,Jan,10
+2027,students,2-Wheel,Manassas Mall,Feb,56
+2027,students,2-Wheel,Manassas Mall,Nov,23
+2027,students,2-Wheel,Manassas Mall,Dec,23
+2027,students,2-Wheel,Manassas Mall,Mar,78
+2027,students,2-Wheel,Manassas Mall,Apr,77
+2027,students,2-Wheel,Manassas Mall,May,69
+2027,students,2-Wheel,Manassas Mall,Jun,84
+2027,students,2-Wheel,Manassas Mall,Jul,90
+2027,students,2-Wheel,Manassas Mall,Aug,55
+2027,students,2-Wheel,Manassas Mall,Sep,34
+2027,students,2-Wheel,Manassas Mall,Oct,63
+2027,students,2-Wheel,Newport News,Jan,6
+2027,students,2-Wheel,Newport News,Feb,37
+2027,students,2-Wheel,Newport News,Nov,22
+2027,students,2-Wheel,Newport News,Dec,20
+2027,students,2-Wheel,Newport News,Mar,53
+2027,students,2-Wheel,Newport News,Apr,45
+2027,students,2-Wheel,Newport News,May,88
+2027,students,2-Wheel,Newport News,Jun,62
+2027,students,2-Wheel,Newport News,Jul,59
+2027,students,2-Wheel,Newport News,Aug,61
+2027,students,2-Wheel,Newport News,Sep,55
+2027,students,2-Wheel,Newport News,Oct,68
+2027,students,2-Wheel,Stafford,Jan,11
+2027,students,2-Wheel,Stafford,Feb,9
+2027,students,2-Wheel,Stafford,Mar,31
+2027,students,2-Wheel,Stafford,Apr,31
+2027,students,2-Wheel,Stafford,May,22
+2027,students,2-Wheel,Stafford,Jun,31
+2027,students,2-Wheel,Stafford,Jul,35
+2027,students,2-Wheel,Stafford,Aug,16
+2027,students,2-Wheel,Stafford,Sep,21
+2027,students,2-Wheel,Virginia Beach,Jan,8
+2027,students,2-Wheel,Virginia Beach,Feb,46
+2027,students,2-Wheel,Virginia Beach,Nov,22
+2027,students,2-Wheel,Virginia Beach,Dec,16
+2027,students,2-Wheel,Virginia Beach,Mar,65
+2027,students,2-Wheel,Virginia Beach,Apr,47
+2027,students,2-Wheel,Virginia Beach,May,62
+2027,students,2-Wheel,Virginia Beach,Jun,43
+2027,students,2-Wheel,Virginia Beach,Jul,63
+2027,students,2-Wheel,Virginia Beach,Aug,31
+2027,students,2-Wheel,Virginia Beach,Sep,34
+2027,students,2-Wheel,Virginia Beach,Oct,23
+2027,students,2-Wheel,Woodbridge,Nov,10
+2027,students,2-Wheel,Woodbridge,Mar,70
+2027,students,2-Wheel,Woodbridge,Apr,82
+2027,students,2-Wheel,Woodbridge,May,100
+2027,students,2-Wheel,Woodbridge,Jun,67
+2027,students,2-Wheel,Woodbridge,Jul,77
+2027,students,2-Wheel,Woodbridge,Aug,57
+2027,students,2-Wheel,Woodbridge,Sep,39
+2027,students,2-Wheel,Woodbridge,Oct,51
+2027,students,3-Wheel,Clarksburg,Nov,7
+2027,students,3-Wheel,Clarksburg,Mar,6
+2027,students,3-Wheel,Clarksburg,May,15
+2027,students,3-Wheel,Clarksburg,Jun,13
+2027,students,3-Wheel,Clarksburg,Jul,8
+2027,students,3-Wheel,Clarksburg,Aug,8
+2027,students,3-Wheel,Clarksburg,Sep,8
+2027,students,3-Wheel,Clarksburg,Oct,7
+2027,students,3-Wheel,Colonial Heights,Dec,5
+2027,students,3-Wheel,Colonial Heights,Mar,8
+2027,students,3-Wheel,Colonial Heights,Apr,14
+2027,students,3-Wheel,Colonial Heights,Jun,16
+2027,students,3-Wheel,Colonial Heights,Jul,11
+2027,students,3-Wheel,Colonial Heights,Aug,11
+2027,students,3-Wheel,Colonial Heights,Sep,8
+2027,students,3-Wheel,Colonial Heights,Oct,9
+2027,students,3-Wheel,Manassas Mall,Nov,9
+2027,students,3-Wheel,Manassas Mall,Mar,10
+2027,students,3-Wheel,Manassas Mall,May,10
+2027,students,3-Wheel,Manassas Mall,Jun,12
+2027,students,3-Wheel,Manassas Mall,Jul,12
+2027,students,3-Wheel,Manassas Mall,Aug,11
+2027,students,3-Wheel,Manassas Mall,Sep,10
+2027,students,3-Wheel,Manassas Mall,Oct,4
+2027,students,3-Wheel,Newport News,Nov,4
+2027,students,3-Wheel,Newport News,Apr,4
+2027,students,3-Wheel,Newport News,May,4
+2027,students,3-Wheel,Newport News,Jul,4
+2027,students,3-Wheel,Newport News,Sep,4
+2027,students,3-Wheel,Newport News,Oct,4
+2027,students,3-Wheel,Stafford,Dec,6
+2027,students,3-Wheel,Stafford,Mar,3
+2027,students,3-Wheel,Stafford,Apr,9
+2027,students,3-Wheel,Stafford,May,7
+2027,students,3-Wheel,Stafford,Jun,8
+2027,students,3-Wheel,Stafford,Jul,9
+2027,students,3-Wheel,Stafford,Aug,5
+2027,students,3-Wheel,Stafford,Sep,9
+2027,students,3-Wheel,Virginia Beach,Feb,5
+2027,students,3-Wheel,Virginia Beach,Nov,8
+2027,students,3-Wheel,Virginia Beach,Dec,3
+2027,students,3-Wheel,Virginia Beach,Mar,4
+2027,students,3-Wheel,Virginia Beach,May,8
+2027,students,3-Wheel,Virginia Beach,Jun,8
+2027,students,3-Wheel,Virginia Beach,Jul,6
+2027,students,3-Wheel,Virginia Beach,Aug,13
+2027,students,3-Wheel,Virginia Beach,Sep,4
+2027,students,3-Wheel,Virginia Beach,Oct,6
+2027,students,3-Wheel,Woodbridge,Mar,4
+2027,students,3-Wheel,Woodbridge,Apr,10
+2027,students,3-Wheel,Woodbridge,May,9
+2027,students,3-Wheel,Woodbridge,Jun,9
+2027,students,3-Wheel,Woodbridge,Jul,8
+2027,students,3-Wheel,Woodbridge,Aug,7
+2027,students,3-Wheel,Woodbridge,Oct,4
+2027,students,ARC,All,Dec,4
+2027,students,ARC,All,Apr,6
+2027,students,BRC2,Colonial Heights,Apr,6
+2027,students,BRC2,Manassas Mall,Nov,11
+2027,students,BRC2,Manassas Mall,Apr,10
+2027,students,BRC2,Manassas Mall,May,23
+2027,students,BRC2,Manassas Mall,Jun,9
+2027,students,BRC2,Manassas Mall,Jul,11
+2027,students,BRC2,Manassas Mall,Aug,11
+2027,students,BRC2,Manassas Mall,Oct,5
+2027,students,BRC2,Woodbridge,Mar,14
+2027,students,BRC2,Woodbridge,Jun,10
+2027,students,BRC2,Woodbridge,Aug,9
+2027,students,BRC2,Woodbridge,Sep,3
+2027,students,BRC2,Woodbridge,Oct,4
+2027,students,IME,Colonial Heights,Sep,4
+2027,students,IME,Manassas Mall,Nov,2
+2027,students,IME,Manassas Mall,Dec,2
+2027,students,IME,Manassas Mall,Apr,2
+2027,students,IME,Manassas Mall,May,3
+2027,students,IME,Manassas Mall,Aug,3
+2027,students,IME,Manassas Mall,Sep,4
+2027,students,IME,Manassas Mall,Oct,6
+2027,students,IME,Newport News,Apr,4
+2027,students,IME,Newport News,May,3
+2027,students,IME,Newport News,Sep,4
+2027,students,IME,Virginia Beach,Apr,1
+2027,students,IME,Virginia Beach,May,3
+2027,students,IME,Virginia Beach,Jun,4
+2027,students,IME,Woodbridge,Apr,6
+2027,students,IME,Woodbridge,May,7
+2027,students,IME,Woodbridge,Jul,19
+2027,students,IME,Woodbridge,Aug,2
+2027,students,IME,Woodbridge,Sep,2
+2027,students,IME,Woodbridge,Oct,4
