@@ -1,0 +1,9 @@
+battery: angie
+who: All
+act: All
+what: All
+moment: before work
+title: ON 2026-12-01 I MOVED THE ENDED BENCH 2026-11-26 PRU CANCELLED CLASSES OUT - ANGIE-HOME-J17 TO THE ONE TRASH WITHOUT SEARCHING THE ACCEPT RECORDS; JOB 17'S TWO RECORDS (JOB17 0FCFB06E.HTML, JOB17 CB153273.HTML) NAMED ITS SERGIO PRU CLASS DATA.XLSX (281B2239) AS A SOURCE; THE TRASH WAS EMPTIED, NO COPY EXISTS, AND THE ONE VIEW UPLOAD TEST FOR PRU-DASHBOARD FAILS; HE ORDERED A REBUILD (Q13)
+test: before a bench goes to the trash, search every *.accept.json under C:\AI_Building for the bench's path; a bench any record names is still in use and stays
+count: 1
+old_label:
