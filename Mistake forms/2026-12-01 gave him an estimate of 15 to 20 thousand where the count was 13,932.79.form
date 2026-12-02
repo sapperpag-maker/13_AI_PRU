@@ -1,0 +1,9 @@
+battery: angie
+who: All
+act: All
+what: All
+moment: before replying
+title: ON 2026-12-01, IN JOB 26, AT HIS QUESTION 86, I GAVE SERGIO A FIGURE AS AN ESTIMATE, $15,000 TO $20,000, BEFORE COUNTING IT; THE COUNT, MADE AFTER, WAS $13,932.79, BELOW THE WHOLE RANGE I HAD GIVEN HIM
+test: before any money figure goes into a reply or a question to him, run the program that counts it and quote its printed result with its source; a range or a "roughly" figure is never put to him in place of a count (R-0005, R-0007)
+count: 1
+old_label:
