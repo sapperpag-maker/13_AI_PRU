@@ -6,4 +6,4 @@ moment: before sending a message
 title: ON 2026-12-01, IN JOB 26, I SENT PISTON A TIME WRITTEN AS "10:5x", A TIME I HAD NOT READ OFF THE CLOCK, IN A MESSAGE THAT WAS GOING INTO THE RECORD; THE SAME NIGHT, SESSION ANGIE-HOME-6ee23baf, I DID IT AGAIN, WRITING "21:5x" FOR WHEN MY BOARD LINE WENT TO THE CONDUCTOR, BEFORE THIS FORM WAS FILED, AND WROTE TWO LOG.md LINE TIMES, 21:52 AND 22:10, NOT READ OFF THE CLOCK (THE CLOCK READ 22:06:28 WHEN CHECKED)
 test: before a time goes into a message, a log line or a checkpoint, read it off the machine's clock with a tool in the same turn and write it in full; a time not read is written "not read", never guessed or part-filled
 count: 3
-old_label:
+old_label: M-3065-HOME-USIC (Legislator REQUEST 1016, counts 241-243)
