@@ -1,4 +1,6 @@
-# Job 28 goal: a COGS tab on the PRU 2027 Planner (DRAFT, for his yes)
+# Job 28 goal: a COGS tab on the PRU 2027 Planner
+
+Accepted: his question 17, 2026-12-02, "Yes, build it (Recommended)". His question 18, on the coach rule: "Keep the planner's cost (Recommended)". 2027B coach cost stays as the planner computes it. The tab shows 2026's classes over 6 students with one coach and with two beside it.
 
 His words, Angie's chat, 2026-12-02: "I want you to add a tab dedicated to COGS. I want to be able to see coach expenses and range rent and storage costs. current year numbers should match the book and reconcile with the GL (plus the forecast for any missing month." His question 16: "Yes, write the plan (Recommended)".
 
