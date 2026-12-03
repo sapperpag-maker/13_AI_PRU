@@ -6,6 +6,10 @@ His words, Angie's chat, 2026-12-02: "I want you to add a tab dedicated to COGS.
 
 Built from the live page `C:\AI_Building\AI_PRU\JOBS\27 PRU ARC 2026 is the 11 paid - 2026-12-01 HOME\job27 0d7e6227.html` (accepted, his Q11).
 
+Rick's answers, 2026-12-03 (his claim; to be re-derived): Cost of Sales = coach pay, accounts 66001-66018, 66101-66118, 66201, 66202, 66300, 66400, 66450, 66600 and 67700 LDW cost, all -30. Rent = 78502, 78506, 78508, 78511-78514, 78518, 78521 and 78545 Rent-Other, -30. No storage account. Book 02 round 24, sheet "PRU P&L", rows 124 and 125 (md5 3819079b). Weekly GL `SP #15 AI_P&A GL History Detail Postings WEEKLY.csv` (7a47228e), store PowerU. November and December are forecast.
+His question 19: "Schedule detail (Recommended)". Storage shows as a detail line taken from the V3 rent schedule's fees, marked as not a GL account. The rent total stays the Book's.
+His question 20: "Show below COGS (Recommended)". QA pay (72210-30), site manager pay (72300-30) and the 72200-30 part of the monthly coach payroll entry show as their own line under COGS. The COGS total stays the Book's.
+
 ## What the finished tab shows
 
 1. Cost of goods sold by month, for 2026 and 2027B, in groups: coach expenses, range rent, storage, and any other cost the Book carries in PRU cost of goods sold. The total is the Book's.
