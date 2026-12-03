@@ -55,6 +55,21 @@
         "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-01 PRU job 27 ARC 11 - ANGIE-HOME-6ee23baf"
       ],
       "port": 8827
+    },
+    {
+      "name": "pru-job28-bench",
+      "runtimeExecutable": "python3.14",
+      "runtimeArgs": [
+        "-B",
+        "-m",
+        "http.server",
+        "8829",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-03 PRU job 28 COGS tab - ANGIE-HOME-6ee23baf\\site"
+      ],
+      "port": 8829
     }
   ]
 }

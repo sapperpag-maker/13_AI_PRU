@@ -27,7 +27,9 @@ Step 2 done: my own program, `C:\AI_Building\AI_MISC\06 Benches\2026-12-03 PRU j
 - Cost of sales: coach $383,404.75 plus LDW cost $6,688.54, Jan-Oct $390,093.29.
 - Rent: Jan-Oct $147,260.65. November $11,614.95 and December $6,232.95 are already posted.
 - Coach-related pay posted in the 10 monthly coach pay entries: QA (72210) $12,000.00, site manager (72300) $19,780.00, and 72200 $7,297.50, a total of $39,077.50.
-Next: rent and coach cost by range from the site digits of each account, storage from the V3 schedule, then the tab.
+Step 3 done: each cost account's range is in its own name in Rick's account map (PL PRU 10-26.csv); all 53 accounts tie to its October YTD. Storage is the V3 schedule's fees, as a memo. Coaches named by range from the class data.
+Step 4 done: `job28 2b3e6d04.html`, built by `build_j28.py`; my own tests 1 to 5 pass (`OWN TESTS r1.md`).
+Next: step 5, the blind checker.
 
 ## The coach claim, checked 2026-12-02
 
