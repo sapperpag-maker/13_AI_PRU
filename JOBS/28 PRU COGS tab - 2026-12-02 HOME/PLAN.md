@@ -20,6 +20,15 @@ Goal: `GOAL.md` in this folder.
 4. Build the tab from job27 0d7e6227.html by exact swaps; my own tests 1 to 5.
 5. A blind checker, then LAWYER, then his yes, then the Brain puts it live and Rick gets the export.
 
+## Progress, 2026-12-03
+
+Step 1 done: Rick's answers are recorded in GOAL.md.
+Step 2 done: my own program, `C:\AI_Building\AI_MISC\06 Benches\2026-12-03 PRU job 28 COGS tab - ANGIE-HOME-6ee23baf\gl_cogs.py`, read the weekly GL (md5 7a47228e, store PowerU, -30 accounts) and matched Rick's figures to the cent:
+- Cost of sales: coach $383,404.75 plus LDW cost $6,688.54, Jan-Oct $390,093.29.
+- Rent: Jan-Oct $147,260.65. November $11,614.95 and December $6,232.95 are already posted.
+- Coach-related pay posted in the 10 monthly coach pay entries: QA (72210) $12,000.00, site manager (72300) $19,780.00, and 72200 $7,297.50, a total of $39,077.50.
+Next: rent and coach cost by range from the site digits of each account, storage from the V3 schedule, then the tab.
+
 ## The coach claim, checked 2026-12-02
 
 Source: the class data above, sheets Sergio 2024, 2025 and 2026. A class is one Class Code, First Date and Site. Students are rows with status I-... or COMPLETE. A coach is a different name in the three Instructor columns, ending (I, I2) dropped. No name was printed.

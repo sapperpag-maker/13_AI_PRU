@@ -1,0 +1,9 @@
+battery: angie
+who: All
+act: All
+what: All
+moment: before work
+title: ON 2026-12-03, IN JOB 28, I PRINTED THE FIRST 14 CHARACTERS OF GL DESCRIPTIONS ON PRU PAYROLL ACCOUNTS 72200, 72210 AND 72300 TO FIND THE COACH PAY ENTRY; THE PAYROLL LINES' DESCRIPTIONS ARE STAFF NAMES, SO ABOUT 30 NAMES REACHED THE CHAT; NOTHING WAS WRITTEN OR SENT; THE SOURCE MAP'S GL SURVEY HAD SAID DESCRIPTIONS MAY NAME PEOPLE
+test: before printing any text column of the GL (Description, Doc #), filter to journals that carry no person's name, or print counts and match on journal and document number only; never print a description on a payroll account
+count: 1
+old_label:
