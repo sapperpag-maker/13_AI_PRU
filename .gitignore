@@ -3,3 +3,5 @@
 __pycache__/
 # This computer's own Claude Code permissions, never shared.
 .claude/settings.local.json
+# His class data holds student names: kept on disk for accept records, never online.
+Sergio PRU Class Data.xlsx
