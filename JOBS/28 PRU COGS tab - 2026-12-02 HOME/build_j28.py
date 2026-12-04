@@ -65,11 +65,14 @@ storage = {"Manassas Mall": [650.0] * 12}  # his Q24 "Fix both, check again": No
 NA = 10
 cut = lambda a: [round(x, 2) for x in a[:NA]]
 cutd = lambda o: {k: cut(v) for k, v in o.items()}
+# round 6, blind check r5 finding 3: a range row whose Jan-Oct months are all zero is left out of the page's data (the tab never prints it)
+live = lambda o: {k: cut(v) for k, v in o.items() if k == UNP or any(abs(x) > 0.005 for x in v[:NA])}
 rent_posted = [round(sum(v[i] for v in grp["rent"].values()), 2) for i in (10, 11)]
 assert rent_posted == [11614.95, 6232.95], rent_posted
 data = {"months": NA, "storage": storage, "rentPosted": rent_posted,
-        "actual": {"coach": cutd(grp["coach"]), "ldw": cut(grp["ldw"][UNP]), "rent": cutd(grp["rent"])},
-        "course": {s: cutd(c) for s, c in course.items()}, "unplaced": cutd(unpa),
+        "actual": {"coach": live(grp["coach"]), "ldw": cut(grp["ldw"][UNP]), "rent": live(grp["rent"])},
+        "course": {s: {n: round(sum(a[:NA]), 2) for n, a in c.items()} for s, c in course.items()},
+        "unplaced": {k: round(sum(a[:NA]), 2) for k, a in unpa.items()},
         "below": cutd(G["below"]), "coaches26": two,
         "src": {"gl": G["gl"], "gl_md5": G["gl_md5"][:8], "map": G["map"], "map_md5": G["map_md5"][:8], "cd_md5": K["md5"][:8]}}
 assert set(grp["ldw"]) == {UNP}
@@ -100,15 +103,17 @@ function cogs26Units(){const NA=COGS26.months,o={};SITES.forEach(s=>{o[s]={cls:0
   J21D.forEach(x=>{if(x[0]!==2026||MON.indexOf(x[4])<0||MON.indexOf(x[4])>=NA)return;const s=SITES.find(q=>SITE_RANGE[q]===SITE_RANGE[x[3]]);if(!s)return;const b=x[2]==="2-Wheel"||x[2]==="3-Wheel";
     if(x[1]==="classes"){o[s].cls+=x[5];if(b)o[s].bcls+=x[5];}else if(x[1]==="students"){o[s].n+=x[5];if(b)o[s].bn+=x[5];}});
   return o;}
-// LAWYER round 1 and his Q27-Q29 (2026-12-04): every table prints whole dollars that add up across (months to Year) and down (lines to total).
-// Each total keeps the Book's rounded figure; where 12 rounded months miss the rounded year, the biggest month gives way (Q28); inside a total
-// the lines are nudged, largest first, to meet it (Q27). A line's Year is the sum of its printed months. COGSDEV keeps the largest nudge.
+// His Q32 (2026-12-04) "Show cents (Recommended)": every table prints dollars and cents. The work is done in whole cents: GL months are exact
+// cents and need no rounding; the Book's forecast and the plan's 2027B figures are rounded to the cent, and where that leaves a gap of a cent
+// or two, the largest month or line moves by a cent so every table adds up across (months to Year) and down (lines to total).
+// COGSDEV keeps the largest move, in cents. Lines missing their total by more than 12 cents stop the tab.
 let COGSDEV=0;
+const KC=v=>v*100,KA=a=>a.map(KC),KO=o=>Object.fromEntries(Object.entries(o).map(([k,a])=>[k,KA(a)]));
 function cogsR1(v,t){const o=v.map(x=>RH(x));let d=t-sum(o);const ix=v.map((x,i)=>i).filter(i=>Math.abs(v[i])>0.005).sort((a,b)=>Math.abs(v[b])-Math.abs(v[a]));
-  if(Math.abs(d)>12)throw new Error("cogsR1: lines miss their total by "+d);
+  if(Math.abs(d)>12)throw new Error("cogsR1: lines miss their total by "+d+" cents");
   if(d&&!ix.length)throw new Error("cogsR1: nothing to nudge");let i=0;while(d){const s=Math.sign(d);o[ix[i%ix.length]]+=s;d-=s;i++;}
   v.forEach((x,k)=>{COGSDEV=Math.max(COGSDEV,Math.abs(o[k]-x));});return o;}
-// cogsR2: whole-dollar cells meeting both the column totals ct and the row (Year) totals rt, nudging the largest cells first; loud if it cannot.
+// cogsR2: whole-cent cells meeting both the column totals ct and the row (Year) totals rt, moving the largest cells first; loud if it cannot.
 function cogsR2(M,rt,ct){if(sum(rt)!==sum(ct))throw new Error("row and column totals differ: "+sum(rt)+" / "+sum(ct));
   const o=M.map(r=>r.map(x=>RH(x))),rr=rt.map((t,i)=>t-sum(o[i])),cr=ct.map((t,j)=>t-sum(o.map(r=>r[j]))),nz=(i,j)=>Math.abs(M[i][j])>0.005,I=M.map((_,i)=>i),J=ct.map((_,j)=>j);
   let g=0;const step=()=>{if(++g>1e5)throw new Error("rounding did not settle");};
@@ -120,35 +125,37 @@ function cogsR2(M,rt,ct){if(sum(rt)!==sum(ct))throw new Error("row and column to
       const j=i2===undefined?undefined:J.filter(j=>nz(i,j)&&nz(i2,j)).sort((a,b)=>Math.abs(M[i][b])-Math.abs(M[i][a]))[0];
       if(j===undefined)throw new Error("no cell to nudge in row "+i);o[i][j]+=s;o[i2][j]-=s;rr[i]-=s;rr[i2]+=s;}}
   M.forEach((r,i)=>r.forEach((x,j)=>{COGSDEV=Math.max(COGSDEV,Math.abs(o[i][j]-x));}));return o;}
-// cogsCols: lines L meeting the printed column totals T; each line's Year is its own true year rounded, nudged largest first to meet the
+// cogsCols: lines L meeting the printed column totals T; each line's Year is its own true year rounded, moved largest first to meet the
 // printed total's Year. A line with no other line beside it in any of its months takes the Year its months force.
 function cogsCols(L,T){const nz=(a,m)=>Math.abs(a[m])>0.005,forced=L.map((a,i)=>MON.every((_,m)=>!nz(a,m)||L.every((b,k)=>k===i||!nz(b,m))));
   const fy=L.map((a,i)=>forced[i]?sum(MON.map((_,m)=>nz(a,m)?T[m]:0)):0),free=L.map((_,i)=>i).filter(i=>!forced[i]);
   const rest=sum(T)-sum(fy),ry=free.length?cogsR1(free.map(i=>sum(L[i])),rest):[];if(!free.length&&rest)throw new Error("lines cannot meet their total");
   const rt=L.map((_,i)=>forced[i]?fy[i]:ry[free.indexOf(i)]);return cogsR2(L,rt,T);}
 function cogsTop(t){return cogsR1(t,RH(sum(t)));}
+const fmtCents=c=>{const r=RH(c)/100;return (r<0?"-$":"$")+Math.abs(r).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});};
 function renderCOGS(){
   const box=el("div");
   try{renderCOGSIn(box);}catch(e){box.innerHTML=`<p class="note" style="color:#e5484d;font-weight:600">This tab stopped: a table does not add up (${esc(String(e.message||e))}).</p>`;console.error("COGS tab:",e);}
   return box;}
 function renderCOGSIn(box){
   COGSDEV=0;
-  const D=cogsData(),NA=D.NA,agg=planAgg(),G=gpBlocks(agg),U=cogs26Units(),K2=COGS26.coaches26;
-  const c27=MON.map((_,m)=>agg.coach[m]+agg.aid[m]),r27=agg.rent.slice(),t27=MON.map((_,m)=>c27[m]+r27[m]);
-  const RN=s=>SITE_RANGE[s]||s,td=v=>Math.abs(v)<0.005?'<td class="zero">–</td>':`<td>${fmtD(v)}</td>`,dc=v=>v==null?'<td class="zero">–</td>':`<td>${"$"+RH(v,2).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})}</td>`;
+  const D0=cogsData(),NA=D0.NA,agg=planAgg(),G=gpBlocks(agg),U=cogs26Units(),K2=COGS26.coaches26;
+  const D={};for(const [k,v] of Object.entries(D0))D[k]=Array.isArray(v)?KA(v):(v&&typeof v==="object"?KO(v):v);
+  const c27=MON.map((_,m)=>KC(agg.coach[m]+agg.aid[m])),r27=KA(agg.rent),t27=MON.map((_,m)=>c27[m]+r27[m]);
+  const RN=s=>SITE_RANGE[s]||s,td=v=>Math.abs(v)<0.5?'<td class="zero">–</td>':`<td>${fmtCents(v)}</td>`,dc=v=>v==null?'<td class="zero">–</td>':`<td>${fmtCents(v)}</td>`;
   const tr=(l,a,tot)=>`<tr class="${tot?"tot":""}"><td>${esc(l)}</td>${a.map(td).join("")}${td(sum(a))}</tr>`;
   const head=(y,ns)=>`<thead><tr><th>${y}</th>${MON.map(m=>`<th>${m}</th>`).join("")}<th>Year</th></tr>${y==="2026"&&!ns?`<tr><th></th>${MON.map((_,m)=>`<th class="zero">${m<NA?"actual":"forecast"}</th>`).join("")}<th></th></tr>`:""}</thead>`;
   // card 1: the total first, then its two blocks, then each block's lines
   const PT=cogsTop(D.total),[Pcos,Prent]=cogsCols([D.cos,D.rent],PT),[Pcoach,Pldw,PcosF]=cogsCols([D.coachAll,D.ldw,D.cosF],Pcos),[PrentA,PrentF]=cogsCols([D.rentAll,D.rentF],Prent);
   const P27=cogsTop(t27),[Pc27,Pr27]=cogsCols([c27,r27],P27);
-  const k=el("div",{class:"kpis"}),kp=(l,v,d)=>`<div class="kpi"><div class="l">${l}</div><div class="v">${fmtD(v)}</div><div class="d">${d}</div></div>`;
+  const k=el("div",{class:"kpis"}),kp=(l,v,d)=>`<div class="kpi"><div class="l">${l}</div><div class="v">${fmtCents(v)}</div><div class="d">${d}</div></div>`;
   k.innerHTML=kp("Cost of goods sold 2026",sum(PT),"actual Jan-Oct, forecast Nov-Dec")+kp("Cost of goods sold 2027B",sum(P27),"coaches and rent, from the plan")+kp("Coach cost 2026",sum(Pcoach),"Jan-Oct, GL")+kp("Rent 2026",sum(PrentA),"Jan-Oct, GL");
   box.appendChild(k);
   const RP=COGS26.rentPosted,c1=el("div",{class:"card"});
   c1.innerHTML=`<div class="ct">2026 by month: actual from the GL, forecast from the Book</div><div class="tw grid12"><table>${head("2026")}<tbody>
    ${tr("Coach pay",Pcoach)}${tr("Loss Damage Waiver cost (67700)",Pldw)}${tr("Cost of sales forecast (Book, not split)",PcosF)}${tr("Cost of sales",Pcos,true)}
    ${tr("Range rent",PrentA)}${tr("Rent forecast (Book, not split)",PrentF)}${tr("Rent",Prent,true)}${tr("Cost of goods sold",PT,true)}</tbody></table></div>
-   <p class="note">Cost of sales and Rent each month are the Book's PRU lines; Jan-Oct equal the GL accounts below to the cent. Nov and Dec are the Book's forecast: each line's own Nov and Dec 2025 × its own Jan-Oct trend. The GL already holds November and December rent of $${fmtN(RH(RP[0]))} and $${fmtN(RH(RP[1]))} posted so far; the Book keeps its forecast until the month closes. Whole dollars: each total is the Book's, rounded; where rounding leaves a gap, the largest line moves by a dollar or two so the lines add up.</p>`;
+   <p class="note">Cost of sales and Rent each month are the Book's PRU lines; Jan-Oct equal the GL accounts below to the cent. Nov and Dec are the Book's forecast: each line's own Nov and Dec 2025 × its own Jan-Oct trend. The GL already holds November and December rent of ${fmtCents(KC(RP[0]))} and ${fmtCents(KC(RP[1]))} posted so far; the Book keeps its forecast until the month closes. Dollars and cents: every Year is the sum of its months, every total the sum of its lines. The GL figures are exact; the Book's forecast is rounded to the cent.</p>`;
   box.appendChild(c1);
   const byR=(title,R,un,unl,colT,extra,tot,note)=>{const c=el("div",{class:"card"}),ks=Object.keys(R).sort((a,b)=>sum(R[b])-sum(R[a])),P=cogsCols(ks.map(s=>R[s]).concat([un]),colT),out={};
     ks.forEach((s,i)=>{out[s]=P[i];});out[UNP]=P[ks.length];
@@ -156,7 +163,8 @@ function renderCOGSIn(box){
   const [cCard,PcR]=byR("Coach pay by range, 2026",D.coachR,D.coachU,UNP+" (BRC2, HD Academy, Other, Cancellations)",Pcoach,[["Loss Damage Waiver cost (67700)",Pldw],["Forecast (Book), not placed on a range",PcosF]],Pcos,
     "Each range's coach pay is its own GL accounts: Two Wheel BRC (660xx), Three Wheel BRC (661xx) and ARC (662xx), the last two digits naming the range in Rick's account map. One exception: the map names 66009 'Manassas High Schools'; it is shown on Manassas GMU on Sergio's answer of 2026-12-03 (through Rick), the same site as its revenue account 46009. Loss Damage Waiver cost is account 67700. BRC2 (66300), HD Academy (66400), Other (66450) and Cancellations (66600) name no range and are shown as they are, never spread.");
   box.appendChild(cCard);
-  const CR=COGS26.course,UA=COGS26.unplaced,CN=["Two Wheel BRC","Three Wheel BRC","ARC"],cy=a=>a?sum(a.slice(0,NA)):0,cc=el("div",{class:"card"}),cks=Object.keys(CR).sort((a,b)=>sum(CN.map(n=>cy(CR[b][n])))-sum(CN.map(n=>cy(CR[a][n]))));
+  // the page holds each range's course figures as Jan-Oct sums only (LAWYER finding 2: no number the tab does not print)
+  const CR=COGS26.course,UA=COGS26.unplaced,CN=["Two Wheel BRC","Three Wheel BRC","ARC"],cy=a=>a?KC(a):0,cc=el("div",{class:"card"}),cks=Object.keys(CR).sort((a,b)=>sum(CN.map(n=>cy(CR[b][n])))-sum(CN.map(n=>cy(CR[a][n]))));
   if(cks.slice().sort().join("|")!==Object.keys(PcR).filter(s=>s!==UNP).sort().join("|"))throw new Error("course ranges differ from coach ranges");
   const PC={};cks.forEach(s=>{const p=cogsR1(CN.map(n=>cy(CR[s][n])),sum(PcR[s]));PC[s]={};CN.forEach((n,i)=>{PC[s][n]=p[i];});});
   const uk=Object.keys(UA),PU=cogsR1(uk.map(k=>cy(UA[k])),sum(PcR[UNP])),ctot=CN.map(n=>sum(cks.map(s=>PC[s][n])));
@@ -172,9 +180,9 @@ function renderCOGSIn(box){
   box.appendChild(rCard);
   // round 3, checker findings 1-3 and his Q23 "Yes, fix it now": storage paid in 2026 is Manassas Mall's $650 a month inside 78511 (the build
   // checks each month is $650 plus whole $375 weekends); Woodbridge and Clarksburg storage is on the plan's rate table but no 2026 payment was found.
-  const st=el("div",{class:"card"}),SP=COGS26.storage,SR=SITES.filter(s=>storageOf(s)||SP[s]),spm=MON.map((_,m)=>sum(Object.values(SP).map(a=>a[m])));
+  const st=el("div",{class:"card"}),SP=KO(COGS26.storage),SR=SITES.filter(s=>storageOf(s)||SP[s]),spm=MON.map((_,m)=>sum(Object.values(SP).map(a=>a[m])));
   st.innerHTML=`<div class="ct">Storage, 2026 (memo: inside the rent above, not added again)</div><div class="tw grid12"><table>${head("2026",true)}<tbody>${Object.keys(SP).map(s=>tr(RN(s)+", inside its rent account",SP[s])).join("")}${tr("Storage paid",spm,true)}</tbody></table></div>
-   <div class="tw"><table><thead><tr><th>Range</th><th>Paid 2026 (GL)</th><th>Storage a year on the plan</th><th></th></tr></thead><tbody>${SR.map(s=>`<tr><td>${esc(RN(s))}</td>${td(SP[s]?sum(SP[s]):0)}${td(storageOf(s))}<td>${SP[s]?"paid inside its rent account":"no 2026 payment found"}</td></tr>`).join("")}</tbody></table></div>
+   <div class="tw"><table><thead><tr><th>Range</th><th>Paid 2026 (GL)</th><th>Storage a year on the plan</th><th></th></tr></thead><tbody>${SR.map(s=>`<tr><td>${esc(RN(s))}</td>${td(SP[s]?sum(SP[s]):0)}${td(KC(storageOf(s)))}<td>${SP[s]?"paid inside its rent account":"no 2026 payment found"}</td></tr>`).join("")}</tbody></table></div>
    <p class="note">Manassas Mall: rent account 78511 carries $650 a month above its weekend rentals, matching the V3 log's 26 Rent Schedule ("Storage $650"). Woodbridge and Clarksburg: their rent accounts hold only whole weekends ($925 and $715), and no 2026 ledger line names storage (Rick, 2026-12-03); their storage stands only on the plan's rate table. All 12 months are posted in the GL, Nov and Dec included; on the cards above, Nov and Dec rent is the Book's forecast, not split.</p>`;
   box.appendChild(st);
   // round 2, checker finding 5: each cost over the classes it pays for, from the printed figures above. BRC coach pay (Two and Three Wheel) over
@@ -183,23 +191,23 @@ function renderCOGSIn(box){
   const pc=el("div",{class:"card"}),pr=SITES.map(s=>{const r=(PrR[s]?sum(PrR[s]):0),u=U[s],c=bp(s);return {s,c,r,u,cpc:dv(c,u.bcls),rpc:dv(r,u.cls),cps:dv(c,u.bn),rps:dv(r,u.n)};}).filter(x=>x.c||x.r||x.u.cls).sort((a,b)=>(b.c+b.r)-(a.c+a.r));
   pc.innerHTML=`<div class="ct">Cost per class and per student by range, 2026 Jan-Oct</div><div class="tw"><table><thead><tr><th>Range</th><th>BRC coach pay</th><th>BRC classes</th><th>Coach per BRC class</th><th>Rent</th><th>All classes</th><th>Rent per class</th><th>Cost per BRC class</th><th>Cost per BRC student</th></tr></thead><tbody>
    ${pr.map(x=>`<tr><td>${esc(RN(x.s))}</td>${td(x.c)}<td>${fmtK(x.u.bcls)}</td>${dc(x.cpc)}${td(x.r)}<td>${fmtK(x.u.cls)}</td>${dc(x.rpc)}${dc(ad(x.cpc,x.rpc))}${dc(ad(x.cps,x.rps))}</tr>`).join("")}</tbody></table></div>
-   <p class="note">BRC coach pay is the range's Two Wheel BRC and Three Wheel BRC figures above, divided by its 2-Wheel and 3-Wheel classes (and students). Rent is the range's rent above, divided by all its classes (and students), BRC2, First Ride and ARC included, since they use the same range. Cost per BRC class = coach per BRC class + rent per class; cost per BRC student the same, per student. ARC pay and the coach pay naming no range (BRC2, HD Academy, Other, Cancellations) are left out. Classes and students: Rick's 2026 detail by site, Jan-Oct, as on 2027 Goals.</p>`;
+   <p class="note">BRC coach pay is the range's Two Wheel BRC and Three Wheel BRC figures above, divided by its 2-Wheel and 3-Wheel classes (and students). Rent is the range's rent above, divided by all its classes (and students), BRC2, First Ride and ARC included, since they use the same range. Cost per BRC class = coach per BRC class + rent per class; cost per BRC student the same, per student; each to the cent. ARC pay and the coach pay naming no range (BRC2, HD Academy, Other, Cancellations) are left out. Classes and students: Rick's 2026 detail by site, Jan-Oct, as on 2027 Goals.</p>`;
   box.appendChild(pc);
-  const bl=el("div",{class:"card"}),B=COGS26.below,bk=["72210","72300","72200"],bL=bk.map(a=>MON.map((_,m)=>m<NA?B[a][m]:0)),PbT=cogsTop(MON.map((_,m)=>sum(bL.map(a=>a[m])))),PbL=cogsCols(bL,PbT);
+  const bl=el("div",{class:"card"}),B=COGS26.below,bk=["72210","72300","72200"],bL=bk.map(a=>MON.map((_,m)=>m<NA?KC(B[a][m]):0)),PbT=cogsTop(MON.map((_,m)=>sum(bL.map(a=>a[m])))),PbL=cogsCols(bL,PbT);
   bl.innerHTML=`<div class="ct">Coach-related pay outside cost of goods sold, 2026</div><div class="tw grid12"><table>${head("2026",true)}<tbody>${tr("QA pay (72210)",PbL[0])}${tr("Site manager pay (72300)",PbL[1])}${tr("Other coach pay (72200)",PbL[2])}${tr("Total",PbT,true)}</tbody></table></div>
    <p class="note">Nov and Dec: not posted yet and not forecast. Posted in the monthly coach payroll entry with the coach pay, but to Salaries, not to cost of goods sold, so not in the totals above. Jan-Oct only; not forecast.</p>`;
   box.appendChild(bl);
   const c7=el("div",{class:"card"});
   c7.innerHTML=`<div class="ct">2027B by month, from the plan</div><div class="tw grid12"><table>${head("2027B")}<tbody>${tr("Coach pay",Pc27)}${tr("Range rent",Pr27)}${tr("Cost of goods sold",P27,true)}</tbody></table></div>`;
   box.appendChild(c7);
-  const c8=el("div",{class:"card"}),rb=G.blocks.filter(b=>b.site||b.range==="All Locations").map(b=>({b,c:sum(b.coach),r:sum(b.rent),cls:sum(plan27Series(b.range,"All","c")),n:sum(plan27Series(b.range,"All","n")),k:b.site?K2[b.site]:null}));
+  const c8=el("div",{class:"card"}),rb=G.blocks.filter(b=>b.site||b.range==="All Locations").map(b=>({b,c:KC(sum(b.coach)),r:KC(sum(b.rent)),cls:sum(plan27Series(b.range,"All","c")),n:sum(plan27Series(b.range,"All","n")),k:b.site?K2[b.site]:null}));
   const Pbc=cogsR1(rb.map(x=>x.c),sum(Pc27)),Pbr=cogsR1(rb.map(x=>x.r),sum(Pr27));rb.forEach((x,i)=>{x.pc=Pbc[i];x.pr=Pbr[i];});
   const tcls=sum(rb.map(x=>x.cls)),tn=sum(rb.map(x=>x.n));
   if(Math.abs(tcls-sum(agg.cls))>0.005||Math.abs(tn-sum(agg.core.n))>0.005)throw new Error("2027B range classes or students do not add to the plan's");
   c8.innerHTML=`<div class="ct">2027B by range, with 2026's classes over 6 students by coaches named</div><div class="tw"><table><thead><tr><th>Range</th><th>Coach pay 2027B</th><th>Rent 2027B</th><th>Classes 2027B</th><th>Students 2027B</th><th>Cost per class</th><th>Cost per student</th><th>2026: one coach</th><th>2026: two or more</th><th>2026: no coach named</th></tr></thead><tbody>
    ${rb.map(x=>`<tr><td>${esc(RNAME(x.b.name))}</td>${td(x.pc)}${td(x.pr)}<td>${fmtK(x.cls)}</td><td>${fmtN(x.n)}</td>${dc(x.cls?(x.pc+x.pr)/x.cls:null)}${dc(x.n?(x.pc+x.pr)/x.n:null)}<td>${x.k?fmtN(x.k.one):"–"}</td><td>${x.k?fmtN(x.k.two):"–"}</td><td>${x.k?fmtN(x.k.none):"–"}</td></tr>`).join("")}
    <tr class="tot"><td>Total</td>${td(sum(Pc27))}${td(sum(Pr27))}<td>${fmtK(tcls)}</td><td>${fmtN(tn)}</td>${dc(tcls?sum(P27)/tcls:null)}${dc(tn?sum(P27)/tn:null)}<td>${fmtN(sum(Object.values(K2).map(x=>x.one)))}</td><td>${fmtN(sum(Object.values(K2).map(x=>x.two)))}</td><td>${fmtN(sum(Object.values(K2).map(x=>x.none)))}</td></tr></tbody></table></div>
-   <p class="note">2027B coach pay and rent are the planner's own, as on 2027 Goals (his Q18: the planner's cost is kept), in whole dollars nudged to add up as above. The plan carries no Loss Damage Waiver cost in 2027B; 2026 holds $${fmtN(sum(Pldw))} of it, Jan-Oct. 2026 coaches: the class data, sheet Sergio 2026, each class over 6 students that sat, counted by the different coaches named on its students; a second coach who signed no student does not show; "no coach named" is a class with no coach on any student.</p>`;
+   <p class="note">2027B coach pay and rent are the planner's own (his Q18: the planner's cost is kept), to the cent; the 2027 Goals tab shows the same figures rounded to the dollar. Where rounding to the cent leaves a cent's gap, the largest month or range moves by a cent so the tables add up. The plan carries no Loss Damage Waiver cost in 2027B; 2026 holds ${fmtCents(sum(Pldw))} of it, Jan-Oct. 2026 coaches: the class data, sheet Sergio 2026, each class over 6 students that sat, counted by the different coaches named on its students; a second coach who signed no student does not show; "no coach named" is a class with no coach on any student.</p>`;
   box.appendChild(c8);
   const S=COGS26.src;
   box.appendChild(el("p",{class:"note"},`Sources. GL: ${esc(S.gl)} (md5 ${S.gl_md5}), store PowerU, accounts ending -30, 2026 dates: coach pay 660xx, 661xx, 662xx, 66300, 66400, 66450, 66600; Loss Damage Waiver cost 67700; rent 785xx; coach-related pay: 72210, 72300, and the coach payroll entry's part of 72200. Account names and ranges: ${esc(S.map)} (md5 ${S.map_md5}). Book: the budget book's 2026 rows 16 (Cost of Sales) and 17 (Rent), whose months equal Book 02 round 24, sheet PRU P&L, rows 124 and 125, to the cent. Storage: GL account 78511 and the V3 log, sheet 26 Rent Schedule, for Manassas Mall; the planner's rate table for the plan's figures. Classes and students for cost per class: Rick's 2026 detail by site, the page's 2026 data block, from job 21's out_2026_TEST4.json (md5 3e266bdf), as on 2027 Goals. Coaches named: Sergio PRU Class Data.xlsx, sheet Sergio 2026, the job 17 copy (md5 ${S.cd_md5}), not the copy 2027 Goals counts weekends from (md5 3b6c9682); Class Code, First Date, Site, Status and the three Instructor columns only.`));
@@ -207,7 +215,7 @@ function renderCOGSIn(box){
 '''
 swap('function renderGP(){', COGS_JS + 'function renderGP(){')
 # 4. the test hook
-swap('window.__PRU_TEST__={gapShare26,', 'window.__PRU_TEST__={cogsData,cogs26Units,COGS26,cogsR1,cogsDev:()=>COGSDEV,gapShare26,')
+swap('window.__PRU_TEST__={gapShare26,', 'window.__PRU_TEST__={cogsData,cogs26Units,COGS26,cogsR1,cogsDev:()=>COGSDEV/100,gapShare26,')
 
 b = t.encode("utf-8")
 h = hashlib.md5(b).hexdigest()
