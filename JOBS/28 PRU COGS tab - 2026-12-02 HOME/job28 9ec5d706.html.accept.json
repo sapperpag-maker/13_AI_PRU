@@ -1,0 +1,27 @@
+{
+ "tab": "pru-planner",
+ "page_md5": "9ec5d70646eb5750ad942f32751e1ce5",
+ "data_date": "2026-11-30",
+ "sources": [
+  {
+   "path": "C:\\AI_Building\\AI_PRU\\JOBS\\27 PRU ARC 2026 is the 11 paid - 2026-12-01 HOME\\job27 0d7e6227.html",
+   "md5": "0d7e622707d1a18f956750acbd58ffe6"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_PRU\\JOBS\\28 PRU COGS tab - 2026-12-02 HOME\\build_j28.py",
+   "md5": "87b108942dd715beaea4f99ec88a3359"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-03 PRU job 28 COGS tab - ANGIE-HOME-6ee23baf\\cogs_by_range.json",
+   "md5": "0783fd9997dfeec2dfda2e990cd0c60a"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-03 PRU job 28 COGS tab - ANGIE-HOME-6ee23baf\\coach_counts.json",
+   "md5": "3c5c39b44c86421fd88f1d9cf181111d"
+  }
+ ],
+ "accepted": {
+  "words": "Yes, accept it (Recommended)",
+  "where": "Angie PRU desk (6ee23baf), question 36, 2026-12-04"
+ }
+}
