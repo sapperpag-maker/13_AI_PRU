@@ -56,10 +56,10 @@ assert all(abs(sum(c[i] for c in unpa.values()) - grp["coach"][UNP][i]) < 0.005 
 assert set(course) == {s for s in grp["coach"] if s != UNP and any(abs(x) > 0.005 for x in grp["coach"][s])}
 # round 3, his Q23: Manassas Mall storage = $650 a month inside 78511-30; each Jan-Oct month must be 650 + whole $375 weekends
 mm = G["accounts"]["78511"]["m"]
-assert all(abs((mm[i] - 650) / 375 - round((mm[i] - 650) / 375)) < 1e-9 and mm[i] > 650 for i in range(10)), mm
+assert all(abs((mm[i] - 650) / 375 - round((mm[i] - 650) / 375)) < 1e-9 and mm[i] > 650 for i in range(12)), mm  # round 4, his Q24: Nov and Dec are posted too
 for a, rate in (("78502", 925), ("78518", 715)):  # Woodbridge, Clarksburg: whole weekends only, no storage
     assert all(abs(x / rate - round(x / rate)) < 1e-9 for x in G["accounts"][a]["m"][:10]), a
-storage = {"Manassas Mall": [650.0] * 10 + [0.0, 0.0]}
+storage = {"Manassas Mall": [650.0] * 12}  # his Q24 "Fix both, check again": Nov and Dec as posted in the GL
 data = {"months": 10, "storage": storage,
         "actual": {"coach": grp["coach"], "ldw": grp["ldw"][UNP], "rent": grp["rent"]},
         "course": course, "unplaced": unpa,
@@ -90,7 +90,7 @@ function cogsData(){const Y=EXTRA.years,A=COGS26.actual,NA=COGS26.months,b16=Y[1
   const cos=MON.map((_,m)=>coachAll[m]+ldw[m]+cosF[m]),rent=MON.map((_,m)=>rentAll[m]+rentF[m]);
   return {NA,b16,b17,coachR,coachU:act(A.coach[UNP]),coachAll,ldw,cosF,rentR,rentU:act(A.rent[UNP]),rentAll,rentF,cos,rent,total:MON.map((_,m)=>cos[m]+rent[m])};}
 function cogs26Units(){const NA=COGS26.months,o={};SITES.forEach(s=>{o[s]={cls:0,n:0,bcls:0,bn:0};});
-  J21D.forEach(x=>{if(x[0]!==2026||MON.indexOf(x[4])<0||MON.indexOf(x[4])>=NA)return;const s=SITES.find(q=>SITE_RANGE[q]===J21R(x));if(!s)return;const b=x[2]==="2-Wheel"||x[2]==="3-Wheel";
+  J21D.forEach(x=>{if(x[0]!==2026||MON.indexOf(x[4])<0||MON.indexOf(x[4])>=NA)return;const s=SITES.find(q=>SITE_RANGE[q]===SITE_RANGE[x[3]]);if(!s)return;const b=x[2]==="2-Wheel"||x[2]==="3-Wheel";
     if(x[1]==="classes"){o[s].cls+=x[5];if(b)o[s].bcls+=x[5];}else if(x[1]==="students"){o[s].n+=x[5];if(b)o[s].bn+=x[5];}});
   return o;}
 function renderCOGS(){
@@ -126,9 +126,9 @@ function renderCOGS(){
   // round 3, checker findings 1-3 and his Q23 "Yes, fix it now": storage paid in 2026 is Manassas Mall's $650 a month inside 78511 (the build
   // checks each month is $650 plus whole $375 weekends); Woodbridge and Clarksburg storage is on the plan's rate table but no 2026 payment was found.
   const st=el("div",{class:"card"}),SP=COGS26.storage,SR=SITES.filter(s=>storageOf(s)||SP[s]),spm=MON.map((_,m)=>sum(Object.values(SP).map(a=>a[m])));
-  st.innerHTML=`<div class="ct">Storage, 2026 (memo: inside the rent above, not added again)</div><div class="tw grid12"><table>${head("2026")}<tbody>${Object.keys(SP).map(s=>tr(RN(s)+", inside its rent account",SP[s])).join("")}${tr("Storage paid",spm,true)}</tbody></table></div>
-   <div class="tw"><table><thead><tr><th>Range</th><th>Paid 2026 Jan-Oct (GL)</th><th>Storage a year on the plan</th><th></th></tr></thead><tbody>${SR.map(s=>`<tr><td>${esc(RN(s))}</td>${td(SP[s]?sum(SP[s]):0)}${td(storageOf(s))}<td>${SP[s]?"paid inside its rent account":"no 2026 payment found"}</td></tr>`).join("")}</tbody></table></div>
-   <p class="note">Manassas Mall: rent account 78511 carries $650 a month above its weekend rentals, matching the V3 log's 26 Rent Schedule ("Storage $650"). Woodbridge and Clarksburg: their rent accounts hold only whole weekends ($925 and $715), and no 2026 ledger line names storage (Rick, 2026-12-03); their storage stands only on the plan's rate table. Nov and Dec sit inside the Book's rent forecast, not split.</p>`;
+  st.innerHTML=`<div class="ct">Storage, 2026 (memo: inside the rent above, not added again)</div><div class="tw grid12"><table>${head("2026",true)}<tbody>${Object.keys(SP).map(s=>tr(RN(s)+", inside its rent account",SP[s])).join("")}${tr("Storage paid",spm,true)}</tbody></table></div>
+   <div class="tw"><table><thead><tr><th>Range</th><th>Paid 2026 (GL)</th><th>Storage a year on the plan</th><th></th></tr></thead><tbody>${SR.map(s=>`<tr><td>${esc(RN(s))}</td>${td(SP[s]?sum(SP[s]):0)}${td(storageOf(s))}<td>${SP[s]?"paid inside its rent account":"no 2026 payment found"}</td></tr>`).join("")}</tbody></table></div>
+   <p class="note">Manassas Mall: rent account 78511 carries $650 a month above its weekend rentals, matching the V3 log's 26 Rent Schedule ("Storage $650"). Woodbridge and Clarksburg: their rent accounts hold only whole weekends ($925 and $715), and no 2026 ledger line names storage (Rick, 2026-12-03); their storage stands only on the plan's rate table. All 12 months are posted in the GL, Nov and Dec included; on the cards above, Nov and Dec rent is the Book's forecast, not split.</p>`;
   box.appendChild(st);
   // round 2, checker finding 5: each cost over the classes it pays for. BRC coach pay (Two and Three Wheel accounts) over 2-Wheel and 3-Wheel
   // classes and students; rent over all the range's classes and students; ARC pay and the accounts naming no range are left out, and said so.
@@ -136,7 +136,7 @@ function renderCOGS(){
   const pc=el("div",{class:"card"}),pr=SITES.map(s=>{const r=(D.rentR[s]?sum(D.rentR[s]):0),u=U[s],c=bp(s);return {s,c,r,u,cpc:dv(c,u.bcls),rpc:dv(r,u.cls),cps:dv(c,u.bn),rps:dv(r,u.n)};}).filter(x=>x.c||x.r||x.u.cls).sort((a,b)=>(b.c+b.r)-(a.c+a.r));
   pc.innerHTML=`<div class="ct">Cost per class and per student by range, 2026 Jan-Oct</div><div class="tw"><table><thead><tr><th>Range</th><th>BRC coach pay</th><th>BRC classes</th><th>Coach per BRC class</th><th>Rent</th><th>All classes</th><th>Rent per class</th><th>Cost per BRC class</th><th>Cost per BRC student</th></tr></thead><tbody>
    ${pr.map(x=>`<tr><td>${esc(RN(x.s))}</td>${td(x.c)}<td>${fmtK(x.u.bcls)}</td>${dc(x.cpc)}${td(x.r)}<td>${fmtK(x.u.cls)}</td>${dc(x.rpc)}${dc(ad(x.cpc,x.rpc))}${dc(ad(x.cps,x.rps))}</tr>`).join("")}</tbody></table></div>
-   <p class="note">BRC coach pay is the range's Two Wheel BRC and Three Wheel BRC accounts, divided by its 2-Wheel and 3-Wheel classes (and students). Rent is the range's rent account, divided by all its classes (and students), BRC2 and First Ride included, since they use the same range. Cost per BRC class = coach per BRC class + rent per class; cost per BRC student the same, per student. ARC pay and the coach pay naming no range (BRC2, HD Academy, Other, Cancellations) are left out. Classes and students: Rick's 2026 detail by site, Jan-Oct, as on 2027 Goals.</p>`;
+   <p class="note">BRC coach pay is the range's Two Wheel BRC and Three Wheel BRC accounts, divided by its 2-Wheel and 3-Wheel classes (and students). Rent is the range's rent account, divided by all its classes (and students), BRC2, First Ride and ARC included, since they use the same range. Cost per BRC class = coach per BRC class + rent per class; cost per BRC student the same, per student. ARC pay and the coach pay naming no range (BRC2, HD Academy, Other, Cancellations) are left out. Classes and students: Rick's 2026 detail by site, Jan-Oct, as on 2027 Goals.</p>`;
   box.appendChild(pc);
   const bl=el("div",{class:"card"}),B=COGS26.below,bt=MON.map((_,m)=>sum(Object.values(B).map(a=>m<NA?a[m]:0)));
   bl.innerHTML=`<div class="ct">Coach-related pay outside cost of goods sold, 2026</div><div class="tw grid12"><table>${head("2026",true)}<tbody>${tr("QA pay (72210)",MON.map((_,m)=>m<NA?B["72210"][m]:0))}${tr("Site manager pay (72300)",MON.map((_,m)=>m<NA?B["72300"][m]:0))}${tr("Other coach pay (72200)",MON.map((_,m)=>m<NA?B["72200"][m]:0))}${tr("Total",bt,true)}</tbody></table></div>
