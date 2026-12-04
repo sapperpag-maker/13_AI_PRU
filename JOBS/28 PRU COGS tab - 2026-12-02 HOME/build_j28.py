@@ -54,7 +54,13 @@ for s, cs in course.items():  # each range's courses add to its coach pay, every
     assert all(abs(sum(c[i] for c in cs.values()) - grp["coach"][s][i]) < 0.005 for i in range(12)), s
 assert all(abs(sum(c[i] for c in unpa.values()) - grp["coach"][UNP][i]) < 0.005 for i in range(12))
 assert set(course) == {s for s in grp["coach"] if s != UNP and any(abs(x) > 0.005 for x in grp["coach"][s])}
-data = {"months": 10,
+# round 3, his Q23: Manassas Mall storage = $650 a month inside 78511-30; each Jan-Oct month must be 650 + whole $375 weekends
+mm = G["accounts"]["78511"]["m"]
+assert all(abs((mm[i] - 650) / 375 - round((mm[i] - 650) / 375)) < 1e-9 and mm[i] > 650 for i in range(10)), mm
+for a, rate in (("78502", 925), ("78518", 715)):  # Woodbridge, Clarksburg: whole weekends only, no storage
+    assert all(abs(x / rate - round(x / rate)) < 1e-9 for x in G["accounts"][a]["m"][:10]), a
+storage = {"Manassas Mall": [650.0] * 10 + [0.0, 0.0]}
+data = {"months": 10, "storage": storage,
         "actual": {"coach": grp["coach"], "ldw": grp["ldw"][UNP], "rent": grp["rent"]},
         "course": course, "unplaced": unpa,
         "below": G["below"], "coaches26": two,
@@ -116,10 +122,13 @@ function renderCOGS(){
    <p class="note">Each column is the range's own GL account for that course in Rick's account map: Two Wheel BRC 660xx, Three Wheel BRC 661xx, ARC 662xx. BRC2, HD Academy, Other and Cancellations each have one account that names no range.</p>`;
   box.appendChild(cc);
   box.appendChild(byR("Range rent by range, 2026",D.rentR,D.rentU,"Rent-Other (78545), "+UNP.toLowerCase(),[["Forecast (Book), not placed on a range",D.rentF]],D.rent,
-    "Each range's rent is its own GL rent account (785xx). The GL has no storage account: storage is paid inside these accounts and Rent-Other."));
-  const st=el("div",{class:"card"});const SR=SITES.filter(s=>storageOf(s));
-  st.innerHTML=`<div class="ct">Storage, from the rent schedule (memo)</div><div class="tw"><table><thead><tr><th>Range</th><th>Storage a year</th></tr></thead><tbody>${SR.map(s=>`<tr><td>${esc(RN(s))}</td>${td(storageOf(s))}</tr>`).join("")}<tr class="tot"><td>Total</td>${td(sum(SR.map(storageOf)))}</tr></tbody></table></div>
-   <p class="note">Storage fees from the V3 log, sheet 26 Rent Schedule (${esc(R3.srcLog||EXTRA.srcLog||"")}). Not a GL account and not added again: it is inside the rent above.</p>`;
+    "Each range's rent is its own GL rent account (785xx). The GL has no storage account."));
+  // round 3, checker findings 1-3 and his Q23 "Yes, fix it now": storage paid in 2026 is Manassas Mall's $650 a month inside 78511 (the build
+  // checks each month is $650 plus whole $375 weekends); Woodbridge and Clarksburg storage is on the plan's rate table but no 2026 payment was found.
+  const st=el("div",{class:"card"}),SP=COGS26.storage,SR=SITES.filter(s=>storageOf(s)||SP[s]),spm=MON.map((_,m)=>sum(Object.values(SP).map(a=>a[m])));
+  st.innerHTML=`<div class="ct">Storage, 2026 (memo: inside the rent above, not added again)</div><div class="tw grid12"><table>${head("2026")}<tbody>${Object.keys(SP).map(s=>tr(RN(s)+", inside its rent account",SP[s])).join("")}${tr("Storage paid",spm,true)}</tbody></table></div>
+   <div class="tw"><table><thead><tr><th>Range</th><th>Paid 2026 Jan-Oct (GL)</th><th>Storage a year on the plan</th><th></th></tr></thead><tbody>${SR.map(s=>`<tr><td>${esc(RN(s))}</td>${td(SP[s]?sum(SP[s]):0)}${td(storageOf(s))}<td>${SP[s]?"paid inside its rent account":"no 2026 payment found"}</td></tr>`).join("")}</tbody></table></div>
+   <p class="note">Manassas Mall: rent account 78511 carries $650 a month above its weekend rentals, matching the V3 log's 26 Rent Schedule ("Storage $650"). Woodbridge and Clarksburg: their rent accounts hold only whole weekends ($925 and $715), and no 2026 ledger line names storage (Rick, 2026-12-03); their storage stands only on the plan's rate table. Nov and Dec sit inside the Book's rent forecast, not split.</p>`;
   box.appendChild(st);
   // round 2, checker finding 5: each cost over the classes it pays for. BRC coach pay (Two and Three Wheel accounts) over 2-Wheel and 3-Wheel
   // classes and students; rent over all the range's classes and students; ARC pay and the accounts naming no range are left out, and said so.
@@ -143,7 +152,7 @@ function renderCOGS(){
    <p class="note">2027B coach pay and rent are the planner's own, as on 2027 Goals (his Q18: the planner's cost is kept). The plan carries no Loss Damage Waiver cost in 2027B; 2026 holds $${fmtN(RH(sum(D.ldw)))} of it, Jan-Oct. 2026 coaches: the class data, sheet Sergio 2026, each class over 6 students that sat, counted by the different coaches named on its students; a second coach who signed no student does not show; "no coach named" is a class with no coach on any student.</p>`;
   box.appendChild(c8);
   const S=COGS26.src;
-  box.appendChild(el("p",{class:"note"},`Sources. GL: ${esc(S.gl)} (md5 ${S.gl_md5}), store PowerU, accounts ending -30, 2026 dates. Account names and ranges: ${esc(S.map)} (md5 ${S.map_md5}). Book: the budget book's 2026 rows 16 (Cost of Sales) and 17 (Rent), whose months equal Book 02 round 24, sheet PRU P&L, rows 124 and 125, to the cent. Storage: the planner's rate table (EXTRA r3); the V3 log, sheet 26 Rent Schedule, holds Manassas Mall's only. Classes and students for cost per class: Rick's 2026 detail by site, the page's 2026 data block, from job 21's out_2026_TEST4.json (md5 3e266bdf), as on 2027 Goals. Coaches named: Sergio PRU Class Data.xlsx, sheet Sergio 2026, the job 17 copy (md5 ${S.cd_md5}), not the copy 2027 Goals counts weekends from (md5 3b6c9682); Class Code, First Date, Site, Status and the three Instructor columns only.`));
+  box.appendChild(el("p",{class:"note"},`Sources. GL: ${esc(S.gl)} (md5 ${S.gl_md5}), store PowerU, accounts ending -30, 2026 dates. Account names and ranges: ${esc(S.map)} (md5 ${S.map_md5}). Book: the budget book's 2026 rows 16 (Cost of Sales) and 17 (Rent), whose months equal Book 02 round 24, sheet PRU P&L, rows 124 and 125, to the cent. Storage: GL account 78511 and the V3 log, sheet 26 Rent Schedule, for Manassas Mall; the planner's rate table for the plan's figures. Classes and students for cost per class: Rick's 2026 detail by site, the page's 2026 data block, from job 21's out_2026_TEST4.json (md5 3e266bdf), as on 2027 Goals. Coaches named: Sergio PRU Class Data.xlsx, sheet Sergio 2026, the job 17 copy (md5 ${S.cd_md5}), not the copy 2027 Goals counts weekends from (md5 3b6c9682); Class Code, First Date, Site, Status and the three Instructor columns only.`));
   return box;}
 '''
 swap('function renderGP(){', COGS_JS + 'function renderGP(){')
