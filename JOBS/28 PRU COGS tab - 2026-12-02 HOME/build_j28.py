@@ -60,6 +60,16 @@ assert all(abs((mm[i] - 650) / 375 - round((mm[i] - 650) / 375)) < 1e-9 and mm[i
 for a, rate in (("78502", 925), ("78518", 715)):  # Woodbridge, Clarksburg: whole weekends only, no storage
     assert all(abs(x / rate - round(x / rate)) < 1e-9 for x in G["accounts"][a]["m"][:10]), a
 storage = {"Manassas Mall": [650.0] * 12}  # his Q24 "Fix both, check again": Nov and Dec as posted in the GL
+# round 7, LAWYER round 2 finding 1 and his answer "Fix it, then recheck (Recommended)" (LAWYER's question 30): the storage note's weekend
+# rates come from the GL: each account's rate is the greatest common divisor, in cents, of its Jan-Oct months
+import math
+weekend = {}
+for s, a, rate in (("Woodbridge", "78502", 925), ("Clarksburg", "78518", 715)):
+    g = 0
+    for x in G["accounts"][a]["m"][:10]:
+        g = math.gcd(g, round(x * 100))
+    assert g == rate * 100, (a, g)  # the check above, from the GL
+    weekend[s] = g / 100
 # round 5, LAWYER finding 2 and his Q29 "Take them out": the page holds Jan-Oct only (no number it does not print); Nov and Dec rent posted
 # so far is kept as its two sums, printed in card 1's note
 NA = 10
@@ -69,7 +79,7 @@ cutd = lambda o: {k: cut(v) for k, v in o.items()}
 live = lambda o: {k: cut(v) for k, v in o.items() if k == UNP or any(abs(x) > 0.005 for x in v[:NA])}
 rent_posted = [round(sum(v[i] for v in grp["rent"].values()), 2) for i in (10, 11)]
 assert rent_posted == [11614.95, 6232.95], rent_posted
-data = {"months": NA, "storage": storage, "rentPosted": rent_posted,
+data = {"months": NA, "storage": storage, "weekend": weekend, "rentPosted": rent_posted,
         "actual": {"coach": live(grp["coach"]), "ldw": cut(grp["ldw"][UNP]), "rent": live(grp["rent"])},
         "course": {s: {n: round(sum(a[:NA]), 2) for n, a in c.items()} for s, c in course.items()},
         "unplaced": {k: round(sum(a[:NA]), 2) for k, a in unpa.items()},
@@ -183,7 +193,7 @@ function renderCOGSIn(box){
   const st=el("div",{class:"card"}),SP=KO(COGS26.storage),SR=SITES.filter(s=>storageOf(s)||SP[s]),spm=MON.map((_,m)=>sum(Object.values(SP).map(a=>a[m])));
   st.innerHTML=`<div class="ct">Storage, 2026 (memo: inside the rent above, not added again)</div><div class="tw grid12"><table>${head("2026",true)}<tbody>${Object.keys(SP).map(s=>tr(RN(s)+", inside its rent account",SP[s])).join("")}${tr("Storage paid",spm,true)}</tbody></table></div>
    <div class="tw"><table><thead><tr><th>Range</th><th>Paid 2026 (GL)</th><th>Storage a year on the plan</th><th></th></tr></thead><tbody>${SR.map(s=>`<tr><td>${esc(RN(s))}</td>${td(SP[s]?sum(SP[s]):0)}${td(KC(storageOf(s)))}<td>${SP[s]?"paid inside its rent account":"no 2026 payment found"}</td></tr>`).join("")}</tbody></table></div>
-   <p class="note">Manassas Mall: rent account 78511 carries $650 a month above its weekend rentals, matching the V3 log's 26 Rent Schedule ("Storage $650"). Woodbridge and Clarksburg: their rent accounts hold only whole weekends ($925 and $715), and no 2026 ledger line names storage (Rick, 2026-12-03); their storage stands only on the plan's rate table. All 12 months are posted in the GL, Nov and Dec included; on the cards above, Nov and Dec rent is the Book's forecast, not split.</p>`;
+   <p class="note">Manassas Mall: rent account 78511 carries ${fmtCents(SP["Manassas Mall"][0])} a month above its weekend rentals, matching the storage line of the V3 log's 26 Rent Schedule. Woodbridge and Clarksburg: their rent accounts hold only whole weekends (${fmtCents(KC(COGS26.weekend["Woodbridge"]))} and ${fmtCents(KC(COGS26.weekend["Clarksburg"]))}), and no 2026 ledger line names storage (Rick, 2026-12-03); their storage stands only on the plan's rate table. All 12 months are posted in the GL, Nov and Dec included; on the cards above, Nov and Dec rent is the Book's forecast, not split.</p>`;
   box.appendChild(st);
   // round 2, checker finding 5: each cost over the classes it pays for, from the printed figures above. BRC coach pay (Two and Three Wheel) over
   // 2-Wheel and 3-Wheel classes and students; rent over all the range's classes and students; ARC pay and the accounts naming no range are left out.
