@@ -1,0 +1,30 @@
+# Job 16 goal: the PRU business tracker
+
+His words, Angie's chat, 2026-11-25: "Actual vs Budget should compare students #, Sales $, GP ($ and %), Classes. By range and by class. So this will be job 16." His question 22: "Its own page".
+His words, Angie's chat, 2026-12-15: "Now we need to start using a tracker. Budget goals vs 2027 actual. You need a new page for this tool. Actual 2026, budget 2027, actual 2027. Same structure and organization as the goal page."
+His answers, 2026-12-15: Q6 "Yes, it is job 16 (Recommended)"; Q7 "Weekly Class Data file (Recommended)"; Q8 "PRU 2027 planner" (the layout to copy); Q9 "Yes, that's the goal (Recommended)".
+His words, 2026-12-15, later: "The PRU Weekly dashboard doesn't work as it is. So that page must be converted into the "PRU business tracker". The layout, design, page and tabs, copy from the planner. The data, is going to be 2026 actual, vs 2027 actual, vs 2027B".
+
+## What the finished piece shows
+
+The ONE VIEW page `pru-dashboard` (today the PRU weekly dashboard, job 17) becomes the "PRU business tracker". Its layout, design and tabs are copied from the live PRU 2027 Planner (job 28, `job28 9ec5d706.html`): the same tabs, in the same order, with the same rows. Each row shows three columns: 2026 Actual, 2027 Actual and 2027B. The measures are students, sales $, GP $ and %, and classes, by range and by class. It is read-only: no edit boxes. Its readers stay the page's readers today.
+
+- 2026 Actual: from his weekly Class Data file, cancelled classes left out (job 17's rule).
+- 2027B: his saved plan on the live planner, figure for figure.
+- 2027 Actual: from each week's Class Data file in PRU ANALYSIS, 01 Weekly data. It stays blank until January's first file. GP uses the 2027B cost rates until the books close each month.
+
+His words, 2026-12-15, with a picture of the weekly dashboard's Coaches tab: "Coaches tab is fine. But i need to be able to filter by the year as well". The tracker keeps the dashboard's Coaches tab as it is (coach picker; students, all rows / students tested / pass rate; the weekly chart) and adds a year filter.
+
+2026 Actual runs to the newest Class Data file's last week until the year closes. This was Angie's pick; Q11 was put to him and he did not answer it.
+
+His answer, Q12, 2026-12-15, to this revised goal: "Yes, build it (Recommended)".
+His answers, 2026-12-15: Q13 "Four, no New initiatives (Recommended)": the tabs are Students and Classes, Prices, 2027 Goals and Cost of goods sold from the planner, plus Coaches. Q14 "Class Data file everywhere": 2026 Actual and 2027 Actual come from the weekly Class Data file on every tab, not the Manual Log.
+
+## The tests that say so
+
+1. Every tab and row of the live planner is on the tracker, in the same order, and there are no extra rows. The title reads "PRU business tracker".
+2. Every 2027B figure equals the same cell on the live planner.
+3. Every 2026 Actual figure equals a fresh count from the Class Data file, with cancelled rows left out.
+4. Every 2027 Actual cell is blank until a 2027 file exists. A test file with one planted 2027 class moves exactly that class's row, its range and the totals.
+5. GP % equals GP $ divided by sales $ in every row, in every column.
+6. The Coaches tab shows the same figures as the live dashboard's Coaches tab, from the same file. With a year picked, every card and the chart show that year only, and each year's figures equal a fresh count.
