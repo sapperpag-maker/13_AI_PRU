@@ -22,7 +22,7 @@ His answers, 2026-12-15: Q13 "Four, no New initiatives (Recommended)": the tabs 
 
 ## The tests that say so
 
-1. Every tab and row of the live planner is on the tracker, in the same order, and there are no extra rows. The title reads "PRU business tracker".
+1. Every tab and row of the live planner is on the tracker, in the same order, and there are no extra rows. The title reads "PRU business tracker". His Q17, 2026-12-15, "Leave them out (Recommended)": the planner's range tabs Hagerstown (MD), Waldorf - St. Charles Town Center (MD) and Winchester - Apple Blossom (2025 figures only, no 2026 or 2027 classes) are left out; every other range tab is the planner's, in its order.
 2. Every 2027B figure equals the same cell on the live planner.
 3. Every 2026 Actual figure equals a fresh count from the Class Data file, with cancelled rows left out.
 4. Every 2027 Actual cell is blank until a 2027 file exists. A test file with one planted 2027 class moves exactly that class's row, its range and the totals.

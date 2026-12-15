@@ -5,7 +5,14 @@ Bench: C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 
 - 2026-12-15 12:38:40 - goal and plan written and sent; his Q9 yes; job 30 dropped by his later words; goal revised (pru-dashboard becomes "PRU business tracker", Coaches tab kept with a year filter); his Q12 yes; Q13 four tabs; Q14 Class Data everywhere.
 - 2026-12-15 13:07:45 - bench made; copied in: job28 9ec5d706.html (the live planner), job17 0fcfb06e.html (the live dashboard), Sergio PRU Class Data 12-15.xlsx (md5 965d81ad, 4,470,559 bytes).
 
+- 2026-12-15 13:15 - tracker_count.py written and run on the 12-15 file: actuals.json (md5 775a5551, 14,945 bytes). Checks against job 17's own tests (OWN TESTS r1.md lines 13 and 20): 2024 595 classes, $1,532,390 fees; 2025 602, $1,535,475: both equal. 2026: 520 classes, 7 cancelled, $1,579,732 fees, 4,350 students.
+
+- 2026-12-15 13:53:00 - page built: job16 f8496bbe.html; own tests r1 TEST: PASS after his Q17 "Leave them out (Recommended)" (OWN TESTS r1.md). Next: the blind check.
+
 ## What was found
+
+- BAD NEWS: the 12-15 file holds less 2026 than the 11-26 file did: fees $1,579,732 against $1,588,136 (-$8,404), classes 520 against 522, cancelled 7 against 9, though it runs 4 weeks further. Source: tracker_count.py's print on the 12-15 file; job 17 OWN TESTS r1.md line 13 for the 11-26 file. TRACED 2026-12-15 (diff26.py, the bench's diff26.txt, 2026 Demand Analysis row by row): the whole -$8,404 is one row gone plus December bookings. The old file had a row "RESCH" at site CPSWB, week ending 2026-12-27, 52 students, $14,652; the new file has no such row. Other changes add $6,248, mostly December classes filling up (e.g. Manassas Mall week ending 12-13, +$2,653). Two cancelled rows left the file (Colonial Heights 10-11, Manassas Mall First Ride 11-22), so cancelled went 9 to 7.
+- Sites with no 2026 range (WALDORF, WALDORF2, WINAPP2, WINAPP3, HAGERTWN: 2024-25 rows only) stand at ARC and Other; the tracker shows 2026 and 2027 only.
 
 - Job 17's last count script (pru15_count.py c8f43289, cancelled classes out) is gone: its bench was emptied 2026-12-01. Only job 15's 16d75431 is on disk (bench W25). The cancelled-class rule is rebuilt from job 17's GOAL.md and checked against the live page 0fcfb06e's figures.
 - The class data file 12-15, sheets "<year> Demand Analysis": 2024 654 class rows, last week ending 2024-12-22; 2025 739, 2025-12-21; 2026 578, 2026-12-20 (classes booked ahead count; cancelled ones go out by job 17's rule). Counted by cd_vals.py (scratchpad).

@@ -1,0 +1,10 @@
+T1 tabs ['Students and Classes', 'Prices', '2027 Goals', 'Cost of goods sold', 'Coaches'] | range tabs 10 same as the planner's
+T2 2027B figures checked against the planner: 273
+T3 2026 Actual cells checked against the fresh count: 1476 | fresh totals: students 4350.0 fees 1579732.0 classes 520
+T4 planted 2027 series checked: 198 | cost per class Fairfax 2027B 1482.4
+T5 margins checked: 33
+T6 2024: picked 5120 rows, 4307 tested, pass 0.9129; compared (weeks 1-50) 5084 rows
+T6 2025: picked 4670 rows, 3929 tested, pass 0.9132; compared (weeks 1-50) 4657 rows
+T6 2026: picked 4658 rows, 3842 tested, pass 0.9144; compared (weeks 1-50) 4658 rows
+failures 0
+TEST: PASS
