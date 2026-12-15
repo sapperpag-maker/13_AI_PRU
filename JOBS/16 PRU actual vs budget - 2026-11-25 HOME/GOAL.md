@@ -20,9 +20,15 @@ His words, 2026-12-15, with a picture of the weekly dashboard's Coaches tab: "Co
 His answer, Q12, 2026-12-15, to this revised goal: "Yes, build it (Recommended)".
 His answers, 2026-12-15: Q13 "Four, no New initiatives (Recommended)": the tabs are Students and Classes, Prices, 2027 Goals and Cost of goods sold from the planner, plus Coaches. Q14 "Class Data file everywhere": 2026 Actual and 2027 Actual come from the weekly Class Data file on every tab, not the Manual Log.
 
+His answers, 2026-12-15, after the blind check r1 failed (12 findings):
+- Q18 "Tracker layout, change the goal (Recommended)": the tracker keeps its own tables (2026 Actual, 2027 Actual and 2027B side by side) under the planner's look, tabs and range tabs; it does not copy the planner's rows. Test 1 reads so.
+- Q19 "Include bookings": Actual counts every class in the file, held or booked; the months after the file's last week are marked as bookings.
+- Q20 "Full year always": the page opens on the full year; the Months box picks fewer.
+Each class is counted in the month of its first day, as 2027B counts classes (blind check r1 finding 8).
+
 ## The tests that say so
 
-1. Every tab and row of the live planner is on the tracker, in the same order, and there are no extra rows. The title reads "PRU business tracker". His Q17, 2026-12-15, "Leave them out (Recommended)": the planner's range tabs Hagerstown (MD), Waldorf - St. Charles Town Center (MD) and Winchester - Apple Blossom (2025 figures only, no 2026 or 2027 classes) are left out; every other range tab is the planner's, in its order.
+1. (His Q18 replaces "every tab and row".) The tracker has the planner's look, its tabs Students and Classes, Prices, 2027 Goals and Cost of goods sold (his Q13) plus Coaches, and its range tabs in its order; the 2027 Goals tab lists Total first, then the ranges in the planner's order, then Loss Damage Waiver and other parts, then the total with it, which equals the planner's. The title reads "PRU business tracker". His Q17, 2026-12-15, "Leave them out (Recommended)": the planner's range tabs Hagerstown (MD), Waldorf - St. Charles Town Center (MD) and Winchester - Apple Blossom (2025 figures only, no 2026 or 2027 classes) are left out; every other range tab is the planner's, in its order.
 2. Every 2027B figure equals the same cell on the live planner.
 3. Every 2026 Actual figure equals a fresh count from the Class Data file, with cancelled rows left out.
 4. Every 2027 Actual cell is blank until a 2027 file exists. A test file with one planted 2027 class moves exactly that class's row, its range and the totals.

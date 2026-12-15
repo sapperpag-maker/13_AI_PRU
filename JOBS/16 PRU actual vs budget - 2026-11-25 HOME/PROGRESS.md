@@ -9,6 +9,8 @@ Bench: C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 
 
 - 2026-12-15 13:53:00 - page built: job16 f8496bbe.html; own tests r1 TEST: PASS after his Q17 "Leave them out (Recommended)" (OWN TESTS r1.md). Next: the blind check.
 
+- 2026-12-15 14:13:06 - blind check r1 FAIL, 12 findings (CHECKER r1 FINDINGS.md; failed check 1 of 2 before the grill-me stop). His Q18 "Tracker layout, change the goal (Recommended)", Q19 "Include bookings", Q20 "Full year always". Repaired: job16 388b434b.html; own tests r2 PASS (OWN TESTS r2.md). Next: the blind check r2.
+
 ## What was found
 
 - BAD NEWS: the 12-15 file holds less 2026 than the 11-26 file did: fees $1,579,732 against $1,588,136 (-$8,404), classes 520 against 522, cancelled 7 against 9, though it runs 4 weeks further. Source: tracker_count.py's print on the 12-15 file; job 17 OWN TESTS r1.md line 13 for the 11-26 file. TRACED 2026-12-15 (diff26.py, the bench's diff26.txt, 2026 Demand Analysis row by row): the whole -$8,404 is one row gone plus December bookings. The old file had a row "RESCH" at site CPSWB, week ending 2026-12-27, 52 students, $14,652; the new file has no such row. Other changes add $6,248, mostly December classes filling up (e.g. Manassas Mall week ending 12-13, +$2,653). Two cancelled rows left the file (Colonial Heights 10-11, Manassas Mall First Ride 11-22), so cancelled went 9 to 7.
