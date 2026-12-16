@@ -59,7 +59,16 @@ His jobs, waiting their turn. Nothing here starts until he says so.
 - 2026-12-04 OPEN, Angie: keep the bench `C:\AI_Building\AI_MISC\06 Benches\2026-12-03 PRU job 28 COGS tab - ANGIE-HOME-6ee23baf\` (never trash it): job28 9ec5d706.html.accept.json names its cogs_by_range.json and coach_counts.json. Close only when a rebuild's new record replaces it.
 - 2026-12-04 OPEN, Angie: LAWYER round 3 risks on job 28 (verdict `C:\AI_Building\AI_LAWYER\Office desk\Verdicts\2026-12-04 Angie PRU job 28 COGS tab round 3 - 9ec5d706.md`), his Q36 accepted with them open: (1) the Woodbridge and Clarksburg weekend rates are a greatest common divisor, which gives 2 or 4 times the rate on other month patterns; (2) Clarksburg's GL rent implies 21 weekends, the class data 23, and the Goals tab uses a lower rate; (3) the Manassas Mall storage match to the V3 log is unproved.
 - 2026-12-16 OPEN, Angie: keep the bench `C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 - ANGIE-HOME-8da50e18\` (never trash it): job16 31c363c5.html.accept.json names its class data, actuals.json, plan27.json and coach_new.json. Close only when a rebuild's new record replaces it.
-- 2026-12-16 OPEN, Angie: job 16 (live on ONE VIEW as pru-dashboard), accepted as is by his "Accept as is" (LAWYER's chat) and Q32, with these left for a later rebuild:
+- 2026-12-16 OPEN, Angie: job 16 round 2 page job16 38f11435.html, accepted as is by his Q39 (Angie second account, ANGIE-HOME-a68be4b0), go-live asked of the Brain through TEST B. Its leftovers, from the second account's checkpoint `C:\AI_Building\AI_MISC\05 Checkpoints\Angie Checkpoint\2026-12-16 13-49 Checkpoint Angie HOME ANGIE-HOME-a68be4b0.md`, section 4:
+  - Keep the round 1 bench (row above): the 38f11435 accept record names its workbook, actuals, plan27 and coach_new.
+  - Once the page is live, the second account trashes its own two benches: "2026-12-16 PRU job 16 round 2 - ANGIE-HOME-a68be4b0" and "2026-12-16 PRU job 16 r2 blind check - ANGIE-HOME-a68be4b0-CHK" (about 62 MB of Chrome profile, plus page copies showing coach names).
+  - LAWYER r2 notes: the total label reads "Jan to Jan" when January is picked; BRMHD counts under Other, while the planner has an HD class.
+  - The unused goals27 and coach_md5 fields, accepted as is by his Q39.
+  - build_tracker.py's usage line lists 7 arguments; it takes 8.
+  - A 2026 class whose week ends in 2027 would put a 2027 date in the 2026 header.
+  - An unknown course code goes to Other, but the note names only REPLC, SKRT and BRMHD.
+  - The checker's idea of one fixed "how to read this page" note: his to decide.
+- 2026-12-16 SUPERSEDED by round 2 (job16 38f11435, his Q34 "All 9 points (Recommended)"); kept for the record: job 16 (live on ONE VIEW as pru-dashboard), accepted as is by his "Accept as is" (LAWYER's chat) and Q32, with these left for a later rebuild:
   - LAWYER F1: the 2027 Goals card "Gross margin, class fees" shows "-" for 2027 with no reason.
   - LAWYER: Jan-Nov 2026 cost $572,715.50 prints $572,715 (3 cells).
   - LAWYER risks: no viewport tag, so a phone lays out at 980px; the chart ignores the Months box. Others are in the verdict `C:\AI_Building\AI_LAWYER\Office desk\Verdicts\2026-12-16 Angie job 16 PRU business tracker round 1 - 31c363c5.md`.
