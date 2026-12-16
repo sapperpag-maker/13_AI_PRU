@@ -14,6 +14,8 @@ Bench: C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 
 - 2026-12-15 21:13:19 - his Q23 "Yes, that" (year to date, same stretch of each year). Round 3 built: job16 f109f9a3.html; own tests r3 PASS (OWN TESTS r3.md). He was sent two pictures (a planted year-to-date example; the 2027 Goals tab). Blind check r3 launched.
 - 2026-12-15 - blind check r3 FAIL, 7 findings (CHECKER r3 FINDINGS.md). Third failed check: stopped, put to Sergio.
 - 2026-12-15 21:31:08 - his Q24 "Whole page to date (Recommended)", Q25 "Keep, say so". Round 4 built: job16 9820e77d.html; own tests r4 PASS (OWN TESTS r4.md). Blind check r4 launched; three FAILs so far, so a FAIL now comes with alternatives to the page's shape.
+- 2026-12-15 - blind check r4 FAIL, 5 findings (CHECKER r4 FINDINGS.md); shape partly the problem (two bases at once). Stopped, put to Sergio.
+- 2026-12-15 21:53:44 - his Q26 "One basis: year to date (Recommended)". Round 5 built: job16 a3c54651.html; own tests r5 PASS (OWN TESTS r5.md). Blind check r5 launched.
 
 ## What was found
 
