@@ -10,6 +10,8 @@ Bench: C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 
 - 2026-12-15 13:53:00 - page built: job16 f8496bbe.html; own tests r1 TEST: PASS after his Q17 "Leave them out (Recommended)" (OWN TESTS r1.md). Next: the blind check.
 
 - 2026-12-15 14:13:06 - blind check r1 FAIL, 12 findings (CHECKER r1 FINDINGS.md; failed check 1 of 2 before the grill-me stop). His Q18 "Tracker layout, change the goal (Recommended)", Q19 "Include bookings", Q20 "Full year always". Repaired: job16 388b434b.html; own tests r2 PASS (OWN TESTS r2.md). Next: the blind check r2.
+- 2026-12-15 - blind check r2 FAIL, 7 findings (CHECKER r2 FINDINGS.md). Second failed check: piece stopped, put to Sergio (R-1916) before a third round. His Q21 "Yes, fix all, recheck (Recommended)". His Q22, in his words: "the comparison YOY MTD. im not sure what you are doing, i need vsee it". He was sent the page as it stands (388b434b, not checked) and two screenshots. Round 3 waits for his reading of the page and of YOY MTD.
+- 2026-12-15 21:13:19 - his Q23 "Yes, that" (year to date, same stretch of each year). Round 3 built: job16 f109f9a3.html; own tests r3 PASS (OWN TESTS r3.md). He was sent two pictures (a planted year-to-date example; the 2027 Goals tab). Blind check r3 launched.
 
 ## What was found
 

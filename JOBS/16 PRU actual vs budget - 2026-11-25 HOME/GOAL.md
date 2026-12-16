@@ -24,6 +24,7 @@ His answers, 2026-12-15, after the blind check r1 failed (12 findings):
 - Q18 "Tracker layout, change the goal (Recommended)": the tracker keeps its own tables (2026 Actual, 2027 Actual and 2027B side by side) under the planner's look, tabs and range tabs; it does not copy the planner's rows. Test 1 reads so.
 - Q19 "Include bookings": Actual counts every class in the file, held or booked; the months after the file's last week are marked as bookings.
 - Q20 "Full year always": the page opens on the full year; the Months box picks fewer.
+- Q22, in his words: "the comparison YOY MTD. im not sure what you are doing, i need vsee it"; Q23, "Yes, that", to: each comparison runs over the same stretch of each year. Once 2027 has data, the cards, a "Year to date" row and the range tables set 2027 Actual to the file's date against 2026 Actual to the same day of 2026 and 2027B to the same day (whole months, plus the month in progress in proportion to its days); the month tables add "2027 Actual vs 2026 Actual". Test 8: on a copy with one planted 2027 class, every year-to-date figure equals a fresh count.
 Each class is counted in the month of its first day, as 2027B counts classes (blind check r1 finding 8).
 
 ## The tests that say so
