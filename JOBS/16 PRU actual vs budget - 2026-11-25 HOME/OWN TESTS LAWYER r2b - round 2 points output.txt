@@ -1,0 +1,11 @@
+P1 rounding note on 4 figure tabs and Coaches; no double full stop
+P2 COGS columns ['Month', '2026 Actual', '2027 Actual', '2027B', '2027 Actual vs 2027B', '2027 Actual vs 2026 Actual'] | 2027 Jan row ['Jan', '$8,436*', '$0', '$4,228', '-100.0%', '-100.0%']
+P3 course codes on 3 tabs
+P4 act years [2026] | dash keys ['first_col', 'stu', 'two_main'] | stu rows 1473 from 1604
+P5 viewport width=device-width,initial-scale=1
+P6 Prices card Average price paid per student (not the list price)
+P7 synthetic last_we {'2026': '2026-12-20', '2027': '2027-06-13'}
+P8 margin card today / dec: 2027 Actual: no 2027 data yet / 2027 Actual: held back until January's first file
+P9 January to November: $572,716 printed 4 times, $572,715 0
+failures 0
+TEST: PASS
