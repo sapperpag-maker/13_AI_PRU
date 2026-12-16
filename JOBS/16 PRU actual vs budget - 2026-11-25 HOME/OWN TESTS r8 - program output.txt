@@ -1,0 +1,16 @@
+T1 tabs ['Students and Classes', 'Prices', '2027 Goals', 'Cost of goods sold', 'Coaches'] | range tabs 10 same as the planner's
+T2 2027B figures checked against the planner: 273
+T3 2026 Actual cells checked against the fresh count: 1476 | fresh totals: students 4350.0 fees 1579732.0 classes 520
+T4 planted 2027 series checked: 198 | cost per class Fairfax 2027B 1482.4
+T5 margins checked: 33
+T6 2024: picked 5120 rows, 4307 tested, pass 0.9129; compared (weeks 1-50) 5084 rows
+T6 2025: picked 4670 rows, 3929 tested, pass 0.9132; compared (weeks 1-50) 4657 rows
+T6 2026: picked 4658 rows, 3842 tested, pass 0.9144; compared (weeks 1-50) 4658 rows
+T7 2027 Goals rows in the planner's order; total with LDW $1,716,625 $1,123,438 65.4%
+T8 year to date checked: 121 | 2026 to Mar 14: [431.0, 162104.0, 52] | row ['Year to date, to Mar 14', '431', '10', '448.2', '-97.8%', '-97.7%']
+T9 month marks Dec 2026 (held and booked) | ARC note and total stars present
+T10 planted 2027 Goals total ['$162,104', '$3,000', '$164,417'] | Year line ['Year to date, to Mar 14', '431', '10', '448.2', '-97.8%', '-97.7%']
+T11 planted 2027 chart points ['2027 Actual, Jan: 0', '2027 Actual, Feb: 0', '2027 Actual, Mar: 10']
+T12 Dec-dated page with 2027 bookings: 2027 Actual blank, same as today's page
+failures 0
+TEST: PASS
