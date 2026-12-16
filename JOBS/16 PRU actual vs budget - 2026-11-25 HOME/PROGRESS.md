@@ -22,6 +22,8 @@ Bench: C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 
 - 2026-12-15 - his Q28 "Chart stops at the date (Recommended)". Round 7 built: job16 938ade29.html; own tests r7 PASS (OWN TESTS r7.md). Blind check r7 launched.
 - 2026-12-15 - blind check r7 FAIL, 1 finding (CHECKER r7 FINDINGS.md): 2027 Actual shows before January's first file when a 2026 file carries 2027 bookings. Shape not the problem. Stopped, put to Sergio.
 - 2026-12-15 23:03:54 - his Q29 "Blank until January (Recommended)". Round 8 built: job16 25628628.html; own tests r8 PASS (OWN TESTS r8.md). Blind check r8 launched.
+- 2026-12-15 - blind check r8 FAIL, 2 wording findings (CHECKER r8 FINDINGS.md), only on a 2026 file holding 2027 bookings; every figure right. Stopped, put to Sergio.
+- 2026-12-15 - his Q30 "Fix wording, recheck (Recommended)". Round 9 built: job16 6327604c.html; own tests r9 PASS (OWN TESTS r9.md). Blind check r9 launched.
 
 ## What was found
 

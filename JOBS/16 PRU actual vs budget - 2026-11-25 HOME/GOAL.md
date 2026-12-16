@@ -30,6 +30,7 @@ His answers, 2026-12-15, after the blind check r1 failed (12 findings):
 - After the blind check r5 failed (3 findings), his Q27 "Months only to date (Recommended)": once 2027 has data the month rows stop at the file's month, which is shown to the file's date ("Mar 1 to 14"); later bookings are only in the full-year card. Prices has a full-year card too; the Loss Damage Waiver cost in the note follows the table's months.
 - After the blind check r6 failed (2 findings), his Q28 "Chart stops at the date (Recommended)": on a 2027 page the 2027 Actual chart line ends at the file's month, cut to its date, like the table; the 2026 and 2027B lines stay full year; the bookings note says bookings after the date are only in the full-year card.
 - After the blind check r7 failed (1 finding), his Q29 "Blank until January (Recommended)": while the file's date is in 2026, 2027 Actual stays blank, whatever 2027 bookings the file holds.
+- After the blind check r8 failed (2 wording findings), his Q30 "Fix wording, recheck (Recommended)": on a 2026-dated file that holds 2027 bookings, the header says the 2027 bookings are held back until January's first file, and the bookings note says it counts every 2026 class and that the 2027 bookings are held back.
 Each class is counted in the month of its first day, as 2027B counts classes (blind check r1 finding 8).
 
 ## The tests that say so
