@@ -18,6 +18,8 @@ Bench: C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 
 - 2026-12-15 21:53:44 - his Q26 "One basis: year to date (Recommended)". Round 5 built: job16 a3c54651.html; own tests r5 PASS (OWN TESTS r5.md). Blind check r5 launched.
 - 2026-12-15 - blind check r5 FAIL, 3 findings (CHECKER r5 FINDINGS.md), all on a 2027 page; every counted figure right. Stopped, put to Sergio.
 - 2026-12-15 - his Q27 "Months only to date (Recommended)". Round 6 built: job16 a5124cab.html; own tests r6 PASS (OWN TESTS r6.md). Blind check r6 launched.
+- 2026-12-15 - blind check r6 FAIL, 2 findings (CHECKER r6 FINDINGS.md): charts not cut to date on a 2027 page; bookings note wording. Every figure right. Stopped, put to Sergio.
+- 2026-12-15 - his Q28 "Chart stops at the date (Recommended)". Round 7 built: job16 938ade29.html; own tests r7 PASS (OWN TESTS r7.md). Blind check r7 launched.
 
 ## What was found
 
