@@ -49,3 +49,4 @@ Bench: C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 
 - His answers 2026-12-15: Q15 "Books for 2026, rates for 2027 (Recommended)" (the cost line above); Q16 "'Other' under ARC and Other (Recommended)" (REPLC, SKRT, BRMHD).
 - Tabs: Students and Classes, Prices (sales / students), 2027 Goals (sales, cost, GP $ and %, classes, students by range), Cost of goods sold, Coaches (job 17's tab, plus a year filter). Read-only.
 - 2026-12-16 12:39 - his Q33: "transfer to second account Angie". Round 2 handed to Angie second account by checkpoint 2026-12-16 12-39 (Angie Checkpoint folder).
+- 2026-12-16 12:55 - Angie second account: his Q34-Q37 (GOAL.md). LAWYER round 2 repair built: job16 3ac9b54a.html (3ac9b54a86e02731f2332e467b24026d, 154,639 B), bench 2026-12-16 PRU job 16 round 2 - ANGIE-HOME-a68be4b0. Own tests 1-13 PASS, round 2 points 1-9 PASS (OWN TESTS LAWYER r2.md). Next: blind check, then LAWYER round 2. The live page stays 31c363c5.
