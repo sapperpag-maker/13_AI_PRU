@@ -1,0 +1,31 @@
+{
+ "tab": "pru-dashboard",
+ "page_md5": "38f114357e23efa3ce716a9e00da7ce6",
+ "data_date": "2026-12-13",
+ "sources": [
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-15 PRU business tracker job 16 - ANGIE-HOME-8da50e18\\Sergio PRU Class Data 12-15.xlsx",
+   "md5": "965d81ad5f3483e2e0205f930b29fdfc"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-15 PRU business tracker job 16 - ANGIE-HOME-8da50e18\\actuals.json",
+   "md5": "a77de5d8f5fbef40d918c07f302a00c6"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-15 PRU business tracker job 16 - ANGIE-HOME-8da50e18\\plan27.json",
+   "md5": "fc387fd47769c25622c2371efd8785e2"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_MISC\\06 Benches\\2026-12-15 PRU business tracker job 16 - ANGIE-HOME-8da50e18\\coach_new.json",
+   "md5": "fe29eaddc2623c943abe2479b9c843da"
+  },
+  {
+   "path": "C:\\AI_Building\\AI_PRU\\JOBS\\28 PRU COGS tab - 2026-12-02 HOME\\job28 9ec5d706.html",
+   "md5": "9ec5d70646eb5750ad942f32751e1ce5"
+  }
+ ],
+ "accepted": {
+  "words": "Accept as is",
+  "where": "ANGIE-HOME-a68be4b0 (Angie second account), question 39, 2026-12-16; on LAWYER round 2 verdict FAIL, 1 finding (unused goals27 field), 0 wrong figures"
+ }
+}
