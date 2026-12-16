@@ -28,6 +28,7 @@ Bench: C:\AI_Building\AI_MISC\06 Benches\2026-12-15 PRU business tracker job 16 
 - 2026-12-15 23:36 - his Q31 "Fix both, go to LAWYER". Round 10 built: job16 31c363c5.html; own tests r10 PASS (OWN TESTS r10.md). CHECK REQUEST.md written; sent to LAWYER through Piston.
 - 2026-12-16 - LAWYER round 1 FAIL, 1 wording finding: the "Gross margin, class fees" card on 2027 Goals prints "-" with no reason. No wrong figure. Verdict: C:\AI_Building\AI_LAWYER\Office desk\Verdicts\2026-12-16 Angie job 16 PRU business tracker round 1 - 31c363c5.md (4,730 bytes, md5 f9e0bc41). Tenth failed check: LAWYER is asking Sergio about round 2 (R-1916). No change made.
 - 2026-12-16 - his answer in LAWYER's chat: "Accept as is" (no round 2; in the verdict, line 59). His Q32 in Angie's chat: "Accept, put it live (Recommended)". Accept record written by accept_record.py: job16 31c363c5.html.accept.json, tab pru-dashboard, RESULT: ACCEPTED 2026-12-13. Go-live request sent to the Brain through Piston.
+- 2026-12-16 - LIVE on ONE VIEW in place of pru-dashboard, by the Brain on Sergio's 184 in Piston's chat, "Yes, put it live (Recommended)". The Brain reports Fly pru-dashboard.html md5 31c363c5... equal to the page, list BF, Brain commit 1ea1ed82b (the Brain's claim, not re-checked by Angie). Job 16 done.
 
 ## What was found
 
